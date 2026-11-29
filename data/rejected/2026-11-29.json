@@ -1,0 +1,479 @@
+[
+  {
+    "event": {
+      "id": "naver-20261129-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261129",
+        "url": "https://n.news.naver.com/mnews/article/468/0001284100?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-11-29T11:44:00+09:00",
+      "collected_at": "2026-11-29T02:54:03.935Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 3
+      },
+      "scoring": {
+        "surprise_score": 0.38,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 48
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 11.29 · 뉴스 화제성",
+        "headline": "유영상 SK AI위원장 “K-AI 얼라이언스, 회원사 100개·기업가치 100조 생...",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 3
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "유영상 SK AI위원장 “K-AI 얼라이언스, 회원사 100개·기업가치 100조 생...",
+        "SK, K-AI 얼라이언스 기업가치 100조원으로 키운다…회원사 100개 목표",
+        "SK, K-AI 얼라이언스 회원사 100개·기업가치 100조원으로 키운다"
+      ],
+      "snippets": [
+        "출범 당시 7개사로 시작해 현재는 AI 반도체부터 인프라, 모델, 서비스, 애플리케이션 등 전 영역을 아우르는 54개 회원사로 성장했다. 유영상 위원장은 환영 기조연설에서 ‘법고창신(法古創新)’을 화두로... ",
+        "반도체와 인프라부터 AI 모델, 서비스, 애플리케이션까지 기업 간 협력을 강화하고 인프라 중심의 투자를... 유 위원장은 기조연설에서 “반도체·인프라·모델·서비스·로봇·의료 등 각 분야에 강점을 가진 기업들의... ",
+        "AI 반도체와 인프라부터 모델, 서비스, 애플리케이션까지 AI 산업 전반에 걸쳐 회원사를 확보했다. 이날... 우리는 반도체, 인프라, 모델, 서비스, 로봇, 의료 등 각 분야에 강점을 가진 기업들의 역량을 결집해야... "
+      ],
+      "media_domains": [
+        "sportsseoul.com",
+        "g-enews.com",
+        "seoultimes.news"
+      ],
+      "corroboration_count": 3
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWTvE7DZSmfPXZfkjTwg\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261129-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261129",
+        "url": "https://n.news.naver.com/mnews/article/138/0002250238?sid=105",
+        "tier": 2
+      },
+      "event_datetime": "2026-11-29T10:22:00+09:00",
+      "collected_at": "2026-11-29T02:54:04.741Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 11,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 11.29 · 뉴스 화제성",
+        "headline": "판 커진 3차 ESS, 삼성SDI 웃었다…SK온도 물량 확대 [위클리배터리]",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "판 커진 3차 ESS, 삼성SDI 웃었다…SK온도 물량 확대 [위클리배터리]"
+      ],
+      "snippets": [
+        "디지털데일리 배터리레이다 독자 여러분, 이번 주도 열심히 달린 레이다가 이차전지·에너지 이슈를... 2차에서 확보한 202MW까지 더하면 1~3차 누적 물량은 1380MW입니다. 국내 생산기반과 각형 배터리 안전성, 기존 ESS... "
+      ],
+      "media_domains": [
+        "ddaily.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWTvE7DZSmfPXZfkjTwg\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261129-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261129",
+        "url": "https://www.hemophilia.co.kr/news/articleView.html?idxno=45915",
+        "tier": 2
+      },
+      "event_datetime": "2026-11-29T11:46:00+09:00",
+      "collected_at": "2026-11-29T02:54:05.447Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 11.29 · 뉴스 화제성",
+        "headline": "美 비바이오파마, 혈우병 B 세포치료제 'BE-101' 임상 중단… 안전성 아...",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "美 비바이오파마, 혈우병 B 세포치료제 'BE-101' 임상 중단… 안전성 아..."
+      ],
+      "snippets": [
+        "환자 자신의 B세포 이용한 새로운 치료 접근법… 치료 효과·안전성 최종 결과는 공개되지 않아 미국 바이오기업 비바이오파마(Be Biopharma)가 혈우병 B 치료를 위해 개발하던 차세대 세포치료제 'BE-101'의 임상시험을... "
+      ],
+      "media_domains": [
+        "hemophilia.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWTvE7DZSmfPXZfkjTwg\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261129-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261129",
+        "url": "https://n.news.naver.com/mnews/article/001/0016469391?sid=102",
+        "tier": 2
+      },
+      "event_datetime": "2026-11-29T11:49:00+09:00",
+      "collected_at": "2026-11-29T02:54:06.174Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 11.29 · 뉴스 화제성",
+        "headline": "경찰, '리트 만점' 故이진우 휴대전화 확보…공범 여부 수사",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "경찰, '리트 만점' 故이진우 휴대전화 확보…공범 여부 수사",
+        "경찰, '리트 만점자' 휴대폰 확보… 공범 여부도 수사"
+      ],
+      "snippets": [
+        "29일 연합뉴스 취재를 종합하면 서울경찰청 광역수사단 금융범죄수사대는 최근 이씨가 살던 집과 유가족 집을 압수수색 하는 과정에서 이씨의 스마트폰을 확보해 디지털포렌식 분석을 앞두고 있다. 경찰은 포렌식을... ",
+        "29일 한국일보 취재를 종합하면, 서울경찰청 광역수사단 금융범죄수사대는 26일 이씨 주거지와 유족 자택 등을 압수수색하는 과정에서 이씨의 휴대폰을 확보했다. 경찰은 이씨가 사망함에 따라 유족 측에 디지털 포렌식... "
+      ],
+      "media_domains": [
+        "yna.co.kr",
+        "hankookilbo.com"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWTvE7DZSmfPXZfkjTwg\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261129-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261129",
+        "url": "https://n.news.naver.com/mnews/article/018/0006417035?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-11-29T11:52:00+09:00",
+      "collected_at": "2026-11-29T02:54:06.916Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 11.29 · 뉴스 화제성",
+        "headline": "\"60세 은퇴 공식 깨진다\"…'65세 정년' 입법 초읽기",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "\"60세 은퇴 공식 깨진다\"…'65세 정년' 입법 초읽기"
+      ],
+      "snippets": [
+        "법안이 발의되면 소관 상임위인 국회 기후에너지환경노동위원회에서 본격적인 심사가 이뤄진다. 주무 부처인 고용노동부는 별도의 정부안을 내놓기보다 입법 심사 과정에서 조율에 나설 방침이다. 노동부 관계자는... "
+      ],
+      "media_domains": [
+        "edaily.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWTvE7DZSmfPXZfkjTwg\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261129-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261129",
+        "url": "https://www.koreaittimes.com/news/articleView.html?idxno=159570",
+        "tier": 2
+      },
+      "event_datetime": "2026-11-29T11:46:00+09:00",
+      "collected_at": "2026-11-29T02:54:07.644Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 11.29 · 뉴스 화제성",
+        "headline": "삼성전자, 휴머노이드 시장 본격 진출… CES 2027서 '일하는 로봇' 승부...",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "삼성전자, 휴머노이드 시장 본격 진출… CES 2027서 '일하는 로봇' 승부..."
+      ],
+      "snippets": [
+        "29일 전자업계에 따르면 삼성전자는 내년 1월 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 'CES... 여기에 레인보우로보틱스의 로봇 기술과 플랫폼 역량까지 더해지면서 그룹 차원의 협력 가능성도 확대되고... "
+      ],
+      "media_domains": [
+        "koreaittimes.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWTvE7DZSmfPXZfkjTwg\"}"
+  }
+]
