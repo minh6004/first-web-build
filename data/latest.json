@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T03:13:56.360Z",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T10:29:20.830Z",
   "summary": [
     {
       "id": "sector-0",
@@ -37,6 +37,53 @@
           "strength": "약함"
         }
       ]
+    },
+    {
+      "id": "sector-1",
+      "name": "2차전지",
+      "events": [
+        {
+          "name": "2차전지(HS 8507) 수출 전년 동월 대비 +38.4%",
+          "direction": "up",
+          "strength": "강함"
+        },
+        {
+          "name": "LG에너지솔루션, 임원ㆍ주요주주특정증권등소유상황보고서",
+          "direction": "neutral",
+          "strength": "약함"
+        },
+        {
+          "name": "LG에너지솔루션, 주식등의대량보유상황보고서(일반)",
+          "direction": "neutral",
+          "strength": "약함"
+        },
+        {
+          "name": "삼성SDI, 임원ㆍ주요주주특정증권등소유상황보고서",
+          "direction": "neutral",
+          "strength": "약함"
+        },
+        {
+          "name": "LG에너지솔루션, [기재정정]유상증자결정(종속회사의주요경영사항)              ",
+          "direction": "neutral",
+          "strength": "약함"
+        }
+      ]
+    },
+    {
+      "id": "sector-2",
+      "name": "에너지",
+      "events": [
+        {
+          "name": "에너지(HS 2709) 수입 전년 동월 대비 +51.9%",
+          "direction": "up",
+          "strength": "강함"
+        },
+        {
+          "name": "POSCO홀딩스, 주요사항보고서(자기주식취득결정)",
+          "direction": "neutral",
+          "strength": "약함"
+        }
+      ]
     }
   ],
   "events": [
@@ -49,7 +96,7 @@
         "tier": 1
       },
       "event_datetime": "2026-10-01T12:00:00+09:00",
-      "collected_at": "2026-11-30T03:13:51.942Z",
+      "collected_at": "2026-12-01T10:29:07.671Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -114,7 +161,7 @@
         "tier": 1
       },
       "event_datetime": "2026-10-01T12:00:00+09:00",
-      "collected_at": "2026-11-30T03:13:52.960Z",
+      "collected_at": "2026-12-01T10:29:09.159Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -179,7 +226,7 @@
         "tier": 1
       },
       "event_datetime": "2026-10-01T12:00:00+09:00",
-      "collected_at": "2026-11-30T03:13:52.450Z",
+      "collected_at": "2026-12-01T10:29:08.412Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -244,7 +291,7 @@
         "tier": 1
       },
       "event_datetime": "2026-10-01T12:00:00+09:00",
-      "collected_at": "2026-11-30T03:13:53.479Z",
+      "collected_at": "2026-12-01T10:29:09.915Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -301,6 +348,73 @@
       "status": "active"
     },
     {
+      "id": "ecos-fx-20261201",
+      "source": {
+        "type": "ecos",
+        "ref_id": "fx-usd-20261201",
+        "url": "https://ecos.bok.or.kr/",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-01T12:00:00+09:00",
+      "collected_at": "2026-12-01T10:29:07.689Z",
+      "type": "macro_indicator",
+      "category": "환율",
+      "subject": {
+        "entity_type": "macro",
+        "code": "KR-USD-FX",
+        "name": "원/달러 환율",
+        "is_bellwether": true,
+        "sectors": [
+          "수출주",
+          "여행"
+        ]
+      },
+      "metrics": {
+        "fx_value_krw": 1333.7,
+        "fx_change_pct": -0.6
+      },
+      "scoring": {
+        "surprise_score": 0.3,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 51
+      },
+      "impact": {
+        "direction": "down",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "수출주",
+            "direction": "down"
+          },
+          {
+            "sector": "여행",
+            "direction": "up"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "원/달러 환율 · 12.01 · 환율",
+        "headline": "원/달러 환율 1333.7원 (전일 대비 -0.6%)",
+        "chips": [
+          "수출주↓",
+          "여행↑"
+        ],
+        "horizon": {
+          "short_term": "원/달러 환율이 전일 대비 0.6% 내려(원화 강세) 단기적으로 수입 물가 부담이 줄어들 수 있어요.",
+          "long_term": "원화 강세가 이어지면 수출 기업의 가격 경쟁력에는 부담이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
       "id": "ecos-cpi-202610",
       "source": {
         "type": "ecos",
@@ -309,7 +423,7 @@
         "tier": 1
       },
       "event_datetime": "2026-10-01T12:00:00+09:00",
-      "collected_at": "2026-11-30T03:13:52.534Z",
+      "collected_at": "2026-12-01T10:29:08.040Z",
       "type": "macro_indicator",
       "category": "소비자물가",
       "subject": {
@@ -363,91 +477,24 @@
       "status": "active"
     },
     {
-      "id": "ecos-fx-20261130",
-      "source": {
-        "type": "ecos",
-        "ref_id": "fx-usd-20261130",
-        "url": "https://ecos.bok.or.kr/",
-        "tier": 1
-      },
-      "event_datetime": "2026-11-30T12:00:00+09:00",
-      "collected_at": "2026-11-30T03:13:52.273Z",
-      "type": "macro_indicator",
-      "category": "환율",
-      "subject": {
-        "entity_type": "macro",
-        "code": "KR-USD-FX",
-        "name": "원/달러 환율",
-        "is_bellwether": true,
-        "sectors": [
-          "수출주",
-          "여행"
-        ]
-      },
-      "metrics": {
-        "fx_value_krw": 1341.1,
-        "fx_change_pct": -0.1
-      },
-      "scoring": {
-        "surprise_score": 0.05,
-        "price_trigger": false,
-        "price_change_pct": null,
-        "watchlist_boost": false,
-        "priority_score": 36
-      },
-      "impact": {
-        "direction": "down",
-        "strength": "weak",
-        "affected_sectors": [
-          {
-            "sector": "수출주",
-            "direction": "down"
-          },
-          {
-            "sector": "여행",
-            "direction": "up"
-          }
-        ]
-      },
-      "content": {
-        "meta_line": "원/달러 환율 · 11.30 · 환율",
-        "headline": "원/달러 환율 1341.1원 (전일 대비 -0.1%)",
-        "chips": [
-          "수출주↓",
-          "여행↑"
-        ],
-        "horizon": {
-          "short_term": "원/달러 환율이 전일 대비 0.1% 내려(원화 강세) 단기적으로 수입 물가 부담이 줄어들 수 있어요.",
-          "long_term": "원화 강세가 이어지면 수출 기업의 가격 경쟁력에는 부담이 될 수 있어요."
-        }
-      },
-      "reliability": {
-        "tier": 1,
-        "needs_review": false,
-        "corroboration_count": 0
-      },
-      "updates": [],
-      "status": "active"
-    },
-    {
-      "id": "dart-20261130-000607",
+      "id": "dart-20261201-000223",
       "source": {
         "type": "dart",
-        "ref_id": "20261130000607",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000607",
+        "ref_id": "20261201000223",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000223",
         "tier": 1
       },
-      "event_datetime": "2026-11-30T12:00:00+09:00",
-      "collected_at": "2026-11-30T03:13:56.258Z",
+      "event_datetime": "2026-12-01T12:00:00+09:00",
+      "collected_at": "2026-12-01T10:29:20.735Z",
       "type": "disclosure",
-      "category": "지분공시",
+      "category": "주요사항",
       "subject": {
         "entity_type": "stock",
-        "code": "005930",
-        "name": "삼성전자",
+        "code": "005490",
+        "name": "POSCO홀딩스",
         "is_bellwether": true,
         "sectors": [
-          "반도체"
+          "에너지"
         ]
       },
       "metrics": {},
@@ -463,17 +510,17 @@
         "strength": "weak",
         "affected_sectors": [
           {
-            "sector": "반도체",
+            "sector": "에너지",
             "direction": "neutral",
-            "note": "지분공시"
+            "note": "주요사항"
           }
         ]
       },
       "content": {
-        "meta_line": "삼성전자 · 11.30 · 지분공시",
-        "headline": "삼성전자, 임원ㆍ주요주주특정증권등소유상황보고서",
+        "meta_line": "POSCO홀딩스 · 12.01 · 주요사항",
+        "headline": "POSCO홀딩스, 주요사항보고서(자기주식취득결정)",
         "chips": [
-          "반도체→"
+          "에너지→"
         ],
         "horizon": {
           "short_term": "자본 변동·지분 관련 공시는 단기적으로 주가에 직접적인 영향을 줄 수 있어요.",
@@ -489,15 +536,15 @@
       "status": "active"
     },
     {
-      "id": "dart-20261130-000500",
+      "id": "dart-20261201-000371",
       "source": {
         "type": "dart",
-        "ref_id": "20261130000500",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000500",
+        "ref_id": "20261201000371",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000371",
         "tier": 1
       },
-      "event_datetime": "2026-11-30T12:00:00+09:00",
-      "collected_at": "2026-11-30T03:13:56.258Z",
+      "event_datetime": "2026-12-01T12:00:00+09:00",
+      "collected_at": "2026-12-01T10:29:20.735Z",
       "type": "disclosure",
       "category": "지분공시",
       "subject": {
@@ -529,7 +576,7 @@
         ]
       },
       "content": {
-        "meta_line": "삼성전자 · 11.30 · 지분공시",
+        "meta_line": "삼성전자 · 12.01 · 지분공시",
         "headline": "삼성전자, 임원ㆍ주요주주특정증권등소유상황보고서",
         "chips": [
           "반도체→"

@@ -1,0 +1,476 @@
+[
+  {
+    "event": {
+      "id": "naver-20261201-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261201",
+        "url": "http://www.kwangju.co.kr/article.php?aid=1796120400805902277",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-01T19:26:00+09:00",
+      "collected_at": "2026-12-01T10:29:08.995Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.01 · 뉴스 화제성",
+        "headline": "호남 반도체 ‘물 공급망’ 다변화…하루 30만t 예비용수까지",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "호남 반도체 ‘물 공급망’ 다변화…하루 30만t 예비용수까지"
+      ],
+      "snippets": [
+        "호남권 반도체 클러스터의 용수 공급체계가 기본적인 산업용수 수요를 충족하는 것을 넘어 가뭄과 향후 반도체 생산시설 확대에 대비한 다중 용수 공급체계로 구축된다. 동복댐과 주암댐, 하수 재이용수를 중심으로... "
+      ],
+      "media_domains": [
+        "kwangju.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CharDVSFgqvbvb4imjYhq\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261201-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261201",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510169",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-01T19:00:00+09:00",
+      "collected_at": "2026-12-01T10:29:11.033Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.01 · 뉴스 화제성",
+        "headline": "금리 상승 국면 진입하나…KB금융·DB손해보험 투자전략 달라진다",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "금리 상승 국면 진입하나…KB금융·DB손해보험 투자전략 달라진다"
+      ],
+      "snippets": [
+        "국내에서는 바이오와 일부 인터넷·소프트웨어, 2차전지 성장주가 금리 상승 국면에서 변동성이 커질 수 있다. 셀트리온과 삼성바이오로직스 등 대형 바이오 기업은 실제 매출과 이익 성장, 수주 및 생산능력이 주가를... "
+      ],
+      "media_domains": [
+        "pinpointnews.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CharDVSFgqvbvb4imjYhq\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261201-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261201",
+        "url": "https://www.the-today.com/news/articleView.html?idxno=94397",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-01T19:18:00+09:00",
+      "collected_at": "2026-12-01T10:29:12.621Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.01 · 뉴스 화제성",
+        "headline": "韓 기업들 선전 하이테크 페어 집결…한·중 기술협력 확대",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "韓 기업들 선전 하이테크 페어 집결…한·중 기술협력 확대"
+      ],
+      "snippets": [
+        "참가 기업들은 신소재와 스마트 장비, 환경보호 기술, 바이오헬스 분야의 제품을 집중적으로 소개했다. 중국 현지 바이어와 산업단지, 투자기관 등과 비즈니스 매칭을 진행하며 기술 무역과 프로젝트 추진, 합자 협력... "
+      ],
+      "media_domains": [
+        "the-today.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CharDVSFgqvbvb4imjYhq\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261201-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261201",
+        "url": "https://n.news.naver.com/mnews/article/081/0003705056?sid=102",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-01T19:23:00+09:00",
+      "collected_at": "2026-12-01T10:29:14.202Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.01 · 뉴스 화제성",
+        "headline": "경찰, ‘허위 세금계산서 발급 의혹’ 쿠팡 수사 착수",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "경찰, ‘허위 세금계산서 발급 의혹’ 쿠팡 수사 착수",
+        "경찰, '허위 세금계산서로 매출 뻥튀기 의혹' 쿠팡 수사 착수"
+      ],
+      "snippets": [
+        "서울경찰청 광역수사단 금융범죄수사대는 특정범죄가중처벌법상 허위세금계산서교부 및 조세범 처벌법 위반 등 혐의를 받는 한국 쿠팡 본사와 물류 자회사인 쿠팡풀필먼트서비스(CFS) 법인, 쿠팡 전·현직 대표이사 등에... ",
+        "서울경찰청 금융범죄수사대는 특정범죄가중법상 허위 세금계산서 교부 혐의와 조세범 처벌법 위반 혐의를 받는 쿠팡 본사와 쿠팡 전·현직 대표이사 등에 대한 수사에 착수했다고 1일 밝혔다. 이들은 2023년 고객들의... "
+      ],
+      "media_domains": [
+        "seoul.co.kr",
+        "nocutnews.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CharDVSFgqvbvb4imjYhq\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261201-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261201",
+        "url": "https://sports.hankooki.com/news/articleView.html?idxno=6944515",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-01T19:28:00+09:00",
+      "collected_at": "2026-12-01T10:29:16.049Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.01 · 뉴스 화제성",
+        "headline": "'어벤져스:둠스데이', 인커전부터 닥터 둠의 마법능력까지… 관람 돕는...",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "'어벤져스:둠스데이', 인커전부터 닥터 둠의 마법능력까지… 관람 돕는..."
+      ],
+      "snippets": [
+        "스틸에는 황금빛 번개 에너지를 발산하는 토르를 비롯해 방패를 든 샘 윌슨, 슈리, 과거를 배경으로 등장한 스티브 로저스의 연인 페기 카터, 판타스틱 4 멤버들이 연합한 모습이 공개됐다. 반대편에는 잿빛 하늘 아래... "
+      ],
+      "media_domains": [
+        "sports.hankooki.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CharDVSFgqvbvb4imjYhq\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261201-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261201",
+        "url": "https://www.thelec.kr/news/articleView.html?idxno=66156",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-01T17:46:00+09:00",
+      "collected_at": "2026-12-01T10:29:17.625Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.01 · 뉴스 화제성",
+        "headline": "엔키화이트햇 '오펜', 대한민국 SW대상 대통령상 수상",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "엔키화이트햇 '오펜', 대한민국 SW대상 대통령상 수상",
+        "엔키화이트햇 오펜 '2026 대한민국 SW대상' 대통령상"
+      ],
+      "snippets": [
+        "보안 플랫폼이다. 오펜 ASM은 자산 상태와 응답에 따라 검사 강도를 조절하는 적응형 스캐닝 기술을 적용했다. 대규모 자산 진단 과정에서 시스템 과부하를 줄이고, 기업이 파악하지 못한 섀도 IT와 외부에 노출된... ",
+        "올인원 플랫폼이다. '오펜 ASM'은 적응형 스캐닝으로 대규모 자산 진단 때도 시스템 과부하 없이 섀도우 IT와 외부 노출 취약점을 상시 식별한다. '오펜 AI DAST'는 진단 과정을 AI로 자동화해 룰 기반 탐지의 한계와... "
+      ],
+      "media_domains": [
+        "thelec.kr",
+        "pointdaily.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CharDVSFgqvbvb4imjYhq\"}"
+  }
+]
