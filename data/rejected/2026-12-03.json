@@ -1,0 +1,473 @@
+[
+  {
+    "event": {
+      "id": "naver-20261203-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261203",
+        "url": "https://n.news.naver.com/mnews/article/056/0012305948?sid=104",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-03T02:00:00+09:00",
+      "collected_at": "2026-12-02T17:18:21.295Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.03 · 뉴스 화제성",
+        "headline": "미 국무장관 “반도체 중국 유입 책임소재 규명해야”",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "미 국무장관 “반도체 중국 유입 책임소재 규명해야”",
+        "美국무 \"반도체 中 유입 책임소재 규명해야…재발방지 중요\""
+      ],
+      "snippets": [
+        "마코 루비오 미국 국무장관은 현지 시각 2일 엔비디아의 수출 통제 대상 인공지능(AI) 반도체가 중국에... 루비오 장관은 \"미국에는 특정 반도체의 수출을 제한하는 법률이 있다\"며 \"이 반도체를 받아서는 안 되는 특정... ",
+        "(AI) 반도체가 중국에 유입됐다는 의혹과 관련해 책임 소재를 규명하고 재발을 방지해야 한다고 강조했다.... 루비오 장관은 \"미국에는 특정 반도체의 수출을 제한하는 법률이 있다\"며 \"이 반도체를 받아서는 안 되는 특정... "
+      ],
+      "media_domains": [
+        "news.kbs.co.kr",
+        "yna.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdHE197cHzXKmVLNnEiF\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261203-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261203",
+        "url": "http://www.kjdaily.com/article.php?aid=1796223980694251276",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-03T00:08:00+09:00",
+      "collected_at": "2026-12-02T17:18:22.231Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 1,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.03 · 뉴스 화제성",
+        "headline": "한샘·에코프로비엠 공매도 비중 급등…엘앤에프 366억원",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "한샘·에코프로비엠 공매도 비중 급등…엘앤에프 366억원"
+      ],
+      "snippets": [
+        "2차전지 소재 관련 기업인 엘앤에프와 에코프로비엠은 각 시장의 공매도 비중 상위 50종목 가운데 공매도 거래대금이 가장 많았다. 지난 2일 한국거래소(KRX)에 따르면 코스피 공매도 비중 상위 50종목의... "
+      ],
+      "media_domains": [
+        "kjdaily.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdHE197cHzXKmVLNnEiF\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261203-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261203",
+        "url": "https://n.news.naver.com/mnews/article/346/0000119816?sid=103",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-03T02:01:00+09:00",
+      "collected_at": "2026-12-02T17:18:23.093Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.03 · 뉴스 화제성",
+        "headline": "“뇌에 치명적”… 치매 위험 높이는 ‘최악의 음식’ 4가지",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "“뇌에 치명적”… 치매 위험 높이는 ‘최악의 음식’ 4가지"
+      ],
+      "snippets": [
+        "실제로 국제학술지 ‘The Journal of Nutrition, Health & Aging’에 게재된 영국 바이오뱅크(UK Biobank) 연구에 따르면... 2023년 국제학술지에 발표된 영국 바이오뱅크(UK Biobank) 연구에 따르면, 염증 유발 성향이 높은 식단을... "
+      ],
+      "media_domains": [
+        "health.chosun.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdHE197cHzXKmVLNnEiF\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261203-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261203",
+        "url": "https://n.news.naver.com/mnews/article/005/0001888958?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-03T02:17:00+09:00",
+      "collected_at": "2026-12-02T17:18:24.014Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.03 · 뉴스 화제성",
+        "headline": "5년 전 2% 주담대가 6%대로… 영끌족 ‘이자 폭탄’ 비상",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "5년 전 2% 주담대가 6%대로… 영끌족 ‘이자 폭탄’ 비상"
+      ],
+      "snippets": [
+        "2일 금융권에 따르면 이날 기준 5대(KB국민·신한·하나·우리·NH농협) 은행 신규 주담대 금리는 5년... 금융감독원에 따르면 국내 19개 은행에서 올해 4분기 금리가 재산정되는 주담대(정책모기지 제외) 규모는 165조원... "
+      ],
+      "media_domains": [
+        "kmib.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdHE197cHzXKmVLNnEiF\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261203-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261203",
+        "url": "https://n.news.naver.com/mnews/article/005/0001888955?sid=102",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-03T02:10:00+09:00",
+      "collected_at": "2026-12-02T17:18:24.815Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.03 · 뉴스 화제성",
+        "headline": "노사 반발속 연내 국회 처리 난망… 입법돼도 혜택 쏠림 우려",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "노사 반발속 연내 국회 처리 난망… 입법돼도 혜택 쏠림 우려"
+      ],
+      "snippets": [
+        "국회 기후에너지환경노동위원회 소속인 한 더불어민주당 의원은 “법안이 발의돼 상임위로 넘어오는 일정과 산적한 다른 안건을 고려하면 연내에 처리하기 쉽지 않을 것”이라고 봤다. 노동계 출신의 다른 민주당... "
+      ],
+      "media_domains": [
+        "kmib.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdHE197cHzXKmVLNnEiF\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261203-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261203",
+        "url": "https://n.news.naver.com/mnews/article/011/0004688798?sid=104",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-03T02:01:00+09:00",
+      "collected_at": "2026-12-02T17:18:25.600Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 4,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.03 · 뉴스 화제성",
+        "headline": "“200억 당첨, 평생 돈 걱정 없을 줄 알았는데”…1년 만에 전재산 탕진...",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "“200억 당첨, 평생 돈 걱정 없을 줄 알았는데”…1년 만에 전재산 탕진..."
+      ],
+      "snippets": [
+        "결제 플랫폼 알리페이가 진행한 경품 행사에서 1억 위안(약 200억 원) 상당의 경품 패키지에 당첨됐다.... 당시 정보기술(IT) 기업에서 근무하고 있던 그는 당첨 직후 ‘이제 돈 걱정은 영원히 하지 않아도 되는 건가?’... "
+      ],
+      "media_domains": [
+        "sedaily.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdHE197cHzXKmVLNnEiF\"}"
+  }
+]
