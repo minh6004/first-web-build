@@ -1,0 +1,470 @@
+[
+  {
+    "event": {
+      "id": "naver-20261204-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261204",
+        "url": "https://n.news.naver.com/mnews/article/079/0004216869?sid=104",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-04T06:22:00+09:00",
+      "collected_at": "2026-12-03T21:23:53.762Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.04 · 뉴스 화제성",
+        "headline": "매서웠던 '젠슨 황' 청문회…\"반도체 칩 컴퓨터 中 밀수\" 첫 인정",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "매서웠던 '젠슨 황' 청문회…\"반도체 칩 컴퓨터 中 밀수\" 첫 인정"
+      ],
+      "snippets": [
+        "(AI) 반도체 칩 일부를 중국으로 우회 수출했다는 의혹을 밝히기 위해 3일(현지시간) 열린 미 연방 상원 은행위원회에서 여야 의원들은 젠슨 황 최고경영자(CEO)를 처음부터 매섭게 몰아세웠다. AI 반도체 칩 기술이 중국으로... "
+      ],
+      "media_domains": [
+        "nocutnews.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfVmSAHFZji6Udqi4iP9\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261204-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261204",
+        "url": "https://www.vegannews.co.kr/news/article.html?no=415980",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-04T06:08:00+09:00",
+      "collected_at": "2026-12-03T21:23:54.607Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 5,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.04 · 뉴스 화제성",
+        "headline": "케이엔에스 3분기 누적 배터리 설비 비중 37.8%로 하락",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "케이엔에스 3분기 누적 배터리 설비 비중 37.8%로 하락"
+      ],
+      "snippets": [
+        "전년 동기보다 2.89%포인트 낮아져…설비 매출은 26.5% 증가 케이엔에스(432470)의 2026년 1~9월 연결 매출에서 2차전지 자동화 설비 비중은 37.79%를 기록했다. 2025년 같은 기간의 40.68%보다 2.89%포인트... "
+      ],
+      "media_domains": [
+        "vegannews.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfVmSAHFZji6Udqi4iP9\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261204-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261204",
+        "url": "https://www.vegannews.co.kr/news/article.html?no=415986",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-04T06:22:00+09:00",
+      "collected_at": "2026-12-03T21:23:55.326Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.04 · 뉴스 화제성",
+        "headline": "프롬바이오, 운영자금 26억 일반공모 유상증자 결정",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "프롬바이오, 운영자금 26억 일반공모 유상증자 결정"
+      ],
+      "snippets": [
+        "프롬바이오(377220)가 운영자금 26억2433만7000원을 조달하기 위해 일반공모 유상증자를 결정했다. 회사는 3일 제출한 주요사항보고서(유상증자결정)에 보통주 283만1000주를 발행한다고 기재했다. 예정 발행가액은... "
+      ],
+      "media_domains": [
+        "vegannews.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfVmSAHFZji6Udqi4iP9\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261204-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261204",
+        "url": "https://n.news.naver.com/mnews/article/421/0009326352?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-04T06:22:00+09:00",
+      "collected_at": "2026-12-03T21:23:56.144Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.04 · 뉴스 화제성",
+        "headline": "[뉴욕마감]젠슨 황 공개 청문회·AI 암호 해독 공포에도 나스닥 0.34% 상...",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "[뉴욕마감]젠슨 황 공개 청문회·AI 암호 해독 공포에도 나스닥 0.34% 상..."
+      ],
+      "snippets": [
+        "암호 기술에 의존하는 금융업종도 타격을 받았다. 뱅크오브아메리카는 2% 가까이, JP모건체이스는 1%가량 하락했다. 비트코인이 13% 가까이 폭락하며 장중 2년 만에 최저치를 기록한 가운데 비트코인 대량 보유업체... "
+      ],
+      "media_domains": [
+        "news1.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfVmSAHFZji6Udqi4iP9\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261204-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261204",
+        "url": "https://www.tokenpost.kr/news/economy/448853",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-04T06:22:00+09:00",
+      "collected_at": "2026-12-03T21:23:56.877Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.04 · 뉴스 화제성",
+        "headline": "우크라이나 침공 후 달라진 유럽 방위…재무장에도 남은 한계",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "우크라이나 침공 후 달라진 유럽 방위…재무장에도 남은 한계"
+      ],
+      "snippets": [
+        "에너지 의존과 동결 자산 EU는 2022년부터 금수 조치와 가격 상한, 리파워EU 계획으로 러시아산 석유와 가스... 비토는 유럽에 이번 전쟁이 방위와 에너지 분야의 실질적인 전략적 자율성을 시험하는 문제라고... "
+      ],
+      "media_domains": [
+        "tokenpost.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfVmSAHFZji6Udqi4iP9\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261204-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261204",
+        "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031036300840795",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-04T06:20:00+09:00",
+      "collected_at": "2026-12-03T21:23:57.630Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 12,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.04 · 뉴스 화제성",
+        "headline": "[데스크칼럼] 마지막 경고",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "[데스크칼럼] 마지막 경고"
+      ],
+      "snippets": [
+        "실제 정부ㆍ당국은 물론 IT보안 업계에서조차 이번과 같이 AI(인공지능)를 활용한 해킹은 완전한 방어가 쉽지 않다는 말이 나온다. 나름 단단한 보안시스템을 갖춘 금융사의 메인 플랫폼은 상대적으로 안전하지만, 수없이... "
+      ],
+      "media_domains": [
+        "dnews.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfVmSAHFZji6Udqi4iP9\"}"
+  }
+]
