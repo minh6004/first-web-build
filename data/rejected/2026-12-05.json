@@ -1,0 +1,487 @@
+[
+  {
+    "event": {
+      "id": "naver-20261205-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261205",
+        "url": "https://n.news.naver.com/mnews/article/277/0005852377?sid=104",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-05T12:17:00+09:00",
+      "collected_at": "2026-12-05T03:27:33.625Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 4
+      },
+      "scoring": {
+        "surprise_score": 0.5,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 55
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.05 · 뉴스 화제성",
+        "headline": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…관세 압박 재차 경고",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 4
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…관세 압박 재차 경고",
+        "트럼프 “미국에 공장 안 지으면 최대 300% 관세”…한국도 콕 집어 거론",
+        "트럼프 “美에 공장 안지으면 300% 관세”",
+        "트럼프 \"각국 관세에 美 타격…美에 공장 안지으면 300% 관세\""
+      ],
+      "snippets": [
+        "반도체와 인공지능(AI) 패권 경쟁의 중요성도 강조했다. 트럼프 대통령은 반도체가 국가 안보와 번영에 필수적이라고 주장하며 의회에 1조5000억달러 규모의 국방예산 승인을 촉구했다. 그는 미국의 군사력에 도전할 국가가... ",
+        "트럼프 대통령은 이날 연설에서 자신의 2기 행정부가 성과로 내세우는 이란 정책과 반도체·인공지능(AI) 산업 육성 등도 언급했다. 특히 반도체를 국가 안보와 번영에 필수적인 산업으로 규정하며 AI 경쟁에서 승리해야... ",
+        "트럼프 대통령은 반도체와 인공지능(AI) 패권 유지의 중요성도 역설하면서 1조5000억달러 규모의 국방예산 통과를 의회에 촉구했다. 그는 “반도체는 어떤 것보다 강력하고 안보와 번영에 필수적이며 AI 경쟁에서 반드시... ",
+        "트럼프 대통령은 반도체와 인공지능(AI) 패권 유지의 중요성도 역설하면서 1조5천억 달러 규모의 국방예산 통과를 의회에 촉구했다. 그는 \"반도체는 어떤 것보다 강력하고 안보와 번영에 필수적이며 AI 경쟁에서 반드시... "
+      ],
+      "media_domains": [
+        "view.asiae.co.kr",
+        "khan.co.kr",
+        "dt.co.kr",
+        "getnews.co.kr"
+      ],
+      "corroboration_count": 4
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChhsJFmmEEvPqFA2tp3Xg\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261205-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261205",
+        "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820980",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-05T11:00:00+09:00",
+      "collected_at": "2026-12-05T03:27:34.533Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 10,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.05 · 뉴스 화제성",
+        "headline": "[주간증시] 6일간의 랠리 끝낸 코스피…FOMC 앞두고 다시 시험대",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "[주간증시] 6일간의 랠리 끝낸 코스피…FOMC 앞두고 다시 시험대"
+      ],
+      "snippets": [
+        "그는 \"지수 방향성이 뚜렷하지 않은 가운데 기존 주도주의 반등과 전력기기, 2차전지, 로봇 등 정책 및 실적 모멘텀을 보유한 업종이 돌아가며 강세를 보이는 종목 장세가 이어질 전망\"이라고 밝혔다. 코스닥 반도체... "
+      ],
+      "media_domains": [
+        "startuptoday.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChhsJFmmEEvPqFA2tp3Xg\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261205-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261205",
+        "url": "https://n.news.naver.com/mnews/article/030/0003493529?sid=102",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-05T12:15:00+09:00",
+      "collected_at": "2026-12-05T03:27:35.324Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.05 · 뉴스 화제성",
+        "headline": "경기도, 31개 시·군과 '글로벌 AI 허브' 유치 공동대응체계 구축",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "경기도, 31개 시·군과 '글로벌 AI 허브' 유치 공동대응체계 구축"
+      ],
+      "snippets": [
+        "5일 경기도에 따르면 도는 지난 4일 경기바이오센터에서 31개 시·군 소통협력 담당자 등이 참석한 가운데 합동 전략회의를 열고 허브 유치와 국제협력 사업 참여 방안을 논의했다. 글로벌 AI 허브는 정부가 유엔(UN) 산하... "
+      ],
+      "media_domains": [
+        "etnews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChhsJFmmEEvPqFA2tp3Xg\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261205-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261205",
+        "url": "https://n.news.naver.com/mnews/article/003/0014365242?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-05T12:02:00+09:00",
+      "collected_at": "2026-12-05T03:27:36.105Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.05 · 뉴스 화제성",
+        "headline": "산업은행 정보 유출 정황, 금융당국 현장점검",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "산업은행 정보 유출 정황, 금융당국 현장점검",
+        "산업은행, 퇴직연금 등 정보 유출 정황",
+        "산업은행 해킹 정황에 금융당국 현장점검",
+        "산업은행 정보 유출 정황, 금융당국 현장점검",
+        "산업은행 정보 유출 정황, 금융당국 현장점검"
+      ],
+      "snippets": [
+        "및 뱅킹 시스템에서 비정상적인 외부 접근 정황이 포착된 것으로 확인됐다. 금융위원회와 금융감독원은 사고 경위 파악 등을 위한 현장점검에 착수할 예정이다. 사진은 5일 서울 영등포구 산업은행 모습. 2026.12.05.",
+        "및 뱅킹 시스템에서 비정상적인 외부 접근 정황이 포착된 것으로 확인됐다. 금융위원회와 금융감독원은 사고 경위 파악 등을 위한 현장점검에 착수할 예정이다. 사진은 5일 서울 영등포구 산업은행 모습. 2026.12.05.",
+        "및 뱅킹 시스템에서 비정상적인 외부 접근 정황이 포착된 것으로 확인됐다. 금융위원회와 금융감독원은 사고 경위 파악 등을 위한 현장점검에 착수할 예정이다. 사진은 5일 서울 영등포구 산업은행 모습. 2026.12.05.",
+        "및 뱅킹 시스템에서 비정상적인 외부 접근 정황이 포착된 것으로 확인됐다. 금융위원회와 금융감독원은 사고 경위 파악 등을 위한 현장점검에 착수할 예정이다. 사진은 5일 서울 영등포구 산업은행 모습. 2026.12.05.",
+        "및 뱅킹 시스템에서 비정상적인 외부 접근 정황이 포착된 것으로 확인됐다. 금융위원회와 금융감독원은 사고 경위 파악 등을 위한 현장점검에 착수할 예정이다. 사진은 5일 서울 영등포구 산업은행 모습. 2026.12.05."
+      ],
+      "media_domains": [
+        "newsis.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChhsJFmmEEvPqFA2tp3Xg\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261205-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261205",
+        "url": "http://www.bizwnews.com/news/articleView.html?idxno=154170",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-05T12:24:00+09:00",
+      "collected_at": "2026-12-05T03:27:36.901Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.05 · 뉴스 화제성",
+        "headline": "[단독] 中 톈진대, '폐플라스틱 아세트산·수소 전환' 기술 개발…특허...",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "[단독] 中 톈진대, '폐플라스틱 아세트산·수소 전환' 기술 개발…특허..."
+      ],
+      "snippets": [
+        "광촉매는 빛에너지를 흡수해 화학반응을 촉진하는 물질이다. 연구진은 빛을 흡수한 황화카드뮴이 전자와 정공을 생성하는 원리를 이용했다. 이 과정에서 에틸렌글리콜을 아세트산으로 전환하고 수소를 동시에... "
+      ],
+      "media_domains": [
+        "bizwnews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChhsJFmmEEvPqFA2tp3Xg\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261205-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261205",
+        "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131413",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-05T12:10:00+09:00",
+      "collected_at": "2026-12-05T03:27:37.695Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.05 · 뉴스 화제성",
+        "headline": "KT 박윤영號 조직 쇄신…임원·상무보 줄이고 AX 힘 싣는다",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "KT 박윤영號 조직 쇄신…임원·상무보 줄이고 AX 힘 싣는다"
+      ],
+      "snippets": [
+        "IT부문에 Next IT추진본부를 신설해 차세대 IT 시스템 구축을 추진하고 데이터 거버넌스와 차세대 플랫폼 간 연계를 강화한다. 네트워크부문에는 차세대 운영지원시스템(Next OSS) 전담조직을 신설해 인프라와... "
+      ],
+      "media_domains": [
+        "ntoday.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChhsJFmmEEvPqFA2tp3Xg\"}"
+  }
+]

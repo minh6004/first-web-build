@@ -1,29 +1,7 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T10:57:50.450Z",
-  "summary": [
-    {
-      "id": "sector-0",
-      "name": "반도체",
-      "events": [
-        {
-          "name": "반도체(HS 8542) 수출 전년 동월 대비 +203.7%",
-          "direction": "up",
-          "strength": "강함"
-        },
-        {
-          "name": "삼성전자, 주식등의대량보유상황보고서(일반)",
-          "direction": "neutral",
-          "strength": "약함"
-        },
-        {
-          "name": "삼성전자, 임원ㆍ주요주주특정증권등소유상황보고서",
-          "direction": "neutral",
-          "strength": "약함"
-        }
-      ]
-    }
-  ],
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T03:27:41.832Z",
+  "summary": [],
   "events": [
     {
       "id": "kdata-202610-8542",
@@ -34,7 +12,7 @@
         "tier": 1
       },
       "event_datetime": "2026-10-01T12:00:00+09:00",
-      "collected_at": "2026-12-04T10:57:39.618Z",
+      "collected_at": "2026-12-05T03:27:32.864Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -99,7 +77,7 @@
         "tier": 1
       },
       "event_datetime": "2026-10-01T12:00:00+09:00",
-      "collected_at": "2026-12-04T10:57:41.207Z",
+      "collected_at": "2026-12-05T03:27:34.490Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -164,7 +142,7 @@
         "tier": 1
       },
       "event_datetime": "2026-10-01T12:00:00+09:00",
-      "collected_at": "2026-12-04T10:57:40.416Z",
+      "collected_at": "2026-12-05T03:27:33.675Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -229,7 +207,7 @@
         "tier": 1
       },
       "event_datetime": "2026-10-01T12:00:00+09:00",
-      "collected_at": "2026-12-04T10:57:42.002Z",
+      "collected_at": "2026-12-05T03:27:35.308Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -294,7 +272,7 @@
         "tier": 1
       },
       "event_datetime": "2026-12-04T12:00:00+09:00",
-      "collected_at": "2026-12-04T10:57:39.450Z",
+      "collected_at": "2026-12-05T03:27:33.131Z",
       "type": "macro_indicator",
       "category": "환율",
       "subject": {
@@ -361,7 +339,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-04T10:57:39.775Z",
+      "collected_at": "2026-12-05T03:27:33.423Z",
       "type": "macro_indicator",
       "category": "소비자물가",
       "subject": {
@@ -415,24 +393,24 @@
       "status": "active"
     },
     {
-      "id": "dart-20261204-000637",
+      "id": "sec-0001265521-0001493152-26-055464",
       "source": {
-        "type": "dart",
-        "ref_id": "20261204000637",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000637",
+        "type": "sec",
+        "ref_id": "0001265521",
+        "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055464/0001493152-26-055464-index.htm",
         "tier": 1
       },
-      "event_datetime": "2026-12-04T12:00:00+09:00",
-      "collected_at": "2026-12-04T10:57:50.336Z",
-      "type": "disclosure",
-      "category": "지분공시",
+      "event_datetime": "2026-12-04T16:00:00-04:00",
+      "collected_at": "2026-12-05T03:27:33.168Z",
+      "type": "ma",
+      "category": "인수합병",
       "subject": {
         "entity_type": "stock",
-        "code": "005930",
-        "name": "삼성전자",
-        "is_bellwether": true,
+        "code": "0001265521",
+        "name": "Polomar Health Services, Inc.",
+        "is_bellwether": false,
         "sectors": [
-          "반도체"
+          "미분류"
         ]
       },
       "metrics": {},
@@ -441,28 +419,28 @@
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 25
+        "priority_score": 10
       },
       "impact": {
         "direction": "neutral",
         "strength": "weak",
         "affected_sectors": [
           {
-            "sector": "반도체",
+            "sector": "미분류",
             "direction": "neutral",
-            "note": "지분공시"
+            "note": "인수합병"
           }
         ]
       },
       "content": {
-        "meta_line": "삼성전자 · 12.04 · 지분공시",
-        "headline": "삼성전자, 주식등의대량보유상황보고서(일반)",
+        "meta_line": "Polomar Health Services, Inc. · 12.04 · 인수합병",
+        "headline": "Polomar Health Services, Inc., 8-K 공시",
         "chips": [
-          "반도체→"
+          "미분류→"
         ],
         "horizon": {
-          "short_term": "자본 변동·지분 관련 공시는 단기적으로 주가에 직접적인 영향을 줄 수 있어요.",
-          "long_term": "지분 구조나 자본 조달 목적이 중장기적으로 어떤 의미를 갖는지 살펴볼 필요가 있어요."
+          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
+          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
         }
       },
       "reliability": {
@@ -474,24 +452,24 @@
       "status": "active"
     },
     {
-      "id": "dart-20261204-000176",
+      "id": "sec-0001100682-0000950103-26-018875",
       "source": {
-        "type": "dart",
-        "ref_id": "20261204000176",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176",
+        "type": "sec",
+        "ref_id": "0001100682",
+        "url": "https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/0000950103-26-018875-index.htm",
         "tier": 1
       },
-      "event_datetime": "2026-12-04T12:00:00+09:00",
-      "collected_at": "2026-12-04T10:57:50.336Z",
-      "type": "disclosure",
-      "category": "지분공시",
+      "event_datetime": "2026-12-04T16:00:00-04:00",
+      "collected_at": "2026-12-05T03:27:33.168Z",
+      "type": "ma",
+      "category": "인수합병",
       "subject": {
         "entity_type": "stock",
-        "code": "005930",
-        "name": "삼성전자",
-        "is_bellwether": true,
+        "code": "0001100682",
+        "name": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+        "is_bellwether": false,
         "sectors": [
-          "반도체"
+          "미분류"
         ]
       },
       "metrics": {},
@@ -500,28 +478,28 @@
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 25
+        "priority_score": 10
       },
       "impact": {
         "direction": "neutral",
         "strength": "weak",
         "affected_sectors": [
           {
-            "sector": "반도체",
+            "sector": "미분류",
             "direction": "neutral",
-            "note": "지분공시"
+            "note": "인수합병"
           }
         ]
       },
       "content": {
-        "meta_line": "삼성전자 · 12.04 · 지분공시",
-        "headline": "삼성전자, 임원ㆍ주요주주특정증권등소유상황보고서",
+        "meta_line": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC. · 12.04 · 인수합병",
+        "headline": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC., 8-K 공시",
         "chips": [
-          "반도체→"
+          "미분류→"
         ],
         "horizon": {
-          "short_term": "자본 변동·지분 관련 공시는 단기적으로 주가에 직접적인 영향을 줄 수 있어요.",
-          "long_term": "지분 구조나 자본 조달 목적이 중장기적으로 어떤 의미를 갖는지 살펴볼 필요가 있어요."
+          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
+          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
         }
       },
       "reliability": {
