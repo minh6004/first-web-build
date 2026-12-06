@@ -1,0 +1,488 @@
+[
+  {
+    "event": {
+      "id": "naver-20261206-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261206",
+        "url": "https://www.g-enews.com/view.php?ud=202612041530535827923c501012_1",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-06T12:02:00+09:00",
+      "collected_at": "2026-12-06T03:04:05.376Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.06 · 뉴스 화제성",
+        "headline": "[주간증시전망] 추세 전환 분수령…FOMC·CPI '슈퍼 목요일' 촉각",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "[주간증시전망] 추세 전환 분수령…FOMC·CPI '슈퍼 목요일' 촉각"
+      ],
+      "snippets": [
+        "10조7600억원 규모 증권시장안정펀드(증안펀드)의 출자금 납입 개시와 SK하이닉스의 자사주 매입 가속화가 하단을 지지했고, 11월 한국 수출(1216억달러·전년 대비 +100.2%)과 반도체 수출(+264.9%)이 역대 최대를... "
+      ],
+      "media_domains": [
+        "g-enews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjjK4H4Qidwm6u94BgtE\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261206-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261206",
+        "url": "https://n.news.naver.com/mnews/article/123/0002395548?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-06T11:47:00+09:00",
+      "collected_at": "2026-12-06T03:04:06.215Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 11,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.06 · 뉴스 화제성",
+        "headline": "\"벌 만큼 벌었다\"…증시 달군 부자들, 돈 빼서 향한 곳은",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "\"벌 만큼 벌었다\"…증시 달군 부자들, 돈 빼서 향한 곳은"
+      ],
+      "snippets": [
+        "보유 종목은 반도체·디스플레이(91.6%)가 압도적이었고 IT·소프트웨어(51.5%), 자동차·전기차(49.4%), 2차전지·배터리(36.9%), AI플랫폼·인프라(32.3%) 순이었다. 향후 유망 업종으로도 반도체·디스플레이(69.8... "
+      ],
+      "media_domains": [
+        "joseilbo.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjjK4H4Qidwm6u94BgtE\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261206-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261206",
+        "url": "http://www.kdfnews.com/news/articleView.html?idxno=191871",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-06T11:52:00+09:00",
+      "collected_at": "2026-12-06T03:04:06.978Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 3
+      },
+      "scoring": {
+        "surprise_score": 0.38,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 48
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.06 · 뉴스 화제성",
+        "headline": "무협 \"내년 수출 1조4000억달러\"…반도체·컴퓨터 30%대 증가 전망",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 3
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "무협 \"내년 수출 1조4000억달러\"…반도체·컴퓨터 30%대 증가 전망",
+        "무협 \"내년 수출 1조4000억달러…반도체·IT·선박 성장세\"",
+        "내년 韓 수출 1조4000억달러 전망…반도체 7000억달러 '사상 최대'"
+      ],
+      "snippets": [
+        "올해 1~10월 반도체를 제외한 수출도 전년 동기보다 20.2% 증가했다. 석유제품·컴퓨터·바이오헬스 등이 증가세에 기여했다. 무협은 내년 바이오헬스 수출도 11.1% 늘어날 것으로 전망했다.",
+        "로봇·바이오·우주항공·K-소비재 등으로 수출 저변을 넓혀야 한다\"고 말했다. 한편 올해 수출은 전년 대비 66.4% 증가한 1조1800억달러로 추산했다. 수입은 7850억달러로 같은 기간 24.2% 성장하고, 무역수지는 3950억달러... ",
+        "선박과 바이오헬스도 두 자릿수 증가율을 기록할 전망이다. 반면 자동차와 철강, 석유화학 등 일부 주력... 바이오헬스는 바이오시밀러 수요 확대와 위탁개발생산(CDMO) 생산능력 확충 등에 힘입어 11.1% 증가한... "
+      ],
+      "media_domains": [
+        "kdfnews.com",
+        "m-i.kr",
+        "ziksir.com"
+      ],
+      "corroboration_count": 3
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjjK4H4Qidwm6u94BgtE\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261206-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261206",
+        "url": "https://n.news.naver.com/mnews/article/018/0006420828?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-06T12:02:00+09:00",
+      "collected_at": "2026-12-06T03:04:07.756Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 3
+      },
+      "scoring": {
+        "surprise_score": 0.38,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 48
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.06 · 뉴스 화제성",
+        "headline": "금감원, 대부중개사이트 점검서 '개인정보 불법거래' 적발",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 3
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "금감원, 대부중개사이트 점검서 '개인정보 불법거래' 적발",
+        "대출 문의했더니 개인정보 불법거래…금감원, 대부중개사이트 위법행위...",
+        "대부중개사이트서 등록증 위조·개인정보 불법거래 적발…금감원 수사..."
+      ],
+      "snippets": [
+        "금융감독원이 경기도 특별사법경찰·인천시·포항시와 공동으로 대부중개사이트를 점검한 결과, 대부업... 점검결과 불법사금융업자가 대부업 등록증을 위조해 대부중개사이트에 위장가입하고 불법 대부광고를 하고 있는... ",
+        "com 온라인 대부중개사이트에서 대출을 원하는 금융소비자의 개인정보를 불법 거래하거나 대부업 등록증을 위조해 소비자를 유인하는 등의 위법행위가 금융당국에 적발됐다. 금융감독원은 경기도 특별사법경찰단과... ",
+        "금융감독원은 경기도 특별사법경찰단과 인천시, 포항시 등 지방자치단체와 대부중개사이트 및 사이트 내... 최근 대부중개사이트를 이용한 소비자가 불법사금융업자에게 연결돼 고금리 대출과 불법추심 등의 피해를 입는... "
+      ],
+      "media_domains": [
+        "edaily.co.kr",
+        "ajunews.com",
+        "dailian.co.kr"
+      ],
+      "corroboration_count": 3
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjjK4H4Qidwm6u94BgtE\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261206-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261206",
+        "url": "https://www.ajunews.com/view/20261206094734080",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-06T12:02:00+09:00",
+      "collected_at": "2026-12-06T03:04:08.525Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.06 · 뉴스 화제성",
+        "headline": "정부, 중동 3개국 녹색산업 수주 지원…물·에너지 시장 공략",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "정부, 중동 3개국 녹색산업 수주 지원…물·에너지 시장 공략"
+      ],
+      "snippets": [
+        "[사진=기후에너지환경부] 정부가 아랍에미리트(UAE)에서 열리는 유엔 물 회의를 계기로 중동 주요 3개국을 대상으로 국내 물·에너지 기업의 해외 진출과 수주 지원에 나선다. 기후에너지환경부는 금한승 제1차관이... "
+      ],
+      "media_domains": [
+        "ajunews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjjK4H4Qidwm6u94BgtE\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261206-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261206",
+        "url": "https://n.news.naver.com/mnews/article/366/0001209688?sid=104",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-06T11:21:00+09:00",
+      "collected_at": "2026-12-06T03:04:09.310Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 3
+      },
+      "scoring": {
+        "surprise_score": 0.38,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 48
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.06 · 뉴스 화제성",
+        "headline": "美 캘리포니아, 내년 1월부터 인간 상담원 연결 의무화",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 3
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "美 캘리포니아, 내년 1월부터 인간 상담원 연결 의무화",
+        "'AI 말고 사람 연결해줘'…美 캘리포니아, 인간 상담원 연결 의무화",
+        "\"AI 상담원 답답했죠?\"…美캘리포니아, 인간 상담원 연결 의무화"
+      ],
+      "snippets": [
+        "5일(현지 시각) 미국 정보기술(IT) 전문매체 아르스테크니카에 따르면 캘리포니아주는 내년 1월 1일부터 이... 관계없이 간단한 요구사항도 해결받지 못하는 고객 서비스 플랫폼에 불만을 토로하기 때문”이라고 지적했다.",
+        "캘리포니아주에서는 '고객 서비스 챗봇 법'(AB1609)이 내년 1월 1일부터 시행된다고 미국 정보기술(IT)... 관계없이 간단한 요구사항도 해결 받지 못하는 고객 서비스 플랫폼에 불만을 토로하기 때문\"이라고 지적했습니다.",
+        "캘리포니아주에서는 '고객 서비스 챗봇 법'(AB1609)이 내년 1월 1일부터 시행된다고 미국 정보기술(IT)... 관계없이 간단한 요구사항도 해결 받지 못하는 고객 서비스 플랫폼에 불만을 토로하기 때문\"이라고 지적했다."
+      ],
+      "media_domains": [
+        "biz.chosun.com",
+        "biz.sbs.co.kr",
+        "yna.co.kr"
+      ],
+      "corroboration_count": 3
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChjjK4H4Qidwm6u94BgtE\"}"
+  }
+]
