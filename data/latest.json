@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T03:04:09.442Z",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T03:07:32.704Z",
   "summary": [],
   "events": [
     {
@@ -12,7 +12,7 @@
         "tier": 1
       },
       "event_datetime": "2026-10-01T12:00:00+09:00",
-      "collected_at": "2026-12-06T03:04:05.397Z",
+      "collected_at": "2026-12-07T03:07:28.311Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -77,7 +77,7 @@
         "tier": 1
       },
       "event_datetime": "2026-10-01T12:00:00+09:00",
-      "collected_at": "2026-12-06T03:04:06.788Z",
+      "collected_at": "2026-12-07T03:07:29.990Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -142,7 +142,7 @@
         "tier": 1
       },
       "event_datetime": "2026-10-01T12:00:00+09:00",
-      "collected_at": "2026-12-06T03:04:06.090Z",
+      "collected_at": "2026-12-07T03:07:29.152Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -207,7 +207,7 @@
         "tier": 1
       },
       "event_datetime": "2026-10-01T12:00:00+09:00",
-      "collected_at": "2026-12-06T03:04:07.483Z",
+      "collected_at": "2026-12-07T03:07:30.839Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -264,15 +264,15 @@
       "status": "active"
     },
     {
-      "id": "ecos-fx-20261204",
+      "id": "ecos-fx-20261207",
       "source": {
         "type": "ecos",
-        "ref_id": "fx-usd-20261204",
+        "ref_id": "fx-usd-20261207",
         "url": "https://ecos.bok.or.kr/",
         "tier": 1
       },
-      "event_datetime": "2026-12-04T12:00:00+09:00",
-      "collected_at": "2026-12-06T03:04:05.017Z",
+      "event_datetime": "2026-12-07T12:00:00+09:00",
+      "collected_at": "2026-12-07T03:07:28.405Z",
       "type": "macro_indicator",
       "category": "환율",
       "subject": {
@@ -286,15 +286,15 @@
         ]
       },
       "metrics": {
-        "fx_value_krw": 1321,
-        "fx_change_pct": -0.4
+        "fx_value_krw": 1317.3,
+        "fx_change_pct": -0.3
       },
       "scoring": {
-        "surprise_score": 0.2,
+        "surprise_score": 0.15,
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 45
+        "priority_score": 42
       },
       "impact": {
         "direction": "down",
@@ -311,14 +311,14 @@
         ]
       },
       "content": {
-        "meta_line": "원/달러 환율 · 12.04 · 환율",
-        "headline": "원/달러 환율 1321원 (전일 대비 -0.4%)",
+        "meta_line": "원/달러 환율 · 12.07 · 환율",
+        "headline": "원/달러 환율 1317.3원 (전일 대비 -0.3%)",
         "chips": [
           "수출주↓",
           "여행↑"
         ],
         "horizon": {
-          "short_term": "원/달러 환율이 전일 대비 0.4% 내려(원화 강세) 단기적으로 수입 물가 부담이 줄어들 수 있어요.",
+          "short_term": "원/달러 환율이 전일 대비 0.3% 내려(원화 강세) 단기적으로 수입 물가 부담이 줄어들 수 있어요.",
           "long_term": "원화 강세가 이어지면 수출 기업의 가격 경쟁력에는 부담이 될 수 있어요."
         }
       },
@@ -339,7 +339,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-06T03:04:05.292Z",
+      "collected_at": "2026-12-07T03:07:28.722Z",
       "type": "macro_indicator",
       "category": "소비자물가",
       "subject": {
@@ -382,6 +382,124 @@
         "horizon": {
           "short_term": "소비자물가 상승률(전년동월대비 2.7%)이 전월보다 낮아져 단기적으로 금리 인하 기대가 커질 수 있어요.",
           "long_term": "물가 둔화가 추세로 이어지는지가 다음 통화정책 결정에 중요한 근거가 돼요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "dart-20261207-900312",
+      "source": {
+        "type": "dart",
+        "ref_id": "20261207900312",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900312",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-07T12:00:00+09:00",
+      "collected_at": "2026-12-07T03:07:31.876Z",
+      "type": "contract",
+      "category": "수시공시",
+      "subject": {
+        "entity_type": "stock",
+        "code": "098070",
+        "name": "한텍",
+        "is_bellwether": false,
+        "sectors": [
+          "미분류"
+        ]
+      },
+      "metrics": {},
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 5
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "미분류",
+            "direction": "neutral",
+            "note": "수시공시"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "한텍 · 12.07 · 수시공시",
+        "headline": "한텍, [기재정정]단일판매ㆍ공급계약체결              ",
+        "chips": [
+          "미분류→"
+        ],
+        "horizon": {
+          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
+          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "dart-20261207-900292",
+      "source": {
+        "type": "dart",
+        "ref_id": "20261207900292",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900292",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-07T12:00:00+09:00",
+      "collected_at": "2026-12-07T03:07:31.876Z",
+      "type": "contract",
+      "category": "수시공시",
+      "subject": {
+        "entity_type": "stock",
+        "code": "391710",
+        "name": "코닉오토메이션",
+        "is_bellwether": false,
+        "sectors": [
+          "미분류"
+        ]
+      },
+      "metrics": {},
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 5
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "미분류",
+            "direction": "neutral",
+            "note": "수시공시"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "코닉오토메이션 · 12.07 · 수시공시",
+        "headline": "코닉오토메이션, 단일판매ㆍ공급계약체결              ",
+        "chips": [
+          "미분류→"
+        ],
+        "horizon": {
+          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
+          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
         }
       },
       "reliability": {
