@@ -1,0 +1,473 @@
+[
+  {
+    "event": {
+      "id": "naver-20261210-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261210",
+        "url": "https://n.news.naver.com/mnews/article/032/0003488294?sid=105",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-10T19:12:00+09:00",
+      "collected_at": "2026-12-10T10:14:28.352Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.10 · 뉴스 화제성",
+        "headline": "SK하이닉스, 말레이시아에 반도체 후공정 팹 조성",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "SK하이닉스, 말레이시아에 반도체 후공정 팹 조성"
+      ],
+      "snippets": [
+        "SK하이닉스가 말레이시아에 메모리 반도체 후공정(패키징) 생산 거점을 새로 조성한다. 10일 업계에 따르면... 말레이시아에는 인텔, 마이크론 등의 후공정 팹을 비롯해 반도체 후공정 기업들이 밀집해 있다."
+      ],
+      "media_domains": [
+        "khan.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChssP2G6VZ2UaABSnRh5x\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261210-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261210",
+        "url": "https://m.sports.naver.com/kfootball/article/109/0005651941",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-10T19:00:00+09:00",
+      "collected_at": "2026-12-10T10:14:29.251Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.10 · 뉴스 화제성",
+        "headline": "\"안녕하세요, 감사합니다\" 한국말 잊지 않은 벤투 감독의 첫인사...'태극...",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "\"안녕하세요, 감사합니다\" 한국말 잊지 않은 벤투 감독의 첫인사...'태극..."
+      ],
+      "snippets": [
+        "카타르 월드컵 당시엔 벤투 감독이 조별리그 2차전 가나전에서 퇴장당하면서 포르투갈과 최종전에서 대신... 이후 비자 발급 등 행정 절차를 마무리하고 선수단과 함께 해외 전지훈련을 떠나 본격적으로 2027시즌 준비에... "
+      ],
+      "media_domains": [
+        "osen.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChssP2G6VZ2UaABSnRh5x\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261210-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261210",
+        "url": "https://www.nspna.com/news/?mode=view&newsid=840077",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-10T19:06:00+09:00",
+      "collected_at": "2026-12-10T10:14:30.055Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.10 · 뉴스 화제성",
+        "headline": "화성시, 2027년 국비 1조882억원 인프라 확충 나선다",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "화성시, 2027년 국비 1조882억원 인프라 확충 나선다",
+        "화성시, 내년 국비 1조882억원 확보…광역교통망·생활 인프라 확충 탄..."
+      ],
+      "snippets": [
+        "환경 분야에서는 화성·오산 하수처리수 재이용(170억원), 남양 하수처리구역 하수관로 설치(88억원), 화성바이오밸리 일반산단 공공폐수처리시설 증설(29억원) 예산이 확보됐다. 국가 직접 추진 사업인 궁평리지구... ",
+        "환경 분야에서는 ▲화성·오산 하수처리수 재이용사업 170억 원 ▲남양 하수처리구역 하수관로 설치공사 88억 원 ▲화성바이오밸리 일반산업단지 공공폐수처리시설 증설사업 29억 원을 확보했다. 이를 통해... "
+      ],
+      "media_domains": [
+        "nspna.com",
+        "ekn.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChssP2G6VZ2UaABSnRh5x\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261210-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261210",
+        "url": "https://www.tokenpost.kr/news/cryptocurrency/452718",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-10T19:12:00+09:00",
+      "collected_at": "2026-12-10T10:14:30.840Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.10 · 뉴스 화제성",
+        "headline": "연준 금리 인상에도 물가 전망 악화…저신용 대출 부도 우려",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "연준 금리 인상에도 물가 전망 악화…저신용 대출 부도 우려"
+      ],
+      "snippets": [
+        "그는 연준 의장이 금융 여건을 긴축해야 한다고 언급한 점을 들어 이번 회의가 최근 기억하는 회의 가운데 가장 매파적인 축에 속한다고 평가했다. 의장이 특히 저신용 부채의 금리 스프레드 움직임도 인식하고... "
+      ],
+      "media_domains": [
+        "tokenpost.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChssP2G6VZ2UaABSnRh5x\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261210-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261210",
+        "url": "https://n.news.naver.com/mnews/article/658/0000163645?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-10T19:13:00+09:00",
+      "collected_at": "2026-12-10T10:14:31.671Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.10 · 뉴스 화제성",
+        "headline": "부산항, 청정에너지 공급거점 전환 추진",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "부산항, 청정에너지 공급거점 전환 추진"
+      ],
+      "snippets": [
+        "청정에너지 공급과 녹색 신산업 육성을 위한 핵심 거점으로 전환한다. 이를 통해 2035년 기준 연간 6000만ｔ 규모의 탄소 감축에 기여한다는 목표다. 해양수산부는 국가 에너지 전환과 산업·물류 분야 탈탄소화를 위해... "
+      ],
+      "media_domains": [
+        "kookje.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChssP2G6VZ2UaABSnRh5x\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261210-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261210",
+        "url": "https://www.mfgkr.com/news/articleView.html?idxno=28574",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-10T19:08:00+09:00",
+      "collected_at": "2026-12-10T10:14:32.612Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.10 · 뉴스 화제성",
+        "headline": "\"AI 실증 5건 중 실제 운영은 1건 이하\"…슈나이더 일렉트릭·옴디아 조...",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "\"AI 실증 5건 중 실제 운영은 1건 이하\"…슈나이더 일렉트릭·옴디아 조..."
+      ],
+      "snippets": [
+        "슈나이더 일렉트릭과 시장조사기관 옴디아(Omdia)가 유럽·북미·아시아태평양 지역의 IT·경영 부문... 기업당 평균 6~7곳의 파트너와 협력했으며, 여기에는 클라우드·인프라 공급업체, 소프트웨어 플랫폼 기업... "
+      ],
+      "media_domains": [
+        "mfgkr.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChssP2G6VZ2UaABSnRh5x\"}"
+  }
+]
