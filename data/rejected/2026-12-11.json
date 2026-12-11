@@ -1,0 +1,478 @@
+[
+  {
+    "event": {
+      "id": "naver-20261211-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261211",
+        "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364258",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-11T20:14:00+09:00",
+      "collected_at": "2026-12-11T11:27:08.845Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.11 · 뉴스 화제성",
+        "headline": "두산家 5세, 그룹 미래사업 전면에… 박상수·박상우 나란히 상무 승진",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "두산家 5세, 그룹 미래사업 전면에… 박상수·박상우 나란히 상무 승진",
+        "두산家 5세 박상수·박상우, 나란히 상무 승진"
+      ],
+      "snippets": [
+        "박정원 두산그룹 회장 장남인 박상수 상무는 SK실트론 인수와 연계한 반도체 소재 사업 개발을, 박지원 그룹 부회장 장남인 박상우 상무는 그룹 차원 전략사업 발굴과 육성을 맡는다. 두산이 반도체와 첨단소재 등으로... ",
+        "두 사람은 각각 반도체 웨이퍼 사업과 그룹의 미래 성장동력 발굴을 담당한다. 두산그룹은 11일 ㈜두산을... 박 상무는 반도체 웨이퍼 사업의 개발과 연구기획을 담당한다. 1994년생인 박상우 상무는 미국 시카고대에서... "
+      ],
+      "media_domains": [
+        "biztribune.co.kr",
+        "newscj.com"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChurjmLPa36uibrHQiLmu\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261211-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261211",
+        "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198918",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-11T14:04:00+09:00",
+      "collected_at": "2026-12-11T11:27:09.771Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.11 · 뉴스 화제성",
+        "headline": "프로야구 10개 구단, 내년 1·2차 스프링캠프 장소 공개… 어디로?",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "프로야구 10개 구단, 내년 1·2차 스프링캠프 장소 공개… 어디로?",
+        "프로야구 10개 구단, 내년 스프링캠프 어디로... 미국 본토행은 LG·SSG뿐"
+      ],
+      "snippets": [
+        "LG와 SSG는 각각 미국 애리조나주 스코츠데일과 플로리다주 비로비치에서 1차 전지훈련에 나선다. 반면... 키움은 별도의 이동 없이 1차 캠프부터 2차 훈련까지 가오슝에서 일정을 소화한다. 이는 다른 9개 구단이 일본... ",
+        "LG는 애리조나주 스코츠데일에서, SSG는 플로리다주 비로비치에서 1차 전지훈련을 한다. 나머지 8개 구단은... 특히 키움은 1·2차 훈련 모두 가오슝에서 소화할 예정이다. KIA와 롯데는 일본을 1차 훈련지로 택했다.... "
+      ],
+      "media_domains": [
+        "ggilbo.com",
+        "hankookilbo.com"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChurjmLPa36uibrHQiLmu\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261211-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261211",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299116",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-11T20:26:00+09:00",
+      "collected_at": "2026-12-11T11:27:10.546Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.11 · 뉴스 화제성",
+        "headline": "에임드바이오, 공매도 과열종목 지정기간 2026년 12월 14일 연장",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "에임드바이오, 공매도 과열종목 지정기간 2026년 12월 14일 연장",
+        "에이프릴바이오, 공매도 과열종목 지정기간 2026년 12월 14일 연장"
+      ],
+      "snippets": [
+        "한국거래소, 에임드바이오에 대해 연장일 1일간 정규·시간외시장 공매도 거래 금지 조치. 에임드바이오(0009K0)가 한국거래소 코스닥시장본부의 공매도 과열종목 지정기간 연장에 따라 공매도 거래가 일시적으로... ",
+        "에이프릴바이오(397030)가 한국거래소의 공매도 과열종목 지정 기간 연장으로 공매도 거래가 일시... 에이프릴바이오가 공매도 과열종목으로 지정된 기간이 연장돼, 2026년 12월 14일 하루 동안 정규시장과... "
+      ],
+      "media_domains": [
+        "topstarnews.net"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChurjmLPa36uibrHQiLmu\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261211-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261211",
+        "url": "https://www.bzeronews.com/news/articleView.html?idxno=826712",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-11T20:26:00+09:00",
+      "collected_at": "2026-12-11T11:27:11.318Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.11 · 뉴스 화제성",
+        "headline": "충북도 내년 살림살이 손질…'16억3791만원' 삭감",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "충북도 내년 살림살이 손질…'16억3791만원' 삭감"
+      ],
+      "snippets": [
+        "이 밖에 충북창업펀드 재원 조달, 금융복지상담 체계, 인구감소지역 학습 지원, AI 도정 모니터링 시스템의 개인정보 보호와 정보보안 대책도 논의됐다. 김외식 위원장은 \"어려운 재정 여건 속에서 한정된 재원이... "
+      ],
+      "media_domains": [
+        "bzeronews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChurjmLPa36uibrHQiLmu\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261211-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261211",
+        "url": "https://www.vegannews.co.kr/news/article.html?no=420313",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-11T20:26:00+09:00",
+      "collected_at": "2026-12-11T11:27:12.124Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.11 · 뉴스 화제성",
+        "headline": "“물이라고 쓰였는데…” 아이스팩, 성분 따라 배출 달라",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "“물이라고 쓰였는데…” 아이스팩, 성분 따라 배출 달라"
+      ],
+      "snippets": [
+        "기후에너지환경부의 분리배출 안내와 원주시 안내도 젤형은 자르지 않고 종량제봉투에 버리도록 구분한다. 따라서 포장 겉모양만 보고 판단하기보다 냉매 표시를 먼저 확인해야 한다. 원주시는 젤형 아이스팩과 물 타입... "
+      ],
+      "media_domains": [
+        "vegannews.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChurjmLPa36uibrHQiLmu\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261211-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261211",
+        "url": "http://www.newsmp.com/news/articleView.html?idxno=259866",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-11T20:02:00+09:00",
+      "collected_at": "2026-12-11T11:27:12.905Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.11 · 뉴스 화제성",
+        "headline": "서미화 의원ㆍ장인수 교수, 2026 한의혜민대상 공동 수상 外",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "서미화 의원ㆍ장인수 교수, 2026 한의혜민대상 공동 수상 外"
+      ],
+      "snippets": [
+        "병원은 업무 개선 효과, 해결 방안의 구체성과 개발 가능성, IT 자원 활용 효율성, 법적ㆍ보안 적합성 등을... 최우수상은 임상시험센터 박서윤 유닛매니저의 '임상시험 매칭 플랫폼'(환자와 적합한 임상시험 연결)과... "
+      ],
+      "media_domains": [
+        "newsmp.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChurjmLPa36uibrHQiLmu\"}"
+  }
+]

@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T11:27:28.850Z",
+  "summary": [
+    {
+      "id": "sector-0",
+      "name": "에너지",
+      "events": [
+        {
+          "name": "에너지(HS 2709) 수입 전년 동월 대비 +72.3%",
+          "direction": "up",
+          "strength": "강함"
+        },
+        {
+          "name": "S-Oil, 단일판매ㆍ공급계약체결              ",
+          "direction": "neutral",
+          "strength": "약함"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "kdata-202611-8542",
+      "source": {
+        "type": "kdata",
+        "ref_id": "8542-202611",
+        "url": "https://unipass.customs.go.kr/ets/index_.do",
+        "tier": 1
+      },
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2026-12-11T11:27:08.819Z",
+      "type": "macro_indicator",
+      "category": "수출입동향",
+      "subject": {
+        "entity_type": "sector",
+        "code": "8542",
+        "name": "반도체(집적회로(반도체))",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "export_value_usd": 45768872006,
+        "import_value_usd": 12143301703,
+        "trade_balance_usd": 33625570303,
+        "export_value_yoy_pct": 228,
+        "import_value_yoy_pct": 137.9
+      },
+      "scoring": {
+        "surprise_score": 1,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 93
+      },
+      "impact": {
+        "direction": "up",
+        "strength": "strong",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "up",
+            "note": "수출입동향"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 · 2026.11 · 수출입동향",
+        "headline": "반도체(HS 8542) 수출 전년 동월 대비 +228%",
+        "chips": [
+          "반도체↑"
+        ],
+        "horizon": {
+          "short_term": "반도체 수출이 전년 동월 대비 늘어나 관련 업종 심리에 단기적으로 긍정적일 수 있어요.",
+          "long_term": "이 증가세가 다음 달에도 이어지는지가 중장기 업황 판단의 핵심이에요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "kdata-202611-8507",
+      "source": {
+        "type": "kdata",
+        "ref_id": "8507-202611",
+        "url": "https://unipass.customs.go.kr/ets/index_.do",
+        "tier": 1
+      },
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2026-12-11T11:27:09.432Z",
+      "type": "macro_indicator",
+      "category": "수출입동향",
+      "subject": {
+        "entity_type": "sector",
+        "code": "8507",
+        "name": "2차전지(축전지(2차전지))",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "export_value_usd": 823797579,
+        "import_value_usd": 731530906,
+        "trade_balance_usd": 92266673,
+        "export_value_yoy_pct": 22.5,
+        "import_value_yoy_pct": 51.3
+      },
+      "scoring": {
+        "surprise_score": 1,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 93
+      },
+      "impact": {
+        "direction": "up",
+        "strength": "strong",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "up",
+            "note": "수출입동향"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 · 2026.11 · 수출입동향",
+        "headline": "2차전지(HS 8507) 수출 전년 동월 대비 +22.5%",
+        "chips": [
+          "2차전지↑"
+        ],
+        "horizon": {
+          "short_term": "2차전지 수출이 전년 동월 대비 늘어나 관련 업종 심리에 단기적으로 긍정적일 수 있어요.",
+          "long_term": "이 증가세가 다음 달에도 이어지는지가 중장기 업황 판단의 핵심이에요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "kdata-202611-2709",
+      "source": {
+        "type": "kdata",
+        "ref_id": "2709-202611",
+        "url": "https://unipass.customs.go.kr/ets/index_.do",
+        "tier": 1
+      },
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2026-12-11T11:27:10.043Z",
+      "type": "macro_indicator",
+      "category": "수출입동향",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2709",
+        "name": "에너지(원유)",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "export_value_usd": 0,
+        "import_value_usd": 9632188402,
+        "trade_balance_usd": -9632188402,
+        "export_value_yoy_pct": null,
+        "import_value_yoy_pct": 72.3
+      },
+      "scoring": {
+        "surprise_score": 1,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 93
+      },
+      "impact": {
+        "direction": "up",
+        "strength": "strong",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "up",
+            "note": "수출입동향"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 · 2026.11 · 수출입동향",
+        "headline": "에너지(HS 2709) 수입 전년 동월 대비 +72.3%",
+        "chips": [
+          "에너지↑"
+        ],
+        "horizon": {
+          "short_term": "에너지 수입이 전년 동월 대비 늘어나 관련 업종 심리에 단기적으로 긍정적일 수 있어요.",
+          "long_term": "이 증가세가 다음 달에도 이어지는지가 중장기 업황 판단의 핵심이에요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "kdata-202611-3004",
+      "source": {
+        "type": "kdata",
+        "ref_id": "3004-202611",
+        "url": "https://unipass.customs.go.kr/ets/index_.do",
+        "tier": 1
+      },
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2026-12-11T11:27:10.664Z",
+      "type": "macro_indicator",
+      "category": "수출입동향",
+      "subject": {
+        "entity_type": "sector",
+        "code": "3004",
+        "name": "바이오(의약품)",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "export_value_usd": 91999529,
+        "import_value_usd": 560858409,
+        "trade_balance_usd": -468858880,
+        "export_value_yoy_pct": 13.3,
+        "import_value_yoy_pct": 29.2
+      },
+      "scoring": {
+        "surprise_score": 0.58,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 68
+      },
+      "impact": {
+        "direction": "up",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "up",
+            "note": "수출입동향"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 · 2026.11 · 수출입동향",
+        "headline": "바이오(HS 3004) 수출 전년 동월 대비 +13.3%",
+        "chips": [
+          "바이오↑"
+        ],
+        "horizon": {
+          "short_term": "바이오 수출이 전년 동월 대비 늘어나 관련 업종 심리에 단기적으로 긍정적일 수 있어요.",
+          "long_term": "이 증가세가 다음 달에도 이어지는지가 중장기 업황 판단의 핵심이에요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "ecos-cpi-202611",
+      "source": {
+        "type": "ecos",
+        "ref_id": "cpi-202611",
+        "url": "https://ecos.bok.or.kr/",
+        "tier": 1
+      },
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2026-12-11T11:27:09.330Z",
+      "type": "macro_indicator",
+      "category": "소비자물가",
+      "subject": {
+        "entity_type": "macro",
+        "code": "KR-CPI",
+        "name": "소비자물가지수(CPI)",
+        "is_bellwether": true,
+        "sectors": [
+          "성장주"
+        ]
+      },
+      "metrics": {
+        "cpi_yoy_pct": 2.7,
+        "cpi_yoy_pct_prev_month": 2.8,
+        "cpi_yoy_accel_pct_point": -0.1
+      },
+      "scoring": {
+        "surprise_score": 0.1,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 39
+      },
+      "impact": {
+        "direction": "down",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "성장주",
+            "direction": "up"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "소비자물가지수(CPI) · 11월 · 소비자물가",
+        "headline": "소비자물가 전년동월대비 2.7% (전월 2.8%에서 둔화)",
+        "chips": [
+          "성장주↑"
+        ],
+        "horizon": {
+          "short_term": "소비자물가 상승률(전년동월대비 2.7%)이 전월보다 낮아져 단기적으로 금리 인하 기대가 커질 수 있어요.",
+          "long_term": "물가 둔화가 추세로 이어지는지가 다음 통화정책 결정에 중요한 근거가 돼요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "ecos-fx-20261211",
+      "source": {
+        "type": "ecos",
+        "ref_id": "fx-usd-20261211",
+        "url": "https://ecos.bok.or.kr/",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-11T12:00:00+09:00",
+      "collected_at": "2026-12-11T11:27:08.980Z",
+      "type": "macro_indicator",
+      "category": "환율",
+      "subject": {
+        "entity_type": "macro",
+        "code": "KR-USD-FX",
+        "name": "원/달러 환율",
+        "is_bellwether": true,
+        "sectors": [
+          "수출주"
+        ]
+      },
+      "metrics": {
+        "fx_value_krw": 1319.6,
+        "fx_change_pct": 0
+      },
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "수출주",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "원/달러 환율 · 12.11 · 환율",
+        "headline": "원/달러 환율 1319.6원 (전일 대비 +0%)",
+        "chips": [
+          "수출주→"
+        ],
+        "horizon": {
+          "short_term": "원/달러 환율이 전일과 비슷한 수준을 유지했어요.",
+          "long_term": "뚜렷한 방향성이 나타나는지 다음 거래일을 지켜볼 필요가 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "dart-20261211-800354",
+      "source": {
+        "type": "dart",
+        "ref_id": "20261211800354",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800354",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-11T12:00:00+09:00",
+      "collected_at": "2026-12-11T11:27:28.776Z",
+      "type": "contract",
+      "category": "수시공시",
+      "subject": {
+        "entity_type": "stock",
+        "code": "010950",
+        "name": "S-Oil",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {},
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 30
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral",
+            "note": "수시공시"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "S-Oil · 12.11 · 수시공시",
+        "headline": "S-Oil, 단일판매ㆍ공급계약체결              ",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
+          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "dart-20261211-000560",
+      "source": {
+        "type": "dart",
+        "ref_id": "20261211000560",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000560",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-11T12:00:00+09:00",
+      "collected_at": "2026-12-11T11:27:28.775Z",
+      "type": "ma",
+      "category": "인수합병",
+      "subject": {
+        "entity_type": "stock",
+        "code": "122450",
+        "name": "KX",
+        "is_bellwether": false,
+        "sectors": [
+          "미분류"
+        ]
+      },
+      "metrics": {},
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 10
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "미분류",
+            "direction": "neutral",
+            "note": "인수합병"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "KX · 12.11 · 인수합병",
+        "headline": "KX, 주요사항보고서(회사합병결정)",
+        "chips": [
+          "미분류→"
+        ],
+        "horizon": {
+          "short_term": "인수합병·분할 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
+          "long_term": "거래가 실제로 완료되는지, 사업 구조가 어떻게 재편되는지가 중장기 관점에서 중요해요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    }
+  ]
+}
