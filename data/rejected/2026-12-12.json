@@ -1,0 +1,485 @@
+[
+  {
+    "event": {
+      "id": "naver-20261212-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261212",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=570705",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-12T20:42:00+09:00",
+      "collected_at": "2026-12-12T11:45:28.489Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.12 · 뉴스 화제성",
+        "headline": "광양경자청, 일본 소부장 기업 유치…반도체 공급망 확대 모색",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "광양경자청, 일본 소부장 기업 유치…반도체 공급망 확대 모색"
+      ],
+      "snippets": [
+        "유치와 반도체 전후방산업의 공급망 확대에 나섰다. 광양만권경제자유구역청(청장 구충곤)은 11일 일본... 대만 반도체기업 TSMC 생산시설이 들어선 구마모토 지역의 반도체 연관기업 유치 전략 분석 등을 포함했다.... "
+      ],
+      "media_domains": [
+        "joongangenews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwmvacTMGfzpRbebn316\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261212-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261212",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=570705",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-12T20:42:00+09:00",
+      "collected_at": "2026-12-12T11:45:29.527Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 10,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.12 · 뉴스 화제성",
+        "headline": "광양경자청, 일본 소부장 기업 유치…반도체 공급망 확대 모색",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "광양경자청, 일본 소부장 기업 유치…반도체 공급망 확대 모색"
+      ],
+      "snippets": [
+        "앞서 광양경자청은 지난 8일 제2차 광양만권경제자유구역 발전계획 수립 연구용역 최종보고회에서도 기존 철강·석유화학 산업의 친환경·고부가가치 전환과 이차전지·미래모빌리티 산업 육성을 주요 발전 방향으로... "
+      ],
+      "media_domains": [
+        "joongangenews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwmvacTMGfzpRbebn316\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261212-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261212",
+        "url": "https://www.insight.co.kr/news/585909",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-12T17:28:00+09:00",
+      "collected_at": "2026-12-12T11:45:30.342Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.12 · 뉴스 화제성",
+        "headline": "이창동 감독 '가능한 사랑', 영국 BBC 선정 '올해 최고의 영화' 올랐다",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "이창동 감독 '가능한 사랑', 영국 BBC 선정 '올해 최고의 영화' 올랐다",
+        "이창동 감독 '가능한 사랑', 영국 BBC도 호평…올해의 영화 선정"
+      ],
+      "snippets": [
+        "가장 먼저 소개된 작품은 다큐멘터리 영화 '유 캔 씨 에브리씽'이었다.이 영화는 투자자 사기 등의 혐의로 지난 2022년 징역형을 선고받은 미국 바이오기업 테라노스의 창업자 엘리자베스 홈스의 이야기를 다룬 작품이다.",
+        "미국 바이오기업 테라노스 창업자 엘리자베스 홈스의 이야기를 다룬 다큐멘터리 '유 캔 시 에브리씽'을 비롯해 샘 올트먼 오픈AI 최고경영자의 해임과 복귀 사건을 소재로 한 '아티피셜', 영국 배우 이언 찰슨의 실화를... "
+      ],
+      "media_domains": [
+        "insight.co.kr",
+        "mdtoday.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwmvacTMGfzpRbebn316\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261212-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261212",
+        "url": "https://m.sports.naver.com/volleyball/article/117/0004132809",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-12T20:42:00+09:00",
+      "collected_at": "2026-12-12T11:45:31.099Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.12 · 뉴스 화제성",
+        "headline": "'이럴 수가' 14-11→14-16 뒤집히다니, 한국전력 무슨 일이…감독 고개 ...",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "'이럴 수가' 14-11→14-16 뒤집히다니, 한국전력 무슨 일이…감독 고개 ..."
+      ],
+      "snippets": [
+        "\"제 잘못입니다.\" 석진욱 감독이 이끄는 한국전력은 12일 수원체육관에서 열린 HK흥국금융 2026-2027 V-리그 남자부 2라운드 삼성화재와 경기에서 세트스코어 2-3(23-25, 25-21, 23-25, 25-19, 14-16)으로 패하면서 3연승에... "
+      ],
+      "media_domains": [
+        "mydaily.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwmvacTMGfzpRbebn316\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261212-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261212",
+        "url": "https://n.news.naver.com/mnews/article/056/0012312082?sid=104",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-12T20:19:00+09:00",
+      "collected_at": "2026-12-12T11:45:31.895Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.12 · 뉴스 화제성",
+        "headline": "영국 버넘, 10년 국가 발전 계획 세워…“국민 생활에 실질적 혜택 줄 것...",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "영국 버넘, 10년 국가 발전 계획 세워…“국민 생활에 실질적 혜택 줄 것...",
+        "10년 계획 내놓는 英버넘 \"국민 생활에 실질적 혜택 줄 것\""
+      ],
+      "snippets": [
+        "이번 10년 계획에는 지방분권부터 인공지능(AI) 발전 방향, 산업 재활성화, 사회복지, 주택, 에너지, 상하수도 문제까지 다양한 청사진이 담길 예정입니다. 영국과 유럽연합(EU)의 장기적 관계에 대한 옵션들도 포함될... ",
+        "산업계 \"에너지·수도 공공통제 포함되면 투자 위축 우려\" 김지연 특파원 = 유럽에서 공공 서비스와 생활비... 10년 계획에는 지방분권부터 인공지능(AI) 발전 방향, 산업 재활성화, 사회복지, 주택, 에너지, 상하수도... "
+      ],
+      "media_domains": [
+        "news.kbs.co.kr",
+        "yna.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwmvacTMGfzpRbebn316\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261212-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261212",
+        "url": "https://n.news.naver.com/mnews/article/119/0003165699?sid=105",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-12T11:45:00+09:00",
+      "collected_at": "2026-12-12T11:45:32.688Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 4
+      },
+      "scoring": {
+        "surprise_score": 0.5,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 55
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.12 · 뉴스 화제성",
+        "headline": "메타 AI 비서 '뮤즈', EU 27개국 앱스토어 1위…출시 사흘 만",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 4
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "메타 AI 비서 '뮤즈', EU 27개국 앱스토어 1위…출시 사흘 만",
+        "메타 AI비서 '뮤즈', EU 27개국 아이폰 앱스토어 앱 순위 1위 돌풍",
+        "메타 AI 비서 '뮤즈', 유럽 27개국 1위 석권",
+        "메타 AI 에이전트 '뮤즈', 출시 사흘 만에 EU 27개국 앱스토어 1위"
+      ],
+      "snippets": [
+        "메타플랫폼의 개인용 AI 에이전트 '뮤즈'가 유럽연합(EU) 27개국 아이폰 앱스토어 무료 앱 순위에서 모두... 연합뉴스가 IT 전문매체 나인투파이브맥을 인용해 12일 보도했다. 앱 분석업체 앱피겨스(appfigures)는 뮤즈의... ",
+        "[메타플랫폼] 메타플랫폼의 개인용 AI에이전트 '뮤즈(Muse)'가 유럽연합(EU) 27개국에서 아이폰 무료 앱 순위 1위로 올랐다. 출시 사흘 만에 유럽시장을 석권하며 돌풍을 일으키고 있다. 11일(현지시간) IT 매체... ",
+        "메타플랫폼이 내놓은 개인용 인공지능(AI) 에이전트 '뮤즈'가 유럽 출시 사흘 만에 유럽연합(EU) 27개국 전체에서 무료 아이폰 앱 순위 1위에 올랐습니다. 현지시간 11일 IT 전문매체 나인투파이브맥의 순위 추적에... ",
+        "메타플랫폼의 개인용 AI 에이전트 '뮤즈'가 유럽에 출시된 지 사흘 만에 유럽연합(EU) 27개 회원국 모두에서 무료 아이폰 앱 1위를 차지했다. IT 전문매체 나인투파이브맥이 11일(현지시간) 공개한 순위 추적 결과에... "
+      ],
+      "media_domains": [
+        "dailian.co.kr",
+        "sateconomy.co.kr",
+        "biz.sbs.co.kr",
+        "sentv.co.kr"
+      ],
+      "corroboration_count": 4
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwmvacTMGfzpRbebn316\"}"
+  }
+]
