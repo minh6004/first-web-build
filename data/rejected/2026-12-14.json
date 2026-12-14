@@ -1,0 +1,479 @@
+[
+  {
+    "event": {
+      "id": "naver-20261214-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261214",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449507",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-14T18:52:00+09:00",
+      "collected_at": "2026-12-14T09:54:08.347Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.14 · 뉴스 화제성",
+        "headline": "[채권-마감] 금리 혼조 속 커브 플래트닝…유가 하락·外人 롤오버",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "[채권-마감] 금리 혼조 속 커브 플래트닝…유가 하락·外人 롤오버"
+      ],
+      "snippets": [
+        "전 거래일 국제유가가 급락했지만, 이보다는 필라델피아반도체지수 급등 등 위험선호 분위기가 강화된 점이 약세 압력으로 작용했다. 최근 서울 채권시장이 가파른 강세를 보인 데 따른 피로감도 약세 요인으로... "
+      ],
+      "media_domains": [
+        "news.einfomax.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1R5X6CH5od9DZ3S5Fjw\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261214-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261214",
+        "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126753",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-14T17:26:00+09:00",
+      "collected_at": "2026-12-14T09:54:09.263Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 4
+      },
+      "scoring": {
+        "surprise_score": 0.5,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 55
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.14 · 뉴스 화제성",
+        "headline": "코스피, 저가 매수세에 1.32% 올라…코스닥 3.71% 급등",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 4
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "코스피, 저가 매수세에 1.32% 올라…코스닥 3.71% 급등",
+        "[마감시황] 코스피,저가 매수세에 1.32% 반등...코스닥 3.71% 상승",
+        "[증시 인싸잇] 코스피, 저가 매수에 5100선 회복… 코스닥 3%대 급등",
+        "[증시 오늘] 코스닥 3.71% 급등"
+      ],
+      "snippets": [
+        "특히 화학과 2차전지, 제약·바이오 업종의 강세가 두드러졌다. 다만 인공지능(AI) 인프라 투자에 대한 불확실성이 여전한 가운데 이번 주 오라클과 마이크론의 실적 발표를 앞두고 반도체주는 혼조세를 보였다.... ",
+        "외국인 순매도가 이어지면서 상승폭은 제한됐지만, 화학과 2차전지, 제약·바이오주를 중심으로 매수세가 유입되며 코스닥도 3% 넘게 올랐다. 14일 한국거래소에 따르면 코스피는 전 거래일보다 66.92포인트(1.32... ",
+        "기관 매수세에 코스피 5100선 회복 바이오·2차전지 강세... 코스닥 3.71% 급등 외국인 7거래일 연속 순매도... 반등 지속성은 변수 인싸잇=임종옥 기자ㅣ국내 증시가 지난주 급락에 따른 낙폭 과대 인식과 저가 매수세... ",
+        "시장에서는 바이오와 2차전지 종목으로 순환매 자금이 유입된 것으로 해석했다. 투자자별로는 외국인이 1,458억원, 기관이 847억원을 각각 순매수했고, 개인은 2,232억 원을 순매도했다(KRX 잠정치 기준)... "
+      ],
+      "media_domains": [
+        "delighti.co.kr",
+        "hanyangeconomy.com",
+        "mediawatch.kr",
+        "bigtanews.co.kr"
+      ],
+      "corroboration_count": 4
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1R5X6CH5od9DZ3S5Fjw\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261214-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261214",
+        "url": "https://sjbnews.com/news/news.php?number=895349",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-14T18:53:00+09:00",
+      "collected_at": "2026-12-14T09:54:10.043Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.14 · 뉴스 화제성",
+        "headline": "원광대 이인영 박사과정생·송하연 연구원, 난연·항균 다기능성 나노복...",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "원광대 이인영 박사과정생·송하연 연구원, 난연·항균 다기능성 나노복..."
+      ],
+      "snippets": [
+        "원광대학교 전북바이오융합전문대학원 이인영 박사과정생과 생명자원과학연구소 송하연 연구원이 공동 제1저자로 나서 난연성과 항균성을 동시에 갖춘 다기능성 무기 나노복합소재를 개발했다. 첨단바이오소... "
+      ],
+      "media_domains": [
+        "sjbnews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1R5X6CH5od9DZ3S5Fjw\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261214-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261214",
+        "url": "https://sjbnews.com/news/news.php?number=895344",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-14T18:53:00+09:00",
+      "collected_at": "2026-12-14T09:54:10.849Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.14 · 뉴스 화제성",
+        "headline": "가족동반 이주율 전국 3위",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "가족동반 이주율 전국 3위"
+      ],
+      "snippets": [
+        "국민연금공단과 기금운용본부를 중심으로 형성된 금융생태계는 전북의 대표적인 공공기관 이전 성과로... 국민연금의 전주 이전은 국내외 금융기관의 추가 진출로도 이어지고 있다. 전주에 사무소를 둔 국내외... "
+      ],
+      "media_domains": [
+        "sjbnews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1R5X6CH5od9DZ3S5Fjw\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261214-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261214",
+        "url": "https://sjbnews.com/news/news.php?number=895338",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-14T18:53:00+09:00",
+      "collected_at": "2026-12-14T09:54:11.631Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.14 · 뉴스 화제성",
+        "headline": "햇빛으로 에너지도 살리고 마을공동체도 살리자",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "햇빛으로 에너지도 살리고 마을공동체도 살리자"
+      ],
+      "snippets": [
+        "이끄는 에너지로 전환되는 시대가 열리고 있다”고 강조했다. 정부는 올해 700개 마을을 시작으로 2027년 1... 한국에너지공단, 한국전력, 한국농어촌공사 등 관계기관이 참여하는 지원체계를 구축하고, 주민 교육과 전문... "
+      ],
+      "media_domains": [
+        "sjbnews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1R5X6CH5od9DZ3S5Fjw\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261214-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261214",
+        "url": "https://www.pharmnews.com/news/articleView.html?idxno=308932",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-14T18:44:00+09:00",
+      "collected_at": "2026-12-14T09:54:12.410Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.14 · 뉴스 화제성",
+        "headline": "메디통, AI로 의료 질 지표 관리 자동화...'측정에서 개선으로'",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "메디통, AI로 의료 질 지표 관리 자동화...'측정에서 개선으로'"
+      ],
+      "snippets": [
+        "병원 업무 흐름 잇는 통합 플랫폼 엔투에이아이는 14년 이상 병원 운영 현장 경험을 바탕으로 병원 전용 통합 운영 플랫폼 '메디통(Meditong)'을 개발·운영하는 의료 IT 기업이다. 메디통은 부서와 시스템별로 나뉜 병원... "
+      ],
+      "media_domains": [
+        "pharmnews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci1R5X6CH5od9DZ3S5Fjw\"}"
+  }
+]
