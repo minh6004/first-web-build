@@ -1,0 +1,470 @@
+[
+  {
+    "event": {
+      "id": "naver-20261216-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261216",
+        "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636470",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-16T00:56:00+09:00",
+      "collected_at": "2026-12-15T15:57:09.148Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.16 · 뉴스 화제성",
+        "headline": "코스피 2%대 하락에도 반도체기판주 강보합…이수페타시스 1%대",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "코스피 2%대 하락에도 반도체기판주 강보합…이수페타시스 1%대"
+      ],
+      "snippets": [
+        "반도체 기판 관련주가 15일 정규장에서 대체로 올랐다. 이수페타시스와 해성디에스, 티엘비가 1%대... 반도체기판주는 코스피 하락에도 상승 종목이 더 많았다. 16일 장에서 반도체기판주 전반의 추이에... "
+      ],
+      "media_domains": [
+        "cbci.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3nYvfETgpPiMFjK78sV\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261216-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261216",
+        "url": "http://www.kjdaily.com/article.php?aid=1797348448695488276",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-16T00:32:00+09:00",
+      "collected_at": "2026-12-15T15:57:10.067Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 1,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.16 · 뉴스 화제성",
+        "headline": "TIGER·KODEX 미국S&P500 거래 65% 급증",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "TIGER·KODEX 미국S&P500 거래 65% 급증"
+      ],
+      "snippets": [
+        "◇로봇 관련 ETF 거래 증가…2차전지 상품은 혼조 19위 TIGER 코리아휴머노이드로봇산업의 거래액은 약 1천332억원으로 전 거래일보다 17.35% 증가했다. 이날 레인보우로보틱스가 7.98%, 로보티즈가 1.40... "
+      ],
+      "media_domains": [
+        "kjdaily.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3nYvfETgpPiMFjK78sV\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261216-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261216",
+        "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419541",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-16T00:52:00+09:00",
+      "collected_at": "2026-12-15T15:57:10.845Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.16 · 뉴스 화제성",
+        "headline": "세종시, 348억 규모 앵커사업·행복청 원팀 가동 자족경제 승부수",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "세종시, 348억 규모 앵커사업·행복청 원팀 가동 자족경제 승부수"
+      ],
+      "snippets": [
+        "제5차 지방대육성협의회 세종시 5대 전략산업인 ▲반도체·소부장 ▲인공지능(AI)·로보틱스 ▲바이오헬스 ▲지식서비스 ▲디지털콘텐츠를 중심으로 대학별 특성화를 유도하고 현장실습과 창업 기능을 통합할 방침이다.... "
+      ],
+      "media_domains": [
+        "ccnnews.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3nYvfETgpPiMFjK78sV\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261216-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261216",
+        "url": "https://n.news.naver.com/mnews/article/023/0004015630?sid=104",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-16T00:56:00+09:00",
+      "collected_at": "2026-12-15T15:57:11.643Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.16 · 뉴스 화제성",
+        "headline": "관세·우크라전·AI 규제… G20, 생중계 내내 난타전",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "관세·우크라전·AI 규제… G20, 생중계 내내 난타전"
+      ],
+      "snippets": [
+        "룰라는 G20 정상회의가 2008년 글로벌 금융 위기에 대응하기 위해 출범했다는 점을 상기시켰다. 당시 금융 거품이 꺼지며 세계 경제가 위기에 빠졌는데 이번엔 AI 기업들이 서로 자금을 대주고 빚으로 기업 가치를 부풀리고... "
+      ],
+      "media_domains": [
+        "chosun.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3nYvfETgpPiMFjK78sV\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261216-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261216",
+        "url": "http://www.incheonin.com/news/articleView.html?idxno=123059",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-16T00:54:00+09:00",
+      "collected_at": "2026-12-15T15:57:12.449Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.16 · 뉴스 화제성",
+        "headline": "수소는 기후변화 대책일 수 없다",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "수소는 기후변화 대책일 수 없다"
+      ],
+      "snippets": [
+        "OX로 묻는 퀴즈는 올 9월 수소 에너지와 관련이 있었는데, \"수소 에너지는 기후위기 대안과 탄소중립 실현을 위한 국가 에너지전환 정책의 주요 수단 중 하나이다.\" 맞는지 그른지 물었고, 정답은 O, \"그렇다\"였다. \"정부는... "
+      ],
+      "media_domains": [
+        "incheonin.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3nYvfETgpPiMFjK78sV\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261216-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261216",
+        "url": "http://www.kjdaily.com/article.php?aid=1797348594695461276",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-16T00:32:00+09:00",
+      "collected_at": "2026-12-15T15:57:13.248Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 6,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.16 · 뉴스 화제성",
+        "headline": "에너지화학·조선·철강 ETF 강세…비반도체 업종 순환매",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "에너지화학·조선·철강 ETF 강세…비반도체 업종 순환매"
+      ],
+      "snippets": [
+        "36% 상승…전체 1위 -RISE AI플랫폼 19.13%·SOL 조선TOP3플러스레버리지 12.94%↑ -코스피200 철강·소재지수 9.57... 코스피200 에너지·화학(9.05%), IT서비스(8.19%), 금속(7.76%) 등이 뒤를 이었다. 반면 삼성전자와 SK하이닉스... "
+      ],
+      "media_domains": [
+        "kjdaily.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3nYvfETgpPiMFjK78sV\"}"
+  }
+]
