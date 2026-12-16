@@ -5,11 +5,11 @@
       "source": {
         "type": "naver",
         "ref_id": "반도체-20261216",
-        "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636470",
+        "url": "https://n.news.naver.com/mnews/article/016/0002738003?sid=105",
         "tier": 2
       },
-      "event_datetime": "2026-12-16T00:56:00+09:00",
-      "collected_at": "2026-12-15T15:57:09.148Z",
+      "event_datetime": "2026-12-16T18:41:00+09:00",
+      "collected_at": "2026-12-16T09:43:38.389Z",
       "type": "industry_news",
       "category": "뉴스 화제성",
       "subject": {
@@ -44,7 +44,7 @@
       },
       "content": {
         "meta_line": "반도체 관련 뉴스 · 12.16 · 뉴스 화제성",
-        "headline": "코스피 2%대 하락에도 반도체기판주 강보합…이수페타시스 1%대",
+        "headline": "반도체 급등에 ‘폰플레이션’…중고폰 거래, 사상 첫 2兆 넘었다 [엣지...",
         "chips": [
           "반도체→"
         ],
@@ -65,17 +65,19 @@
       "source": "naver",
       "sector": "반도체",
       "headlines": [
-        "코스피 2%대 하락에도 반도체기판주 강보합…이수페타시스 1%대"
+        "반도체 급등에 ‘폰플레이션’…중고폰 거래, 사상 첫 2兆 넘었다 [엣지...",
+        "칩 가격 급등에…중고폰 거래액 사상 첫 2兆"
       ],
       "snippets": [
-        "반도체 기판 관련주가 15일 정규장에서 대체로 올랐다. 이수페타시스와 해성디에스, 티엘비가 1%대... 반도체기판주는 코스피 하락에도 상승 종목이 더 많았다. 16일 장에서 반도체기판주 전반의 추이에... "
+        "메모리 반도체 가격 급등으로 ‘폰플레이션(폰+인플레이션)’이 본격화한 영향으로 풀이된다. 최신... 유상현 UPM 대표는 “AI 서버용 메모리 수요 폭증으로 D램과 낸드플래시 등 핵심 반도체 가격이 급등하면서... ",
+        "메모리 반도체 가격 급등으로 ‘폰플레이션(폰+인플레이션)’이 본격화한 영향으로 풀이된다. 최신... 유상현 UPM 대표는 “AI 서버용 메모리 수요 폭증으로 D램과 낸드플래시 등 핵심 반도체 가격이 급등하면서... "
       ],
       "media_domains": [
-        "cbci.co.kr"
+        "biz.heraldcorp.com"
       ],
       "corroboration_count": 1
     },
-    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3nYvfETgpPiMFjK78sV\"}"
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5Bu7Q8jYZiRKH7MJkxX\"}"
   },
   {
     "event": {
@@ -83,11 +85,11 @@
       "source": {
         "type": "naver",
         "ref_id": "2차전지-20261216",
-        "url": "http://www.kjdaily.com/article.php?aid=1797348448695488276",
+        "url": "https://www.joongdo.co.kr/web/view.php?key=20261216010005862",
         "tier": 2
       },
-      "event_datetime": "2026-12-16T00:32:00+09:00",
-      "collected_at": "2026-12-15T15:57:10.067Z",
+      "event_datetime": "2026-12-16T18:06:00+09:00",
+      "collected_at": "2026-12-16T09:43:39.273Z",
       "type": "industry_news",
       "category": "뉴스 화제성",
       "subject": {
@@ -100,19 +102,19 @@
         ]
       },
       "metrics": {
-        "article_count": 1,
-        "distinct_media_count": 1
+        "article_count": 20,
+        "distinct_media_count": 4
       },
       "scoring": {
-        "surprise_score": 0.13,
+        "surprise_score": 0.5,
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 33
+        "priority_score": 55
       },
       "impact": {
         "direction": "neutral",
-        "strength": "weak",
+        "strength": "medium",
         "affected_sectors": [
           {
             "sector": "2차전지",
@@ -122,7 +124,7 @@
       },
       "content": {
         "meta_line": "2차전지 관련 뉴스 · 12.16 · 뉴스 화제성",
-        "headline": "TIGER·KODEX 미국S&P500 거래 65% 급증",
+        "headline": "포항~경주 고속도로 국가계획 반영 … 교통망 확충 청신호",
         "chips": [
           "2차전지→"
         ],
@@ -134,7 +136,7 @@
       "reliability": {
         "tier": 2,
         "needs_review": true,
-        "corroboration_count": 1
+        "corroboration_count": 4
       },
       "updates": [],
       "status": "active"
@@ -143,17 +145,26 @@
       "source": "naver",
       "sector": "2차전지",
       "headlines": [
-        "TIGER·KODEX 미국S&P500 거래 65% 급증"
+        "포항~경주 고속도로 국가계획 반영 … 교통망 확충 청신호",
+        "포항 교통망 확충 청신호",
+        "2조원대 경주~포항 고속도로, 국가도로계획 반영",
+        "총사업비 2.1조원 규모 도로사업 2건 국가계획 반영...포항 교통망 확충..."
       ],
       "snippets": [
-        "◇로봇 관련 ETF 거래 증가…2차전지 상품은 혼조 19위 TIGER 코리아휴머노이드로봇산업의 거래액은 약 1천332억원으로 전 거래일보다 17.35% 증가했다. 이날 레인보우로보틱스가 7.98%, 로보티즈가 1.40... "
+        "국토교통부는 도로정책심의위원회 심의를 거쳐 이 같은 '제2차 국가도로망종합계획(2021~2030년) 수정계획'과... 특히 광역교통망 확충을 통해 영일만항과 영일만산업단지의 물류 수송 여건을 개선하고 포항의 이차전지... ",
+        "국토교통부는 도로정책심의위원회 심의를 거쳐 제2차 국가도로망종합계획(2021~2030년) 수정계획과 제3차... 특히 광역교통망 확충을 통해 영일만항과 영일만산업단지의 물류 수송 여건을 개선하고, 포항의 이차전지... ",
+        "포항의 2차전지 산업과 경주권 산업 연계는 물론 포항 해양관광과 경주 역사·문화관광을 잇는 효과도 기대된다. 사업은 앞으로 예비타당성조사 등 후속 절차를 밟는다. 국지도 68호선 청하~죽장 도로 개량은 총사업비... ",
+        "국토교통부는 도로정책심의위원회 심의를 거쳐 제2차 국가도로망종합계획(2021~2030년) 수정계획과 제3차... 특히 광역교통망 확충을 통해 영일만항과 영일만산업단지의 물류 수송 여건을 개선하고, 포항의 이차전지... "
       ],
       "media_domains": [
-        "kjdaily.com"
+        "joongdo.co.kr",
+        "dkilbo.com",
+        "imaeil.com",
+        "mhns.co.kr"
       ],
-      "corroboration_count": 1
+      "corroboration_count": 4
     },
-    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3nYvfETgpPiMFjK78sV\"}"
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5Bu7Q8jYZiRKH7MJkxX\"}"
   },
   {
     "event": {
@@ -161,11 +172,11 @@
       "source": {
         "type": "naver",
         "ref_id": "바이오-20261216",
-        "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419541",
+        "url": "https://n.news.naver.com/mnews/article/011/0004693602?sid=101",
         "tier": 2
       },
-      "event_datetime": "2026-12-16T00:52:00+09:00",
-      "collected_at": "2026-12-15T15:57:10.845Z",
+      "event_datetime": "2026-12-16T18:41:00+09:00",
+      "collected_at": "2026-12-16T09:43:40.054Z",
       "type": "industry_news",
       "category": "뉴스 화제성",
       "subject": {
@@ -179,18 +190,18 @@
       },
       "metrics": {
         "article_count": 20,
-        "distinct_media_count": 1
+        "distinct_media_count": 2
       },
       "scoring": {
-        "surprise_score": 0.13,
+        "surprise_score": 0.25,
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 33
+        "priority_score": 40
       },
       "impact": {
         "direction": "neutral",
-        "strength": "weak",
+        "strength": "medium",
         "affected_sectors": [
           {
             "sector": "바이오",
@@ -200,7 +211,7 @@
       },
       "content": {
         "meta_line": "바이오 관련 뉴스 · 12.16 · 뉴스 화제성",
-        "headline": "세종시, 348억 규모 앵커사업·행복청 원팀 가동 자족경제 승부수",
+        "headline": "쿠팡풀필먼트서비스, 리코와 ‘맞손’…폐기물 재활용 체계 구축",
         "chips": [
           "바이오→"
         ],
@@ -212,7 +223,7 @@
       "reliability": {
         "tier": 2,
         "needs_review": true,
-        "corroboration_count": 1
+        "corroboration_count": 2
       },
       "updates": [],
       "status": "active"
@@ -221,17 +232,20 @@
       "source": "naver",
       "sector": "바이오",
       "headlines": [
-        "세종시, 348억 규모 앵커사업·행복청 원팀 가동 자족경제 승부수"
+        "쿠팡풀필먼트서비스, 리코와 ‘맞손’…폐기물 재활용 체계 구축",
+        "쿠팡풀필먼트서비스-리코, 데이터 기반 자원순환 체계 구축 맞손"
       ],
       "snippets": [
-        "제5차 지방대육성협의회 세종시 5대 전략산업인 ▲반도체·소부장 ▲인공지능(AI)·로보틱스 ▲바이오헬스 ▲지식서비스 ▲디지털콘텐츠를 중심으로 대학별 특성화를 유도하고 현장실습과 창업 기능을 통합할 방침이다.... "
+        "협약에 따라 양사는 △신선센터 폐식품 재활용 및 바이오가스화(에너지화) 프로젝트 △폐기물 통합... CFS와 리코는 물류 현장의 여건과 폐기물 특성을 고려해 신선센터에서 발생하는 폐식품의 친환경 수거 및 바이오가... ",
+        "이번 협약에 따라 양사는 신선센터 폐식품을 재활용하고 바이오가스로 전환하는 프로젝트를 비롯해 폐기물 관리 디지털화와 새로운 자원순환 협력 모델 발굴에 힘을 모은다. 이를 위해 폐기물의 종류와 물류 현장별... "
       ],
       "media_domains": [
-        "ccnnews.co.kr"
+        "sedaily.com",
+        "100ssd.co.kr"
       ],
-      "corroboration_count": 1
+      "corroboration_count": 2
     },
-    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3nYvfETgpPiMFjK78sV\"}"
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5Bu7Q8jYZiRKH7MJkxX\"}"
   },
   {
     "event": {
@@ -239,11 +253,11 @@
       "source": {
         "type": "naver",
         "ref_id": "금융-20261216",
-        "url": "https://n.news.naver.com/mnews/article/023/0004015630?sid=104",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514958",
         "tier": 2
       },
-      "event_datetime": "2026-12-16T00:56:00+09:00",
-      "collected_at": "2026-12-15T15:57:11.643Z",
+      "event_datetime": "2026-12-16T18:42:00+09:00",
+      "collected_at": "2026-12-16T09:43:40.818Z",
       "type": "industry_news",
       "category": "뉴스 화제성",
       "subject": {
@@ -278,7 +292,7 @@
       },
       "content": {
         "meta_line": "금융 관련 뉴스 · 12.16 · 뉴스 화제성",
-        "headline": "관세·우크라전·AI 규제… G20, 생중계 내내 난타전",
+        "headline": "연준 매파 발언에 미국 금리 역전…반도체주 흔들고 배당주 뜰까",
         "chips": [
           "금융→"
         ],
@@ -299,17 +313,17 @@
       "source": "naver",
       "sector": "금융",
       "headlines": [
-        "관세·우크라전·AI 규제… G20, 생중계 내내 난타전"
+        "연준 매파 발언에 미국 금리 역전…반도체주 흔들고 배당주 뜰까"
       ],
       "snippets": [
-        "룰라는 G20 정상회의가 2008년 글로벌 금융 위기에 대응하기 위해 출범했다는 점을 상기시켰다. 당시 금융 거품이 꺼지며 세계 경제가 위기에 빠졌는데 이번엔 AI 기업들이 서로 자금을 대주고 빚으로 기업 가치를 부풀리고... "
+        "미국 국채 장단기 금리 역전 현상이 다시 금융시장의 불안 요인으로 떠오르고 있다. 과거 경기침체를... 16일 금융투자업계에 따르면 12월 미국 연방공개시장위원회(FOMC) 회의 이후 미국 국채시장에서 장단기 금리... "
       ],
       "media_domains": [
-        "chosun.com"
+        "pinpointnews.co.kr"
       ],
       "corroboration_count": 1
     },
-    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3nYvfETgpPiMFjK78sV\"}"
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5Bu7Q8jYZiRKH7MJkxX\"}"
   },
   {
     "event": {
@@ -317,11 +331,11 @@
       "source": {
         "type": "naver",
         "ref_id": "에너지-20261216",
-        "url": "http://www.incheonin.com/news/articleView.html?idxno=123059",
+        "url": "https://n.news.naver.com/mnews/article/011/0004693602?sid=101",
         "tier": 2
       },
-      "event_datetime": "2026-12-16T00:54:00+09:00",
-      "collected_at": "2026-12-15T15:57:12.449Z",
+      "event_datetime": "2026-12-16T18:41:00+09:00",
+      "collected_at": "2026-12-16T09:43:41.735Z",
       "type": "industry_news",
       "category": "뉴스 화제성",
       "subject": {
@@ -335,18 +349,18 @@
       },
       "metrics": {
         "article_count": 20,
-        "distinct_media_count": 1
+        "distinct_media_count": 2
       },
       "scoring": {
-        "surprise_score": 0.13,
+        "surprise_score": 0.25,
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 33
+        "priority_score": 40
       },
       "impact": {
         "direction": "neutral",
-        "strength": "weak",
+        "strength": "medium",
         "affected_sectors": [
           {
             "sector": "에너지",
@@ -356,7 +370,7 @@
       },
       "content": {
         "meta_line": "에너지 관련 뉴스 · 12.16 · 뉴스 화제성",
-        "headline": "수소는 기후변화 대책일 수 없다",
+        "headline": "쿠팡풀필먼트서비스, 리코와 ‘맞손’…폐기물 재활용 체계 구축",
         "chips": [
           "에너지→"
         ],
@@ -368,7 +382,7 @@
       "reliability": {
         "tier": 2,
         "needs_review": true,
-        "corroboration_count": 1
+        "corroboration_count": 2
       },
       "updates": [],
       "status": "active"
@@ -377,17 +391,20 @@
       "source": "naver",
       "sector": "에너지",
       "headlines": [
-        "수소는 기후변화 대책일 수 없다"
+        "쿠팡풀필먼트서비스, 리코와 ‘맞손’…폐기물 재활용 체계 구축",
+        "쿠팡풀필먼트서비스-리코, 데이터 기반 자원순환 체계 구축 맞손"
       ],
       "snippets": [
-        "OX로 묻는 퀴즈는 올 9월 수소 에너지와 관련이 있었는데, \"수소 에너지는 기후위기 대안과 탄소중립 실현을 위한 국가 에너지전환 정책의 주요 수단 중 하나이다.\" 맞는지 그른지 물었고, 정답은 O, \"그렇다\"였다. \"정부는... "
+        "협약에 따라 양사는 △신선센터 폐식품 재활용 및 바이오가스화(에너지화) 프로젝트 △폐기물 통합 관리시스템 도입 및 디지털화 △자원순환 신규 협력 모델 발굴 등 분야에서 협력하기로 했다. CFS와 리코는 물류... ",
+        "이를 위해 폐기물의 종류와 물류 현장별 여건을 고려해 적합한 처리 방식을 단계적으로 검토하고, 신선센터에서 발생하는 폐식품을 친환경적으로 수거해 에너지로 전환하는 구체적인 방안을 마련할 예정이다. 폐기물... "
       ],
       "media_domains": [
-        "incheonin.com"
+        "sedaily.com",
+        "100ssd.co.kr"
       ],
-      "corroboration_count": 1
+      "corroboration_count": 2
     },
-    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3nYvfETgpPiMFjK78sV\"}"
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5Bu7Q8jYZiRKH7MJkxX\"}"
   },
   {
     "event": {
@@ -395,11 +412,11 @@
       "source": {
         "type": "naver",
         "ref_id": "IT/플랫폼-20261216",
-        "url": "http://www.kjdaily.com/article.php?aid=1797348594695461276",
+        "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045517",
         "tier": 2
       },
-      "event_datetime": "2026-12-16T00:32:00+09:00",
-      "collected_at": "2026-12-15T15:57:13.248Z",
+      "event_datetime": "2026-12-16T18:16:00+09:00",
+      "collected_at": "2026-12-16T09:43:42.592Z",
       "type": "industry_news",
       "category": "뉴스 화제성",
       "subject": {
@@ -412,7 +429,7 @@
         ]
       },
       "metrics": {
-        "article_count": 6,
+        "article_count": 20,
         "distinct_media_count": 1
       },
       "scoring": {
@@ -434,7 +451,7 @@
       },
       "content": {
         "meta_line": "IT/플랫폼 관련 뉴스 · 12.16 · 뉴스 화제성",
-        "headline": "에너지화학·조선·철강 ETF 강세…비반도체 업종 순환매",
+        "headline": "한독 이동국 상무, '2026 올해의 CIO상' 수상",
         "chips": [
           "IT/플랫폼→"
         ],
@@ -455,16 +472,16 @@
       "source": "naver",
       "sector": "IT/플랫폼",
       "headlines": [
-        "에너지화학·조선·철강 ETF 강세…비반도체 업종 순환매"
+        "한독 이동국 상무, '2026 올해의 CIO상' 수상"
       ],
       "snippets": [
-        "36% 상승…전체 1위 -RISE AI플랫폼 19.13%·SOL 조선TOP3플러스레버리지 12.94%↑ -코스피200 철강·소재지수 9.57... 코스피200 에너지·화학(9.05%), IT서비스(8.19%), 금속(7.76%) 등이 뒤를 이었다. 반면 삼성전자와 SK하이닉스... "
+        "2022년부터는 전사 디지털 전환을 위한 중장기 정보화 전략과 IT 로드맵을 수립하고 지속적인 디지털 혁신을 추진해 왔다. SAP 기반 전사적자원관리(ERP) 시스템 전환과 Microsoft Azure 기반 빅데이터 플랫폼... "
       ],
       "media_domains": [
-        "kjdaily.com"
+        "docdocdoc.co.kr"
       ],
       "corroboration_count": 1
     },
-    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3nYvfETgpPiMFjK78sV\"}"
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5Bu7Q8jYZiRKH7MJkxX\"}"
   }
 ]
