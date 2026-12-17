@@ -1,0 +1,497 @@
+[
+  {
+    "event": {
+      "id": "naver-20261217-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261217",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450079",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-17T11:02:00+09:00",
+      "collected_at": "2026-12-17T02:06:23.171Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 7
+      },
+      "scoring": {
+        "surprise_score": 0.88,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 78
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "strong",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.17 · 뉴스 화제성",
+        "headline": "원전 공론화위 \"2040년 원전 비중 30~50% 권고\"",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 7
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "원전 공론화위 \"2040년 원전 비중 30~50% 권고\"",
+        "원전 비중 30~50% 권고…12차 전력계획 수립 본궤도",
+        "진통 끝 원전 공론화, 확대 여지 열어…\"전력수요 늘면 비중 30~50% 권고...",
+        "원전 공론화위 “2040년 원전 비중 30~50%로”…원전 확대측에 손들어준...",
+        "[속보]공론화委 “2040년 원전 비중 30~50% 권고”…이후엔 ‘유지’ 50...."
+      ],
+      "snippets": [
+        "이에 공론화위는 전기화 진전과 반도체 등 첨단산업 성장, 인공지능(AI) 데이터센터 확대 등으로 2040년 전력수요가 750TWh 이상으로 전망될 경우 원전 발전량 비중을 30% 이상, 50% 미만으로 계획할 것을 권고했다.... ",
+        "인공지능(AI) 데이터센터와 반도체 등 첨단산업 성장에 따른 전력수요 증가 가능성을 반영하되, 수요가... 전력수요 전망에 따라 원전 발전량 비중의 권고 범위가 달라지는 만큼 반도체와 AI 데이터센터 등 신규 수요의... ",
+        "황덕현 기후환경전문기자 = 인공지능(AI) 데이터센터와 반도체 산업 성장 등으로 전력 수요가 급증할 경우... AI·반도체 전력 수요 증가…시민 77% \"원전이 안정 공급 주도\" 지난 11~13일 충남 천안에서 열린... ",
+        "미래 전력수요에 대응할 원전의 역할을 논의하는 원전 공론화공론화위가 인공지능(AI) 데이터센터 확대와 반도체 등 첨단산업 성장으로 2040년 연간 전력수요가 750테라와트시(TWh)를 넘어설 경우, 전체 발전량에서... ",
+        "첨단 반도체 설비 증가와 인공지능(AI) 혁명으로 인해 전력 수요가 상당히 증가할 것으로 판단했다는 이야기다. 시민 참여단이 바람직하다고 판단하는 2040년 원전 비중은 30~50% 구간에 몰렸다. 시민참여단 32.3... "
+      ],
+      "media_domains": [
+        "news.einfomax.co.kr",
+        "electimes.com",
+        "news1.kr",
+        "edaily.co.kr",
+        "sedaily.com",
+        "kukinews.com",
+        "hansbiz.co.kr"
+      ],
+      "corroboration_count": 7
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6UovQBrn16tVBYdbxbC\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261217-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261217",
+        "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096075",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-17T09:34:00+09:00",
+      "collected_at": "2026-12-17T02:06:24.025Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 14,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.17 · 뉴스 화제성",
+        "headline": "김정재 의원, 포항 2조1190억원 규모 도로사업 국가계획 반영",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "김정재 의원, 포항 2조1190억원 규모 도로사업 국가계획 반영",
+        "김정재 의원, 포항 2조1190억원 규모 도로사업 국가계획 반영"
+      ],
+      "snippets": [
+        "경주~포항 고속도로는 2조334억원을 투입해 31.2㎞ 구간을 신설하는 사업으로, 제2차 국가도로망종합계획... 영일만항과 영일만산업단지의 물류 수송 여건 개선은 물론 포항 이차전지 산업과 인근 지역 산업 간 연계... ",
+        "국토교통부 도로정책심의위원회 심의를 거쳐 확정된 계획은 '제2차 국가도로망종합계획(2021~2030년)... 영일만항과 영일만산업단지의 물류 수송 여건을 개선하고 포항의 이차전지 산업과 경주 등 인근 지역 산업 간... "
+      ],
+      "media_domains": [
+        "shinailbo.co.kr",
+        "m-i.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6UovQBrn16tVBYdbxbC\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261217-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261217",
+        "url": "https://www.m-economynews.com/news/article.html?no=74510",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-17T11:00:00+09:00",
+      "collected_at": "2026-12-17T02:06:24.769Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.17 · 뉴스 화제성",
+        "headline": "코스피, 美 반도체주 급등에 5,100선 회복...외국인은 10거래일째 ‘팔자...",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "코스피, 美 반도체주 급등에 5,100선 회복...외국인은 10거래일째 ‘팔자...",
+        "코스피, 美 반도체주 급등에 1%대↑···5100선 회복"
+      ],
+      "snippets": [
+        "시가총액 상위 종목 가운데 삼성전기(2.54%), 삼성생명(2.24%), 삼성바이오로직스(0.57%), LG에너지솔루션(0.28... 알테오젠(0.40%), 에코프로비엠(0.51%), 에코프로(0.13%) 등 바이오·이차전지 대표주도 소폭 상승했다.... ",
+        "시가총액 상위 종목 중 △SK스퀘어(2.84%) △삼성전기(2.85%) △삼성바이오로직스(0.29%) △삼성생명(2.55%)은 오름세다. 반면 △LG에너지솔루션(-0.14%) △현대차(-1.13%) △셀트리온(-0.71%)은 내리고 있다. 같은 시각... "
+      ],
+      "media_domains": [
+        "m-economynews.com",
+        "finomy.com"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6UovQBrn16tVBYdbxbC\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261217-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261217",
+        "url": "https://n.news.naver.com/mnews/article/018/0006426904?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-17T11:05:00+09:00",
+      "collected_at": "2026-12-17T02:06:25.612Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.17 · 뉴스 화제성",
+        "headline": "30대까지 희망퇴직 대상에…수억원 들여 몸집 줄이는 은행들",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "30대까지 희망퇴직 대상에…수억원 들여 몸집 줄이는 은행들"
+      ],
+      "snippets": [
+        "17일 금융권에 따르면 신한은행은 전날부터 오는 21일까지 근속연수 15년 이상인 직원을 대상으로 희망퇴직... 비대면 금융거래가 일상화하고 인공지능(AI)을 활용한 업무 자동화가 빠르게 진행되면서 기존 영업점... "
+      ],
+      "media_domains": [
+        "edaily.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6UovQBrn16tVBYdbxbC\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261217-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261217",
+        "url": "https://www.newspim.com/news/view/20261217000572",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-17T11:03:00+09:00",
+      "collected_at": "2026-12-17T02:06:26.370Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.17 · 뉴스 화제성",
+        "headline": "원전 공론화 결과 브리핑, 인사말하는 김성환 장관",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "원전 공론화 결과 브리핑, 인사말하는 김성환 장관",
+        "인사말하는 김성환 기후부 장관",
+        "원전 공론화 결과 브리핑 참석한 김성환 장관"
+      ],
+      "snippets": [
+        "김성환 기후에너지환경부 장관이 17일 서울 종로구 정부서울청사에서 열린 전력수급기본계획을 위한 원전 공론화 결과 브리핑에 참석해 인사말을 하고 있다. 2026.12.17. gdlee@newspim.com",
+        "김성환 기후에너지환경부 장관이 17일 서울 종로구 정부서울청사에서 열린 전력수급기본계획을 위한 원전 공론화 결과 브리핑에 참석해 인사말을 하고 있다. 2026.12.17. gdlee@newspim.com",
+        "김성환 기후에너지환경부 장관이 17일 서울 종로구 정부서울청사에서 열린 전력수급기본계획을 위한 원전 공론화 결과 브리핑에 참석해 인사말을 하고 있다. 2026.12.17. gdlee@newspim.com"
+      ],
+      "media_domains": [
+        "newspim.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6UovQBrn16tVBYdbxbC\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261217-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261217",
+        "url": "https://www.thepowernews.co.kr/view.php?ud=202612171056384353de3f0aa1be_7",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-17T10:58:00+09:00",
+      "collected_at": "2026-12-17T02:06:27.222Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.17 · 뉴스 화제성",
+        "headline": "HL그룹, 자동차 부품 넘어 로봇·드론까지…CES 2027서 미래 기술 공개",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "HL그룹, 자동차 부품 넘어 로봇·드론까지…CES 2027서 미래 기술 공개",
+        "HL그룹, 자동차 기술 로봇·드론까지 확장…CES 2027 출격"
+      ],
+      "snippets": [
+        "세계 최대 가전·정보기술(IT) 전시회인 CES 2027에서는 계열사별 기술을 한데 모아 자동차 산업에서 축적한... 컴퓨팅 플랫폼을 선보인다. 이 밖에 HL만도는 AI 전기화재 예방 솔루션 ‘해치’를, HL로보틱스는 서로 다른... ",
+        "가전·정보기술(IT) 전시회 CES 2027에서 자동차 기술을 로봇과 드론 등으로 확장한 신기술을 선보인다.... HL클레무브는 첨단운전자보조시스템(ADAS)과 인포테인먼트 시스템을 통합한 차세대 차량용 컴퓨팅 플랫폼을... "
+      ],
+      "media_domains": [
+        "thepowernews.co.kr",
+        "yna.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6UovQBrn16tVBYdbxbC\"}"
+  }
+]
