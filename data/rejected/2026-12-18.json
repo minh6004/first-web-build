@@ -1,0 +1,485 @@
+[
+  {
+    "event": {
+      "id": "naver-20261218-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261218",
+        "url": "https://n.news.naver.com/mnews/article/081/0003710194?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-18T10:16:00+09:00",
+      "collected_at": "2026-12-18T01:17:35.435Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.18 · 뉴스 화제성",
+        "headline": "美 반도체주 급등에도 코스피 약보합…삼성전자·SK하이닉스 혼조",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "美 반도체주 급등에도 코스피 약보합…삼성전자·SK하이닉스 혼조",
+        "美 반도체주 급등에도 코스피 보합권"
+      ],
+      "snippets": [
+        "코스피가 18일 미국 반도체주의 급등에도 장 초반 약보합세를 보이고 있다. 미국 메모리 반도체 기업 마이크론테크놀로지가 시장 예상을 웃도는 실적을 발표하고도 시간외거래에서 급락하면서 국내 반도체주... ",
+        "뉴시스 미국 반도체주 급등에도 코스피가 18일 장 초반 보합권에서 등락하고 있다. 미국 메모리 반도체 기업 마이크론테크놀로지가 호실적에도 시간외거래에서 급락하면서 국내 반도체주에 대한 투자심리가... "
+      ],
+      "media_domains": [
+        "seoul.co.kr",
+        "segyebiz.com"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8Ju7sUsSVbfsmaAjTJi\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261218-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261218",
+        "url": "https://n.news.naver.com/mnews/article/015/0005367228?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-18T10:01:00+09:00",
+      "collected_at": "2026-12-18T01:17:36.318Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 16,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.18 · 뉴스 화제성",
+        "headline": "케이버브, 미국 달러트리 3300개 매장 공급 계약…K뷰티 해외 유통 확대",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "케이버브, 미국 달러트리 3300개 매장 공급 계약…K뷰티 해외 유통 확대"
+      ],
+      "snippets": [
+        "이차전지와 음료 브랜드 등을 다루며 축적한 해외 거래 경험을 화장품 수출 사업에 접목했다. 차 대표는... 이달 초에는 초도 물량보다 조금 늘어난 2차 물량 발주도 추가로 확정받았다. 1·2차 합산 수주액은 300만 달러에... "
+      ],
+      "media_domains": [
+        "hankyung.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8Ju7sUsSVbfsmaAjTJi\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261218-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261218",
+        "url": "http://www.bokuennews.com/news/article.html?no=288926",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-18T10:16:00+09:00",
+      "collected_at": "2026-12-18T01:17:37.080Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.18 · 뉴스 화제성",
+        "headline": "HK이노엔, 공정위 CP 등급평가 'AA등급' 획득… 통산 4번째",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "HK이노엔, 공정위 CP 등급평가 'AA등급' 획득… 통산 4번째",
+        "HK이노엔, 공정위 CP 평가 'AA등급' 획득…과징금 감경 혜택 확보"
+      ],
+      "snippets": [
+        "성장과 사회적 신뢰 확보를 위한 핵심 요소\"라며 \"앞으로도 CP 고도화를 지속하고 임직원과 협력업체가 함께 준법경영을 실천하는 문화를 정착시켜 제약·바이오 산업의 공정거래 질서 확립에 앞장서겠다\"고 말했다.",
+        "신뢰 확보를 위한 핵심 요소\"라며 \"앞으로도 CP 고도화를 지속하고 임직원과 협력업체가 함께 준법경영을 실천하는 문화를 정착시켜 제약바이오 산업의 공정거래 질서 확립에 앞장서겠다\"라고 말했다. [바이오타임즈=]"
+      ],
+      "media_domains": [
+        "bokuennews.com",
+        "biotimes.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8Ju7sUsSVbfsmaAjTJi\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261218-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261218",
+        "url": "https://www.newsinside.kr/news/articleView.html?idxno=5074208",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-18T10:16:00+09:00",
+      "collected_at": "2026-12-18T01:17:37.832Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.18 · 뉴스 화제성",
+        "headline": "하나은행·현대차·기아, 상생금융 해외로 확대…협력사에 4000억원 지원",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "하나은행·현대차·기아, 상생금융 해외로 확대…협력사에 4000억원 지원",
+        "하나은행, 현대차·기아 해외 협력사에 최대 4000억원 금융지원"
+      ],
+      "snippets": [
+        "규모의 금융지원에 나선다. 하나은행은 지난 17일 서울 중구 을지로 본점에서 현대차·기아, 한국무역보험공사와 '자동차 산업 해외 동반진출 금융지원 업무협약'을 체결했다고 18일 밝혔다. 협약식에는 이호성... ",
+        "동반진출 금융지원 업무협약'을 맺었다고 18일 밝혔다. 재원 200억원은 하나은행과 현대차·기아가 절반씩... 이들 법인은 무보가 전액 보장하는 해외사업금융보험을 담보로 하나은행 해외 지점에서 외화 자금을 대출받을... "
+      ],
+      "media_domains": [
+        "newsinside.kr",
+        "womentimes.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8Ju7sUsSVbfsmaAjTJi\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261218-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261218",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450282",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-18T10:16:00+09:00",
+      "collected_at": "2026-12-18T01:17:38.662Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.18 · 뉴스 화제성",
+        "headline": "삼성물산, 1조9천억 규모 싱가포르 가스복합화력발전 수주",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "삼성물산, 1조9천억 규모 싱가포르 가스복합화력발전 수주",
+        "삼성물산, 싱가포르 발전시장 공략…1.8조 규모 수주"
+      ],
+      "snippets": [
+        "삼성물산은 세노코 에너지(Senoko Energy)가 발주한 세노코 가스복합화력발전소 건설공사를 수주했다고 18일... 세노코 에너지는 싱가포르 에너지 기업 셈코프 인더스트리즈와 일본 종합상사 마루베니가 공동 소유한... ",
+        "삼성물산은 싱가포르 발전사 세노코 에너지(Senoko Energy)가 발주한 가스복합화력발전소(CCPP) 건설공사를... 발주처인 세노코 에너지는 싱가포르 에너지 기업 셈코프 인더스트리즈와 일본 종합상사 마루베니가 공동... "
+      ],
+      "media_domains": [
+        "news.einfomax.co.kr",
+        "hansbiz.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8Ju7sUsSVbfsmaAjTJi\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261218-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261218",
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723674",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-18T09:48:00+09:00",
+      "collected_at": "2026-12-18T01:17:39.467Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.18 · 뉴스 화제성",
+        "headline": "레드햇, 무료 양자내성암호 준비 진단 서비스 출시",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "레드햇, 무료 양자내성암호 준비 진단 서비스 출시",
+        "레드햇, PQC 전환 지원 ··· 무료 진단 서비스 출시"
+      ],
+      "snippets": [
+        "오토메이션 플랫폼이 이미 제공하는 양자내성암호 기능 가운데 바로 쓸 수 있는 영역도 찾아준다. 진단을... 암호화 기술은 기업 IT 인프라 곳곳에 적용돼 있다. 소프트웨어 업데이트만으로는 바꿀 수 없고 몇 년에 걸쳐... ",
+        "보다 효과적으로 설정하고, 레드햇 플랫폼에 내장된 기능을 활용해 기존 IT 환경을 처음부터 다시 구축하지 않고도 양자컴퓨팅 시대에 대비할 수 있는 지속 가능한 로드맵을 마련할 수 있다\"고 말했다. 안휘 기자"
+      ],
+      "media_domains": [
+        "digitaltoday.co.kr",
+        "datanet.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8Ju7sUsSVbfsmaAjTJi\"}"
+  }
+]
