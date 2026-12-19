@@ -1,0 +1,482 @@
+[
+  {
+    "event": {
+      "id": "naver-20261219-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261219",
+        "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095154",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-19T09:56:00+09:00",
+      "collected_at": "2026-12-19T01:03:57.523Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 3
+      },
+      "scoring": {
+        "surprise_score": 0.38,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 48
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.19 · 뉴스 화제성",
+        "headline": "앤트로픽 시총 2조달러 돌파…나스닥 한 주 만에 5.5%↑",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 3
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "앤트로픽 시총 2조달러 돌파…나스닥 한 주 만에 5.5%↑",
+        "뉴욕증시, 사흘 내리 상승…앤트로픽, 시총 2조달러 돌파",
+        "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑"
+      ],
+      "snippets": [
+        "이번 반등을 주도한 것은 반도체주였다. 필라델피아반도체지수는 지난 16~17일 이틀간 15.2% 급등했다. 주간 상승률도 11.2%에 달했다. 다만 이날 마이크론과 샌디스크는 각각 6.2%, 4.4% 하락하는 등 메모리 반도체주는... ",
+        "미국과 중국 간 반도체 갈등 완화 기대감 속에 지난 두 달간 낙폭이 컸던 기술주들이 반등세를 이어갔다.... 특히 중국이 미중 정상회담에서 반도체 문제 등을 놓고 건설적인 논의가 이뤄졌다고 밝힌 것이 주가... ",
+        "반등은 반도체가 주도했다. 필라델피아반도체지수는 16∼17일 이틀간 15.2% 급등했고 한 주간 11.2% 올랐다. 다만 이날은 마이크론이 6.2%, 샌디스크가 4.4% 하락하는 등 메모리 반도체주가 약세를 보였다. 블룸버그... "
+      ],
+      "media_domains": [
+        "jnilbo.com",
+        "fnnews.com",
+        "yna.co.kr"
+      ],
+      "corroboration_count": 3
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiABfer7Qdm6oQqv5R1JZ\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261219-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261219",
+        "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891300",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-19T09:26:00+09:00",
+      "collected_at": "2026-12-19T01:03:58.389Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 7,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.19 · 뉴스 화제성",
+        "headline": "경북도, 올해 투자유치 12조 9656억 원 달성… 협약 넘어 착공·준공 결...",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "경북도, 올해 투자유치 12조 9656억 원 달성… 협약 넘어 착공·준공 결..."
+      ],
+      "snippets": [
+        "경북바이오2차일반산업단지에 100억 원 이상을 들여 기존보다 5배 큰 새 공장을 지난달 준공한 ㈜제이오푸드(안동)에 돌아갔다. 시·군 자치단체 부문에서는 △포항시(케이엠엠아이 영구자석 생산시설 등 이차전지... "
+      ],
+      "media_domains": [
+        "getnews.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiABfer7Qdm6oQqv5R1JZ\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261219-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261219",
+        "url": "https://n.news.naver.com/mnews/article/001/0016508847?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-19T10:00:00+09:00",
+      "collected_at": "2026-12-19T01:03:59.149Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.19 · 뉴스 화제성",
+        "headline": "[바이오사이언스] 바이오시밀러 문턱 낮춘 美의회…韓기업엔 기회이자...",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "[바이오사이언스] 바이오시밀러 문턱 낮춘 美의회…韓기업엔 기회이자..."
+      ],
+      "snippets": [
+        "美하원, '불필요한 임상 제한' 통과…상원도 '상호교환성 자동 부여' 처리 삼성에피스·셀트리온 \"제품 확대 검토\"…비용 낮아져 경쟁 심화 전망도 미국 의회 상·하원이 바이오시밀러(바이오의약품 복제약)의 개발·허가... "
+      ],
+      "media_domains": [
+        "yna.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiABfer7Qdm6oQqv5R1JZ\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261219-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261219",
+        "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=276820",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-19T10:00:00+09:00",
+      "collected_at": "2026-12-19T01:03:59.944Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.19 · 뉴스 화제성",
+        "headline": "MG신용정보, 과기부 지정 '공인전자문서센터'로 공식 인정받아",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "MG신용정보, 과기부 지정 '공인전자문서센터'로 공식 인정받아",
+        "MG신용정보, 과기정통부 ‘공인전자문서센터’ 지정"
+      ],
+      "snippets": [
+        "것으로, 금융권 자회사 중에서는 지난 2023년 3월 KB신용정보에 이어 두 번째 사례다. 전자문서센터 시스템... 이번 인증은 전자문서 관리의 법적 신뢰도를 높이는 동시에 금융권의 디지털 전환 가속화에 긍정적 영향을... ",
+        "금융권 자회사가 공인전자문서센터로 지정된 것은 지난 2023년 3월 KB신용정보 이후 처음이다. 공인전자문서센터 시스템 구축 업무 새마을금고중앙회 자회사인 MG데이터시스템이 도맡았다. 이번 지정으로 MG신용정보는... "
+      ],
+      "media_domains": [
+        "asiaa.co.kr",
+        "dailian.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiABfer7Qdm6oQqv5R1JZ\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261219-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261219",
+        "url": "http://www.stoo.com/article.php?aid=110447737868",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-19T09:56:00+09:00",
+      "collected_at": "2026-12-19T01:04:00.851Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.19 · 뉴스 화제성",
+        "headline": "아이들 소연, 'KBS 가요대축제' 레트로 무대 장악…세대 초월한 낭만",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "아이들 소연, 'KBS 가요대축제' 레트로 무대 장악…세대 초월한 낭만",
+        "아이들 소연, 시니어 합창단과 '퇴사할게여' 무대…세대 통합 낭만"
+      ],
+      "snippets": [
+        "빈티지 의상과 분장, 가발을 착용한 댄서들과 호흡을 맞추며 한 편의 TV쇼 같은 장면을 그려냈고, 댄스 브레이크 구간에서는 폭발적인 에너지와 여유로운 무대 매너로 열기를 더했다. '가요대축제'만의 이색... ",
+        "빈티지 의상과 가발을 착용하고 분장한 댄서들과 호흡을 맞춰 한 편의 옛 TV쇼 같은 장면을 연출했으며, 댄스 브레이크 구간에서는 강렬한 에너지와 여유로운 무대 매너로 관객의 호응을 이끌어냈다. 특별한 협연도... "
+      ],
+      "media_domains": [
+        "stoo.com",
+        "news1.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiABfer7Qdm6oQqv5R1JZ\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261219-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261219",
+        "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=276837",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-19T09:06:00+09:00",
+      "collected_at": "2026-12-19T01:04:01.623Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 10,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.19 · 뉴스 화제성",
+        "headline": "가상자산·AI 내세운 불법 투자사기...50대 이상 노후자금 노린다",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "가상자산·AI 내세운 불법 투자사기...50대 이상 노후자금 노린다"
+      ],
+      "snippets": [
+        "자체 발행 코인의 거래소 상장이나 플랫폼 구축, 스테이킹 등을 내세워 원금과 고수익을 보장한다고... 한 업체는 IT·바이오·환경 분야에서 19개 계열사를 운영한다고 홍보하며 특정 물건 구매 명목으로 투자하면 월 20... "
+      ],
+      "media_domains": [
+        "asiaa.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiABfer7Qdm6oQqv5R1JZ\"}"
+  }
+]

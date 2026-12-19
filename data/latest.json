@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T01:17:40.911Z",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T01:04:01.764Z",
   "summary": [],
   "events": [
     {
@@ -12,7 +12,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-18T01:17:34.491Z",
+      "collected_at": "2026-12-19T01:03:57.291Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -77,7 +77,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-18T01:17:35.035Z",
+      "collected_at": "2026-12-19T01:03:57.836Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -142,7 +142,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-18T01:17:35.576Z",
+      "collected_at": "2026-12-19T01:03:58.439Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -207,7 +207,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-18T01:17:36.119Z",
+      "collected_at": "2026-12-19T01:03:58.999Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -272,7 +272,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-18T01:17:34.888Z",
+      "collected_at": "2026-12-19T01:03:57.775Z",
       "type": "macro_indicator",
       "category": "소비자물가",
       "subject": {
@@ -334,7 +334,7 @@
         "tier": 1
       },
       "event_datetime": "2026-12-18T12:00:00+09:00",
-      "collected_at": "2026-12-18T01:17:34.584Z",
+      "collected_at": "2026-12-19T01:03:57.514Z",
       "type": "macro_indicator",
       "category": "환율",
       "subject": {
@@ -393,21 +393,80 @@
       "status": "active"
     },
     {
-      "id": "dart-20261218-000022",
+      "id": "sec-0001920145-0001193125-26-503443",
       "source": {
-        "type": "dart",
-        "ref_id": "20261218000022",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022",
+        "type": "sec",
+        "ref_id": "0001920145",
+        "url": "https://www.sec.gov/Archives/edgar/data/1920145/000119312526503443/0001193125-26-503443-index.htm",
         "tier": 1
       },
-      "event_datetime": "2026-12-18T12:00:00+09:00",
-      "collected_at": "2026-12-18T01:17:36.842Z",
+      "event_datetime": "2026-12-18T16:00:00-04:00",
+      "collected_at": "2026-12-19T01:03:56.670Z",
+      "type": "disclosure",
+      "category": "수시공시",
+      "subject": {
+        "entity_type": "stock",
+        "code": "0001920145",
+        "name": "Goldman Sachs Private Credit Corp.",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {},
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 25
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral",
+            "note": "수시공시"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "Goldman Sachs Private Credit Corp. · 12.18 · 수시공시",
+        "headline": "Goldman Sachs Private Credit Corp., 8-K 공시",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "기관 보유 현황(13F) 공개는 대형 투자자들의 포지션 변화를 엿볼 수 있는 참고 자료예요.",
+          "long_term": "이 정보는 최대 45일 지연 공시라 실시간 포지션이 아니라는 점을 감안해서 봐야 해요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "sec-0000900075-0001193125-26-503454",
+      "source": {
+        "type": "sec",
+        "ref_id": "0000900075",
+        "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526503454/0001193125-26-503454-index.htm",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-18T16:00:00-04:00",
+      "collected_at": "2026-12-19T01:03:56.670Z",
       "type": "ma",
       "category": "인수합병",
       "subject": {
         "entity_type": "stock",
-        "code": "012330",
-        "name": "현대모비스",
+        "code": "0000900075",
+        "name": "COPART INC",
         "is_bellwether": false,
         "sectors": [
           "미분류"
@@ -433,67 +492,8 @@
         ]
       },
       "content": {
-        "meta_line": "현대모비스 · 12.18 · 인수합병",
-        "headline": "현대모비스, [기재정정]주요사항보고서(회사분할결정)",
-        "chips": [
-          "미분류→"
-        ],
-        "horizon": {
-          "short_term": "인수합병·분할 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
-          "long_term": "거래가 실제로 완료되는지, 사업 구조가 어떻게 재편되는지가 중장기 관점에서 중요해요."
-        }
-      },
-      "reliability": {
-        "tier": 1,
-        "needs_review": false,
-        "corroboration_count": 0
-      },
-      "updates": [],
-      "status": "active"
-    },
-    {
-      "id": "sec-0001018164-0001193125-26-501561",
-      "source": {
-        "type": "sec",
-        "ref_id": "0001018164",
-        "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/0001193125-26-501561-index.htm",
-        "tier": 1
-      },
-      "event_datetime": "2026-12-17T16:00:00-04:00",
-      "collected_at": "2026-12-18T01:17:40.809Z",
-      "type": "ma",
-      "category": "지배구조 변경",
-      "subject": {
-        "entity_type": "stock",
-        "code": "0001018164",
-        "name": "WILLIS LEASE FINANCE CORP",
-        "is_bellwether": false,
-        "sectors": [
-          "미분류"
-        ]
-      },
-      "metrics": {},
-      "scoring": {
-        "surprise_score": 0,
-        "price_trigger": false,
-        "price_change_pct": null,
-        "watchlist_boost": false,
-        "priority_score": 10
-      },
-      "impact": {
-        "direction": "neutral",
-        "strength": "weak",
-        "affected_sectors": [
-          {
-            "sector": "미분류",
-            "direction": "neutral",
-            "note": "지배구조 변경"
-          }
-        ]
-      },
-      "content": {
-        "meta_line": "WILLIS LEASE FINANCE CORP · 12.17 · 지배구조 변경",
-        "headline": "WILLIS LEASE FINANCE CORP, 8-K 공시",
+        "meta_line": "COPART INC · 12.18 · 인수합병",
+        "headline": "COPART INC, 8-K 공시",
         "chips": [
           "미분류→"
         ],
