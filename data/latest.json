@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T00:35:26.413Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T00:59:00.558Z",
   "summary": [],
   "events": [
     {
@@ -12,7 +12,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-20T00:35:22.195Z",
+      "collected_at": "2026-12-21T00:58:55.919Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -77,7 +77,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-20T00:35:22.773Z",
+      "collected_at": "2026-12-21T00:58:56.569Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -142,7 +142,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-20T00:35:23.347Z",
+      "collected_at": "2026-12-21T00:58:57.182Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -207,7 +207,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-20T00:35:23.922Z",
+      "collected_at": "2026-12-21T00:58:57.806Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -264,6 +264,73 @@
       "status": "active"
     },
     {
+      "id": "ecos-fx-20261221",
+      "source": {
+        "type": "ecos",
+        "ref_id": "fx-usd-20261221",
+        "url": "https://ecos.bok.or.kr/",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-21T12:00:00+09:00",
+      "collected_at": "2026-12-21T00:58:55.807Z",
+      "type": "macro_indicator",
+      "category": "환율",
+      "subject": {
+        "entity_type": "macro",
+        "code": "KR-USD-FX",
+        "name": "원/달러 환율",
+        "is_bellwether": true,
+        "sectors": [
+          "수출주",
+          "여행"
+        ]
+      },
+      "metrics": {
+        "fx_value_krw": 1340.9,
+        "fx_change_pct": -0.7
+      },
+      "scoring": {
+        "surprise_score": 0.35,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 54
+      },
+      "impact": {
+        "direction": "down",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "수출주",
+            "direction": "down"
+          },
+          {
+            "sector": "여행",
+            "direction": "up"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "원/달러 환율 · 12.21 · 환율",
+        "headline": "원/달러 환율 1340.9원 (전일 대비 -0.7%)",
+        "chips": [
+          "수출주↓",
+          "여행↑"
+        ],
+        "horizon": {
+          "short_term": "원/달러 환율이 전일 대비 0.7% 내려(원화 강세) 단기적으로 수입 물가 부담이 줄어들 수 있어요.",
+          "long_term": "원화 강세가 이어지면 수출 기업의 가격 경쟁력에는 부담이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
       "id": "ecos-cpi-202611",
       "source": {
         "type": "ecos",
@@ -272,7 +339,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-20T00:35:22.236Z",
+      "collected_at": "2026-12-21T00:58:56.127Z",
       "type": "macro_indicator",
       "category": "소비자물가",
       "subject": {
@@ -326,62 +393,113 @@
       "status": "active"
     },
     {
-      "id": "ecos-fx-20261218",
+      "id": "dart-20261221-800127",
       "source": {
-        "type": "ecos",
-        "ref_id": "fx-usd-20261218",
-        "url": "https://ecos.bok.or.kr/",
+        "type": "dart",
+        "ref_id": "20261221800127",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800127",
         "tier": 1
       },
-      "event_datetime": "2026-12-18T12:00:00+09:00",
-      "collected_at": "2026-12-20T00:35:21.969Z",
-      "type": "macro_indicator",
-      "category": "환율",
+      "event_datetime": "2026-12-21T12:00:00+09:00",
+      "collected_at": "2026-12-21T00:58:58.526Z",
+      "type": "contract",
+      "category": "수시공시",
       "subject": {
-        "entity_type": "macro",
-        "code": "KR-USD-FX",
-        "name": "원/달러 환율",
-        "is_bellwether": true,
+        "entity_type": "stock",
+        "code": "006260",
+        "name": "LS",
+        "is_bellwether": false,
         "sectors": [
-          "수출주",
-          "여행"
+          "미분류"
         ]
       },
-      "metrics": {
-        "fx_value_krw": 1349.9,
-        "fx_change_pct": -0.1
-      },
+      "metrics": {},
       "scoring": {
-        "surprise_score": 0.05,
+        "surprise_score": 0,
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 36
+        "priority_score": 5
       },
       "impact": {
-        "direction": "down",
+        "direction": "neutral",
         "strength": "weak",
         "affected_sectors": [
           {
-            "sector": "수출주",
-            "direction": "down"
-          },
-          {
-            "sector": "여행",
-            "direction": "up"
+            "sector": "미분류",
+            "direction": "neutral",
+            "note": "수시공시"
           }
         ]
       },
       "content": {
-        "meta_line": "원/달러 환율 · 12.18 · 환율",
-        "headline": "원/달러 환율 1349.9원 (전일 대비 -0.1%)",
+        "meta_line": "LS · 12.21 · 수시공시",
+        "headline": "LS, [기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
         "chips": [
-          "수출주↓",
-          "여행↑"
+          "미분류→"
         ],
         "horizon": {
-          "short_term": "원/달러 환율이 전일 대비 0.1% 내려(원화 강세) 단기적으로 수입 물가 부담이 줄어들 수 있어요.",
-          "long_term": "원화 강세가 이어지면 수출 기업의 가격 경쟁력에는 부담이 될 수 있어요."
+          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
+          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "dart-20261221-900126",
+      "source": {
+        "type": "dart",
+        "ref_id": "20261221900126",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900126",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-21T12:00:00+09:00",
+      "collected_at": "2026-12-21T00:58:58.526Z",
+      "type": "contract",
+      "category": "수시공시",
+      "subject": {
+        "entity_type": "stock",
+        "code": "086390",
+        "name": "유니테스트",
+        "is_bellwether": false,
+        "sectors": [
+          "미분류"
+        ]
+      },
+      "metrics": {},
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 5
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "미분류",
+            "direction": "neutral",
+            "note": "수시공시"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "유니테스트 · 12.21 · 수시공시",
+        "headline": "유니테스트, 단일판매ㆍ공급계약체결              ",
+        "chips": [
+          "미분류→"
+        ],
+        "horizon": {
+          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
+          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
         }
       },
       "reliability": {

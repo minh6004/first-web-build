@@ -1,0 +1,497 @@
+[
+  {
+    "event": {
+      "id": "naver-20261221-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261221",
+        "url": "https://www.veritas-a.com/news/articleView.html?idxno=644144",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-21T09:56:00+09:00",
+      "collected_at": "2026-12-21T00:58:56.244Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.21 · 뉴스 화제성",
+        "headline": "인하대 2027 정시 1320명 선발.. '첨단분야/융합학부 신입학 장학금 확대...",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "인하대 2027 정시 1320명 선발.. '첨단분야/융합학부 신입학 장학금 확대..."
+      ],
+      "snippets": [
+        "항공우주/물류/반도체 등 강점 분야와 문화/인문사회/의료 분야의 역량도 지역사회와 연결할 계획이다. 해외 대학과의 공동교육/공동연구도 늘려 학생들이 해외 대학/연구소/기업에서 경험을 쌓을 기회를 넓힌다.... "
+      ],
+      "media_domains": [
+        "veritas-a.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDxuHLT9J3ZSuaMWezME\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261221-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261221",
+        "url": "https://www.cstimes.com/news/articleView.html?idxno=732696",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-21T08:48:00+09:00",
+      "collected_at": "2026-12-21T00:58:57.163Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 5
+      },
+      "scoring": {
+        "surprise_score": 0.63,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 63
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "strong",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.21 · 뉴스 화제성",
+        "headline": "이녹스첨단소재, 32만주 자사주 소각 결정",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 5
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "이녹스첨단소재, 32만주 자사주 소각 결정",
+        "이녹스첨단소재, 오는 29일 자사주 32만주 소각…기업가치 제고",
+        "이녹스첨단소재, 2년 연속 자사주 소각 결정",
+        "이녹스첨단소재, 자사주 32만주 소각 결정",
+        "이녹스첨단소재, 44억 규모 자사주 소각 결정"
+      ],
+      "snippets": [
+        "2차전지 소재 사업을 담당하는 자회사 이녹스리튬은 지난 10월, 글로벌 원자재 트레이딩 기업 트라피구라와 2029년까지 총 3만톤 규모의 장기 마케팅 계약을 체결했고 이달 초에는 무역의 날 기념식에서 '칠백만불 수출의... ",
+        "2차전지 소재 자회사 이녹스리튬은 지난 10월 글로벌 원자재 거래 기업 트라피구라와 2029년까지 3만톤 규모의 장기 판매 계약을 맺었고, 이달 초 무역의 날에는 '7백만불 수출의 탑'을 받았습니다. 회사는... ",
+        "2차전지 소재 사업을 담당하는 자회사 이녹스리튬은 지난 10월, 글로벌 원자재 트레이딩 기업 트라피구라(Trafigura)와 2029년까지 총 3만톤 규모의 장기 마케팅 계약을 체결했고, 이달 초에는 무역의 날 기념식에서... ",
+        "2차전지 소재 사업을 담당하는 자회사 이녹스리튬은 지난 10월, 글로벌 원자재 트레이딩 기업 트라피구라와 2029년까지 총 3만톤 규모의 장기 마케팅 계약을 체결했고, 이달 초에는 무역의 날 기념식에서 '칠백만불... ",
+        "2차전지 소재 사업을 담당하는 자회사 이녹스리튬은 지난 10월 글로벌 원자재 트레이딩 기업 트라피구라(Trafigura)와 2029년까지 총 3만t 규모의 장기 마케팅 계약을 체결하였고, 이달 초에는 무역의 날 기념식에서... "
+      ],
+      "media_domains": [
+        "cstimes.com",
+        "paxetv.com",
+        "mt.co.kr",
+        "view.asiae.co.kr",
+        "newsis.com"
+      ],
+      "corroboration_count": 5
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDxuHLT9J3ZSuaMWezME\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261221-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261221",
+        "url": "https://n.news.naver.com/mnews/article/119/0003168599?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-21T09:57:00+09:00",
+      "collected_at": "2026-12-21T00:58:57.925Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.21 · 뉴스 화제성",
+        "headline": "연말 ‘산타랠리’ 시동 걸까…코스피 장중 5200선 터치 [시황]",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "연말 ‘산타랠리’ 시동 걸까…코스피 장중 5200선 터치 [시황]"
+      ],
+      "snippets": [
+        "현대차(8.07%)와 삼성물산(3.21%)·삼성생명(2.65%)·LG에너지솔루션(1.84%)이 강세인 반면 삼성바이오로직스(-1.31%)은 약세다. 삼성전자(0.17%)와 SK하이닉스(-0.82%)·삼성전자우(-0.66%)·SK스퀘어(-0.14%)·삼성전기(0.61... "
+      ],
+      "media_domains": [
+        "dailian.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDxuHLT9J3ZSuaMWezME\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261221-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261221",
+        "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437423",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-21T09:58:00+09:00",
+      "collected_at": "2026-12-21T00:58:58.725Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.21 · 뉴스 화제성",
+        "headline": "토스뱅크, 인뱅 최초 장외파생상품 투자매매업 인가…금리·환율 위험 ...",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "토스뱅크, 인뱅 최초 장외파생상품 투자매매업 인가…금리·환율 위험 ...",
+        "토스뱅크, 인터넷은행 최초 장외파생상품 인가"
+      ],
+      "snippets": [
+        "앞으로 다른 금융기관과 직접 파생상품 거래를 체결해 금리와 환율 변동에 따른 위험을 관리할 수 있게 됐다. 토스뱅크는 금융위원회로부터 이자율과 통화를 기초자산으로 하는 장외파생상품 투자매매업 인가를 받았다고... ",
+        "주택담보대출과 외환, 기업금융 등 사업 영역을 확대하기 위한 자금 운용 기반도 마련했다. 토스뱅크는 금융위원회로부터 이자율과 통화를 기초자산으로 하는 장외파생상품 투자매매업 인가를 받았다고 21일 밝혔다.... "
+      ],
+      "media_domains": [
+        "daily.hankooki.com",
+        "etnews.com"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDxuHLT9J3ZSuaMWezME\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261221-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261221",
+        "url": "https://www.tjb.co.kr/news05/bodo/view/id/107467",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-21T09:58:00+09:00",
+      "collected_at": "2026-12-21T00:58:59.600Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.21 · 뉴스 화제성",
+        "headline": "12월1∼20일 수출 789억 달러 '역대 최대'…반도체 50% 육박",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "12월1∼20일 수출 789억 달러 '역대 최대'…반도체 50% 육박",
+        "12월 1~20일 수출 789억달러 역대 최대…반도체 237.3% 폭증"
+      ],
+      "snippets": [
+        "수입액은 501억 달러로 27.8% 증가했습니다. 반도체(70.3%)와 원유(62.3%), 가스(99.0%) 수입이 늘면서 에너지 수입액은 70.7% 증가했습니다. 무역수지는 288억 달러 흑자로 1∼20일 기준 역대 최대 규모를 기록했습니다.",
+        "원유·가스 등 에너지 수입 70.7% 확대 수입 부문에서는 반도체(70.3%)와 반도체 제조장비(19.7%) 등 관련 품목 수요가 꾸준히 이어졌다. 가스(99.0%), 원유(62.3%), 석탄(49.0%) 등 3대 에너지원 수입액이 70.7... "
+      ],
+      "media_domains": [
+        "tjb.co.kr",
+        "pointe.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDxuHLT9J3ZSuaMWezME\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261221-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261221",
+        "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9826",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-21T09:57:00+09:00",
+      "collected_at": "2026-12-21T00:59:00.458Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 4
+      },
+      "scoring": {
+        "surprise_score": 0.5,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 55
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.21 · 뉴스 화제성",
+        "headline": "기아, CES 2027서 PBV 콘셉트카 4종·신규 물류 로봇 공개",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 4
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "기아, CES 2027서 PBV 콘셉트카 4종·신규 물류 로봇 공개",
+        "기아, CES 2027서 로봇 아틀라스 물류 투입 전략 공개",
+        "기아, CES 2027서 새 물류 로봇 공개한다",
+        "기아, CES 2027서 신형 로봇 공개…PBV·로보틱스로 물류 시장 공략"
+      ],
+      "snippets": [
+        "기아가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 'CES 2027'에서... 지난 CES 2024에서 PBV를 '플랫폼 비욘드 비히클(Platform Beyond Vehicle)'로 재정의하고 사업 계획을 발표한 데 이어... ",
+        "기아는 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 CES 2027에 '고객의 모든... 기아는 CES 2024에서 PBV를 '차량을 넘어선 플랫폼'으로 새로 정의하고 미래 핵심 사업으로 키우겠다는 전략을... ",
+        "가전·IT 전시회 'CES 2027'에서 새로운 물류 로봇을 공개한다. 기아는 CES 2027에서 '고객의 모든 순간에서의... 기아는 앞서 CES 2024에서 PBV를 '차량 그 이상의 플랫폼(Platform Beyond Vehicle)'으로 재정의하고 사업 전략을... ",
+        "내년 초 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회에서 새로운 로봇을... 앞서 기아는 지난 CES 2024에서 PBV를 '차량 그 이상의 플랫폼(Platform Beyond Vehicle)'으로 재정의하고 미래 핵심... "
+      ],
+      "media_domains": [
+        "moneystorm.kr",
+        "livebiz.today",
+        "news.einfomax.co.kr",
+        "ddaily.co.kr"
+      ],
+      "corroboration_count": 4
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDxuHLT9J3ZSuaMWezME\"}"
+  }
+]
