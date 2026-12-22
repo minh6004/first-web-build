@@ -1,0 +1,492 @@
+[
+  {
+    "event": {
+      "id": "naver-20261222-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261222",
+        "url": "https://n.news.naver.com/mnews/article/022/0004184962?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-22T12:07:00+09:00",
+      "collected_at": "2026-12-22T03:08:24.719Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.22 · 뉴스 화제성",
+        "headline": "민생 부진에 재정 풀어 일자리 창출한다…저소득층 공공일자리·청년 일...",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "민생 부진에 재정 풀어 일자리 창출한다…저소득층 공공일자리·청년 일..."
+      ],
+      "snippets": [
+        "정부는 반도체 호황에 따른 가파른 경제성장세에도 민생경제가 어려운 원인 중 하나로 일자리를 지목하며... 반도체 호황으로 새해 3.9%의 경제성장세가 전망되지만, 그 온기가 민생 전반으로 확산하지 못하고 있다는... "
+      ],
+      "media_domains": [
+        "segye.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiG2b85Ys2BBgoyAMZ2HS\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261222-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261222",
+        "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127209",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-22T11:28:00+09:00",
+      "collected_at": "2026-12-22T03:08:26.483Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 5
+      },
+      "scoring": {
+        "surprise_score": 0.63,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 63
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "strong",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.22 · 뉴스 화제성",
+        "headline": "삼성자산운용, KODEX 코스닥150커버드콜액티브 신규 상장",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 5
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "삼성자산운용, KODEX 코스닥150커버드콜액티브 신규 상장",
+        "삼성운용, KODEX 코스닥150커버드콜액티브 신규 상장...변동성 월분배 재...",
+        "삼성자산운용, KODEX 코스닥150커버드콜액티브 ETF 상장",
+        "삼성자산운용, 코스닥150커버드콜액티브 ETF 상장…경쟁사들은?",
+        "삼성자산운용, KODEX 코스닥150커버드콜액티브 신규상장"
+      ],
+      "snippets": [
+        "반도체와 바이오, 2차전지 등 코스닥 시장을 주도하는 업종의 투자 비중을 탄력적으로 조절하고, 코스닥 세그먼트 제도 도입과 국민성장펀드 등 정부의 증시 활성화 정책에 따른 수혜가 기대되는 종목도... ",
+        "KODEX 코스닥150커버드콜액티브는 코스닥150 지수 구성 종목을 기반으로 반도체, 바이오, 2차전지 등 코스닥 시장을 주도하는 업종의 비중을 탄력적으로 조절해 투자한다. 또한 코스닥 세그먼트 제도 도입과... ",
+        "반도체와 바이오, 2차전지 등 코스닥 주요 업종의 투자 비중을 시장 상황에 맞춰 조절하며 정부의 증시 활성화 정책 관련 종목도 선별한다. 상승장에서는 콜옵션 매도를 줄이고 횡보장이나 하락장에서는 옵션... ",
+        "코스닥150 지수 구성 종목을 기반으로 반도체, 바이오, 2차전지 등 코스닥 시장을 주도하는 업종의 비중을 탄력적으로 조절해 투자한다. 코스닥 세그먼트 제도 도입과 국민성장펀드 등 정부의 증시 활성화 정책에 따른... ",
+        "코스닥150 지수 구성 종목을 기반으로 반도체, 바이오, 2차전지 등 코스닥시장을 주도하는 업종의 비중을 탄력적으로 조절해 투자합니다. 또한 코스닥 세그먼트제도 도입과 국민성장펀드 등 정부의 증시활성화... "
+      ],
+      "media_domains": [
+        "delighti.co.kr",
+        "ftoday.co.kr",
+        "lawissue.co.kr",
+        "choicenews.co.kr",
+        "inthenews.co.kr"
+      ],
+      "corroboration_count": 5
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiG2b85Ys2BBgoyAMZ2HS\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261222-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261222",
+        "url": "https://www.viva100.com/article/20261222500127",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-22T12:02:00+09:00",
+      "collected_at": "2026-12-22T03:08:28.054Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.22 · 뉴스 화제성",
+        "headline": "[2027년 경제정책] 중기부, 내년 중소기업 정책자금 5조2506억원 공급…...",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "[2027년 경제정책] 중기부, 내년 중소기업 정책자금 5조2506억원 공급…...",
+        "중기부, 내년 中企 정책자금 5.3조 공급…R&D 예산도 2.6조 ‘투입’"
+      ],
+      "snippets": [
+        "중기부는 신안보·제약바이오·기후테크·K소비재 등 4대 신성장 분야 기업을 육성하기 위해 1000억원 규모의 ‘혁신기업 프로그램’을 신설한다. 참여 기업에는 패스트트랙을 적용해 평가 기간을 기존 17일에서 2일로... ",
+        "신안보·제약바이오·기후테크·K-소비재를 중심으로 한 ‘4대 신성장 분야’ 혁신기업 육성방안과 연계해... 여기에는 ▲반도체·이차전지·바이오·미래차 등 첨단·주력산업 초격차 확보(2조4527억원) ▲제조암묵지... "
+      ],
+      "media_domains": [
+        "viva100.com",
+        "metroseoul.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiG2b85Ys2BBgoyAMZ2HS\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261222-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261222",
+        "url": "https://n.news.naver.com/mnews/article/003/0014399368?sid=100",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-22T12:06:00+09:00",
+      "collected_at": "2026-12-22T03:08:29.581Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.22 · 뉴스 화제성",
+        "headline": "과기정통부, 7대 시드(SEED) 민관합작 기반 상용화 정책포럼",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "과기정통부, 7대 시드(SEED) 민관합작 기반 상용화 정책포럼",
+        "과학기술정보통신부 '7대 시드(SEED) 민관합작 기반 상용화 정책포럼'",
+        "구혁채 차관, 7대 SEED 민관합작 기반 상용화 정책포럼"
+      ],
+      "snippets": [
+        "뒷줄 왼쪽 세번째부터 조성호 신한자산운용 혁신투자금융본부장, 김현옥 과학기술정보통신부 미래전략기술정책과장, 진교영 삼성전자 고문. (사진=과기정통부 제공) 2026.12.22. *재판매 및 DB 금지",
+        "뒷줄 왼쪽 세번째부터 조성호 신한자산운용 혁신투자금융본부장, 김현옥 과학기술정보통신부 미래전략기술정책과장, 진교영 삼성전자 고문. (사진=과기정통부 제공) 2026.12.22. *재판매 및 DB 금지",
+        "뒷줄 왼쪽 세번째부터 조성호 신한자산운용 혁신투자금융본부장, 김현옥 과학기술정보통신부 미래전략기술정책과장, 진교영 삼성전자 고문. (사진=과기정통부 제공) 2026.12.22. *재판매 및 DB 금지"
+      ],
+      "media_domains": [
+        "newsis.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiG2b85Ys2BBgoyAMZ2HS\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261222-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261222",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455049",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-22T12:06:00+09:00",
+      "collected_at": "2026-12-22T03:08:31.150Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.22 · 뉴스 화제성",
+        "headline": "'세계 2위' 폭스바겐 중국과 경쟁에 밀려 악화일로, 현대차 기아에 교훈...",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "'세계 2위' 폭스바겐 중국과 경쟁에 밀려 악화일로, 현대차 기아에 교훈..."
+      ],
+      "snippets": [
+        "인건비와 에너지 비용 상승까지 겹치면서 폭스바겐그룹 영업이익률은 2021년 7.7%에서 2025년 2.8%로 떨어졌다. 로이터는 \"세계에서 자동차를 두 번째로 많이 판매하는 폭스바겐이 승용차 제조사 가운데 실적이 가장... "
+      ],
+      "media_domains": [
+        "businesspost.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiG2b85Ys2BBgoyAMZ2HS\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261222-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261222",
+        "url": "https://www.betanews.net/article/view/beta202612220027",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-22T11:46:00+09:00",
+      "collected_at": "2026-12-22T03:08:32.702Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.22 · 뉴스 화제성",
+        "headline": "엠로, '2026 최우수·우수 파트너' 9개 사 선정",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "엠로, '2026 최우수·우수 파트너' 9개 사 선정",
+        "엠로, 협력사 9곳 우수 파트너 선정…상생협력 강화"
+      ],
+      "snippets": [
+        "엠로는 IT 시스템 개발·구축 및 운영, 소프트웨어 솔루션 공급, 비즈니스 컨설팅 등 다양한 분야에서... 통합 파트너 커뮤니케이션 플랫폼 '엠로 파트너 포털'을 통해 파트너 신청·평가·등록·관리에 이르는 전 과정을... ",
+        "엠로는 IT 시스템 개발·구축과 운영, 소프트웨어 공급, 비즈니스 컨설팅 등 여러 분야에서 협력사와 사업을 진행하고 있다. 파트너 지원 체계도 운영하고 있다. 통합 커뮤니케이션 플랫폼인 엠로 파트너 포털을 통해... "
+      ],
+      "media_domains": [
+        "betanews.net",
+        "lawissue.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiG2b85Ys2BBgoyAMZ2HS\"}"
+  }
+]

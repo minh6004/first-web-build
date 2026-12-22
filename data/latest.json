@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T00:59:00.558Z",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T03:08:32.810Z",
   "summary": [],
   "events": [
     {
@@ -12,7 +12,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-21T00:58:55.919Z",
+      "collected_at": "2026-12-22T03:08:23.107Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -77,7 +77,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-21T00:58:56.569Z",
+      "collected_at": "2026-12-22T03:08:23.703Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -142,7 +142,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-21T00:58:57.182Z",
+      "collected_at": "2026-12-22T03:08:24.293Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -207,7 +207,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-21T00:58:57.806Z",
+      "collected_at": "2026-12-22T03:08:24.896Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -264,15 +264,15 @@
       "status": "active"
     },
     {
-      "id": "ecos-fx-20261221",
+      "id": "ecos-fx-20261222",
       "source": {
         "type": "ecos",
-        "ref_id": "fx-usd-20261221",
+        "ref_id": "fx-usd-20261222",
         "url": "https://ecos.bok.or.kr/",
         "tier": 1
       },
-      "event_datetime": "2026-12-21T12:00:00+09:00",
-      "collected_at": "2026-12-21T00:58:55.807Z",
+      "event_datetime": "2026-12-22T12:00:00+09:00",
+      "collected_at": "2026-12-22T03:08:23.296Z",
       "type": "macro_indicator",
       "category": "환율",
       "subject": {
@@ -286,15 +286,15 @@
         ]
       },
       "metrics": {
-        "fx_value_krw": 1340.9,
-        "fx_change_pct": -0.7
+        "fx_value_krw": 1337.2,
+        "fx_change_pct": -0.3
       },
       "scoring": {
-        "surprise_score": 0.35,
+        "surprise_score": 0.15,
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 54
+        "priority_score": 42
       },
       "impact": {
         "direction": "down",
@@ -311,14 +311,14 @@
         ]
       },
       "content": {
-        "meta_line": "원/달러 환율 · 12.21 · 환율",
-        "headline": "원/달러 환율 1340.9원 (전일 대비 -0.7%)",
+        "meta_line": "원/달러 환율 · 12.22 · 환율",
+        "headline": "원/달러 환율 1337.2원 (전일 대비 -0.3%)",
         "chips": [
           "수출주↓",
           "여행↑"
         ],
         "horizon": {
-          "short_term": "원/달러 환율이 전일 대비 0.7% 내려(원화 강세) 단기적으로 수입 물가 부담이 줄어들 수 있어요.",
+          "short_term": "원/달러 환율이 전일 대비 0.3% 내려(원화 강세) 단기적으로 수입 물가 부담이 줄어들 수 있어요.",
           "long_term": "원화 강세가 이어지면 수출 기업의 가격 경쟁력에는 부담이 될 수 있어요."
         }
       },
@@ -339,7 +339,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-21T00:58:56.127Z",
+      "collected_at": "2026-12-22T03:08:23.637Z",
       "type": "macro_indicator",
       "category": "소비자물가",
       "subject": {
@@ -393,21 +393,21 @@
       "status": "active"
     },
     {
-      "id": "dart-20261221-800127",
+      "id": "sec-0000866787-0001171843-26-008203",
       "source": {
-        "type": "dart",
-        "ref_id": "20261221800127",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800127",
+        "type": "sec",
+        "ref_id": "0000866787",
+        "url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008203/0001171843-26-008203-index.htm",
         "tier": 1
       },
-      "event_datetime": "2026-12-21T12:00:00+09:00",
-      "collected_at": "2026-12-21T00:58:58.526Z",
-      "type": "contract",
-      "category": "수시공시",
+      "event_datetime": "2026-12-21T16:00:00-04:00",
+      "collected_at": "2026-12-22T03:08:23.181Z",
+      "type": "ma",
+      "category": "인수합병",
       "subject": {
         "entity_type": "stock",
-        "code": "006260",
-        "name": "LS",
+        "code": "0000866787",
+        "name": "AUTOZONE INC",
         "is_bellwether": false,
         "sectors": [
           "미분류"
@@ -419,7 +419,7 @@
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 5
+        "priority_score": 10
       },
       "impact": {
         "direction": "neutral",
@@ -428,19 +428,19 @@
           {
             "sector": "미분류",
             "direction": "neutral",
-            "note": "수시공시"
+            "note": "인수합병"
           }
         ]
       },
       "content": {
-        "meta_line": "LS · 12.21 · 수시공시",
-        "headline": "LS, [기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+        "meta_line": "AUTOZONE INC · 12.21 · 인수합병",
+        "headline": "AUTOZONE INC, 8-K 공시",
         "chips": [
           "미분류→"
         ],
         "horizon": {
-          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
-          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
+          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
+          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
         }
       },
       "reliability": {
@@ -452,21 +452,21 @@
       "status": "active"
     },
     {
-      "id": "dart-20261221-900126",
+      "id": "sec-0001624512-0001437749-26-040494",
       "source": {
-        "type": "dart",
-        "ref_id": "20261221900126",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900126",
+        "type": "sec",
+        "ref_id": "0001624512",
+        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926040494/0001437749-26-040494-index.htm",
         "tier": 1
       },
-      "event_datetime": "2026-12-21T12:00:00+09:00",
-      "collected_at": "2026-12-21T00:58:58.526Z",
-      "type": "contract",
-      "category": "수시공시",
+      "event_datetime": "2026-12-21T16:00:00-04:00",
+      "collected_at": "2026-12-22T03:08:23.181Z",
+      "type": "ma",
+      "category": "지배구조 변경",
       "subject": {
         "entity_type": "stock",
-        "code": "086390",
-        "name": "유니테스트",
+        "code": "0001624512",
+        "name": "Boxlight Corp",
         "is_bellwether": false,
         "sectors": [
           "미분류"
@@ -478,7 +478,7 @@
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 5
+        "priority_score": 10
       },
       "impact": {
         "direction": "neutral",
@@ -487,19 +487,19 @@
           {
             "sector": "미분류",
             "direction": "neutral",
-            "note": "수시공시"
+            "note": "지배구조 변경"
           }
         ]
       },
       "content": {
-        "meta_line": "유니테스트 · 12.21 · 수시공시",
-        "headline": "유니테스트, 단일판매ㆍ공급계약체결              ",
+        "meta_line": "Boxlight Corp · 12.21 · 지배구조 변경",
+        "headline": "Boxlight Corp, 8-K 공시",
         "chips": [
           "미분류→"
         ],
         "horizon": {
-          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
-          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
+          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
+          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
         }
       },
       "reliability": {
