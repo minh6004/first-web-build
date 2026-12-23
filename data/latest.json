@@ -1,7 +1,24 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T03:08:32.810Z",
-  "summary": [],
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T02:00:00.750Z",
+  "summary": [
+    {
+      "id": "sector-0",
+      "name": "바이오",
+      "events": [
+        {
+          "name": "바이오(HS 3004) 수출 전년 동월 대비 +13.3%",
+          "direction": "up",
+          "strength": "중간"
+        },
+        {
+          "name": "삼성바이오로직스, [기재정정]단일판매ㆍ공급계약체결              ",
+          "direction": "neutral",
+          "strength": "약함"
+        }
+      ]
+    }
+  ],
   "events": [
     {
       "id": "kdata-202611-8542",
@@ -12,7 +29,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-22T03:08:23.107Z",
+      "collected_at": "2026-12-23T01:59:40.086Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -77,7 +94,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-22T03:08:23.703Z",
+      "collected_at": "2026-12-23T01:59:40.692Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -142,7 +159,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-22T03:08:24.293Z",
+      "collected_at": "2026-12-23T01:59:41.268Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -207,7 +224,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-22T03:08:24.896Z",
+      "collected_at": "2026-12-23T01:59:41.850Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -264,73 +281,6 @@
       "status": "active"
     },
     {
-      "id": "ecos-fx-20261222",
-      "source": {
-        "type": "ecos",
-        "ref_id": "fx-usd-20261222",
-        "url": "https://ecos.bok.or.kr/",
-        "tier": 1
-      },
-      "event_datetime": "2026-12-22T12:00:00+09:00",
-      "collected_at": "2026-12-22T03:08:23.296Z",
-      "type": "macro_indicator",
-      "category": "환율",
-      "subject": {
-        "entity_type": "macro",
-        "code": "KR-USD-FX",
-        "name": "원/달러 환율",
-        "is_bellwether": true,
-        "sectors": [
-          "수출주",
-          "여행"
-        ]
-      },
-      "metrics": {
-        "fx_value_krw": 1337.2,
-        "fx_change_pct": -0.3
-      },
-      "scoring": {
-        "surprise_score": 0.15,
-        "price_trigger": false,
-        "price_change_pct": null,
-        "watchlist_boost": false,
-        "priority_score": 42
-      },
-      "impact": {
-        "direction": "down",
-        "strength": "medium",
-        "affected_sectors": [
-          {
-            "sector": "수출주",
-            "direction": "down"
-          },
-          {
-            "sector": "여행",
-            "direction": "up"
-          }
-        ]
-      },
-      "content": {
-        "meta_line": "원/달러 환율 · 12.22 · 환율",
-        "headline": "원/달러 환율 1337.2원 (전일 대비 -0.3%)",
-        "chips": [
-          "수출주↓",
-          "여행↑"
-        ],
-        "horizon": {
-          "short_term": "원/달러 환율이 전일 대비 0.3% 내려(원화 강세) 단기적으로 수입 물가 부담이 줄어들 수 있어요.",
-          "long_term": "원화 강세가 이어지면 수출 기업의 가격 경쟁력에는 부담이 될 수 있어요."
-        }
-      },
-      "reliability": {
-        "tier": 1,
-        "needs_review": false,
-        "corroboration_count": 0
-      },
-      "updates": [],
-      "status": "active"
-    },
-    {
       "id": "ecos-cpi-202611",
       "source": {
         "type": "ecos",
@@ -339,7 +289,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-22T03:08:23.637Z",
+      "collected_at": "2026-12-23T01:59:40.786Z",
       "type": "macro_indicator",
       "category": "소비자물가",
       "subject": {
@@ -393,24 +343,24 @@
       "status": "active"
     },
     {
-      "id": "sec-0000866787-0001171843-26-008203",
+      "id": "dart-20261223-800117",
       "source": {
-        "type": "sec",
-        "ref_id": "0000866787",
-        "url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008203/0001171843-26-008203-index.htm",
+        "type": "dart",
+        "ref_id": "20261223800117",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800117",
         "tier": 1
       },
-      "event_datetime": "2026-12-21T16:00:00-04:00",
-      "collected_at": "2026-12-22T03:08:23.181Z",
+      "event_datetime": "2026-12-23T12:00:00+09:00",
+      "collected_at": "2026-12-23T01:59:42.685Z",
       "type": "ma",
       "category": "인수합병",
       "subject": {
         "entity_type": "stock",
-        "code": "0000866787",
-        "name": "AUTOZONE INC",
-        "is_bellwether": false,
+        "code": "035720",
+        "name": "카카오",
+        "is_bellwether": true,
         "sectors": [
-          "미분류"
+          "IT/플랫폼"
         ]
       },
       "metrics": {},
@@ -419,28 +369,28 @@
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 10
+        "priority_score": 35
       },
       "impact": {
         "direction": "neutral",
         "strength": "weak",
         "affected_sectors": [
           {
-            "sector": "미분류",
+            "sector": "IT/플랫폼",
             "direction": "neutral",
             "note": "인수합병"
           }
         ]
       },
       "content": {
-        "meta_line": "AUTOZONE INC · 12.21 · 인수합병",
-        "headline": "AUTOZONE INC, 8-K 공시",
+        "meta_line": "카카오 · 12.23 · 인수합병",
+        "headline": "카카오, 회사분할결정(종속회사의주요경영사항)              ",
         "chips": [
-          "미분류→"
+          "IT/플랫폼→"
         ],
         "horizon": {
-          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
-          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
+          "short_term": "인수합병·분할 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
+          "long_term": "거래가 실제로 완료되는지, 사업 구조가 어떻게 재편되는지가 중장기 관점에서 중요해요."
         }
       },
       "reliability": {
@@ -452,24 +402,85 @@
       "status": "active"
     },
     {
-      "id": "sec-0001624512-0001437749-26-040494",
+      "id": "ecos-fx-20261223",
       "source": {
-        "type": "sec",
-        "ref_id": "0001624512",
-        "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926040494/0001437749-26-040494-index.htm",
+        "type": "ecos",
+        "ref_id": "fx-usd-20261223",
+        "url": "https://ecos.bok.or.kr/",
         "tier": 1
       },
-      "event_datetime": "2026-12-21T16:00:00-04:00",
-      "collected_at": "2026-12-22T03:08:23.181Z",
-      "type": "ma",
-      "category": "지배구조 변경",
+      "event_datetime": "2026-12-23T12:00:00+09:00",
+      "collected_at": "2026-12-23T01:59:40.459Z",
+      "type": "macro_indicator",
+      "category": "환율",
+      "subject": {
+        "entity_type": "macro",
+        "code": "KR-USD-FX",
+        "name": "원/달러 환율",
+        "is_bellwether": true,
+        "sectors": [
+          "수출주"
+        ]
+      },
+      "metrics": {
+        "fx_value_krw": 1337.6,
+        "fx_change_pct": 0
+      },
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "수출주",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "원/달러 환율 · 12.23 · 환율",
+        "headline": "원/달러 환율 1337.6원 (전일 대비 +0%)",
+        "chips": [
+          "수출주→"
+        ],
+        "horizon": {
+          "short_term": "원/달러 환율이 전일과 비슷한 수준을 유지했어요.",
+          "long_term": "뚜렷한 방향성이 나타나는지 다음 거래일을 지켜볼 필요가 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "dart-20261223-800003",
+      "source": {
+        "type": "dart",
+        "ref_id": "20261223800003",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800003",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-23T12:00:00+09:00",
+      "collected_at": "2026-12-23T01:59:42.685Z",
+      "type": "contract",
+      "category": "수시공시",
       "subject": {
         "entity_type": "stock",
-        "code": "0001624512",
-        "name": "Boxlight Corp",
-        "is_bellwether": false,
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "is_bellwether": true,
         "sectors": [
-          "미분류"
+          "바이오"
         ]
       },
       "metrics": {},
@@ -478,28 +489,28 @@
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 10
+        "priority_score": 30
       },
       "impact": {
         "direction": "neutral",
         "strength": "weak",
         "affected_sectors": [
           {
-            "sector": "미분류",
+            "sector": "바이오",
             "direction": "neutral",
-            "note": "지배구조 변경"
+            "note": "수시공시"
           }
         ]
       },
       "content": {
-        "meta_line": "Boxlight Corp · 12.21 · 지배구조 변경",
-        "headline": "Boxlight Corp, 8-K 공시",
+        "meta_line": "삼성바이오로직스 · 12.23 · 수시공시",
+        "headline": "삼성바이오로직스, [기재정정]단일판매ㆍ공급계약체결              ",
         "chips": [
-          "미분류→"
+          "바이오→"
         ],
         "horizon": {
-          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
-          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
+          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
+          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
         }
       },
       "reliability": {
