@@ -1,0 +1,489 @@
+[
+  {
+    "event": {
+      "id": "naver-20261224-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261224",
+        "url": "https://n.news.naver.com/mnews/article/138/0002253272?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-24T11:17:00+09:00",
+      "collected_at": "2026-12-24T02:18:31.388Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.24 · 뉴스 화제성",
+        "headline": "서울대도 반도체 인재 육성 나선다…2028학년도 계약학과 신설 추진",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "서울대도 반도체 인재 육성 나선다…2028학년도 계약학과 신설 추진"
+      ],
+      "snippets": [
+        "서울대학교가 채용조건형 반도체 계약학과 신설을 추진한다. 반도체 산업의 핵심 인력 확보가 주요 과제로 떠오른 가운데 기업과 연계한 인재 양성 체계를 마련하려는 움직임이다. 24일 대학가에 따르면 서울대는... "
+      ],
+      "media_domains": [
+        "ddaily.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKkQXKPU1YDrxwVmegFJ\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261224-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261224",
+        "url": "http://www.newskr.kr/news/articleView.html?idxno=109238",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-24T09:28:00+09:00",
+      "collected_at": "2026-12-24T02:18:32.339Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 9,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.24 · 뉴스 화제성",
+        "headline": "반도체·자동차 질주…코스피 5250선 돌파",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "반도체·자동차 질주…코스피 5250선 돌파"
+      ],
+      "snippets": [
+        "2차전지 관련주는 LG에너지솔루션(-0.86%), 포스코퓨처엠(-0.69%), 엘앤에프(-0.29%), SK이노베이션(-0.96%)이 하락하고 있으며 삼성SDI는 보합이다. 바이오 대형주인 삼성바이오로직스(-0.21%), 셀트리온(-1.16... "
+      ],
+      "media_domains": [
+        "newskr.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKkQXKPU1YDrxwVmegFJ\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261224-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261224",
+        "url": "http://www.medisobizanews.com/news/articleView.html?idxno=145982",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-24T11:14:00+09:00",
+      "collected_at": "2026-12-24T02:18:33.160Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 4
+      },
+      "scoring": {
+        "surprise_score": 0.5,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 55
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.24 · 뉴스 화제성",
+        "headline": "대웅제약, '2026년 혁신형 제약기업' 인증 획득...신약개발 역점",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 4
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "대웅제약, '2026년 혁신형 제약기업' 인증 획득...신약개발 역점",
+        "대웅제약, 2026년 혁신형 제약기업 인증 획득 … R&D 투자 성과 인정",
+        "대웅제약·삼성바이오에피스 등 10곳 '혁신형 제약기업' 인증…총 57곳",
+        "대웅제약, 혁신형 제약기업 인증 획득…R&D 투자 비중 15.8%"
+      ],
+      "snippets": [
+        "박성수 대웅제약 대표는 \"이번 인증을 뜻깊게 여긴다\"며 \"내년에도 R&D 투자를 유지하는 동시에 국가 R&D 사업에 참여해 정부의 인공지능(AI) 신약개발과 첨단바이오 산업 정책에 협력하겠다\"고 말했다.",
+        "특히 인공지능(AI) 기반 신약 개발과 첨단바이오 산업 육성 정책에 적극 협력해 국내 제약바이오 산업의 경쟁력 강화에 기여한다는 구상이다. 박성수 대웅제약 대표는 \"이번 혁신형 제약기업 인증을 뜻깊게 생각한다\"며... ",
+        "대웅제약과 삼성바이오에피스, 종근당 등 10개 기업이 혁신형 제약기업으로 신규 인증됐다. 도입 14년 만에... 신규 인증 기업 중 일반 제약기업은 대웅제약, 삼성바이오에피스, 삼진제약, 일양약품, 종근당... ",
+        "박성수 대웅제약 대표는 \"내년에도 적극적인 R&D 투자 기조를 이어가는 한편 국가 R&D 사업에도 적극 참여해 정부가 추진 중인 인공지능(AI) 신약개발과 첨단바이오 산업 육성에 힘을 보태겠다\"고 말했다."
+      ],
+      "media_domains": [
+        "medisobizanews.com",
+        "worktoday.co.kr",
+        "view.asiae.co.kr",
+        "news1.kr"
+      ],
+      "corroboration_count": 4
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKkQXKPU1YDrxwVmegFJ\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261224-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261224",
+        "url": "https://n.news.naver.com/mnews/article/421/0009363534?sid=102",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-24T11:17:00+09:00",
+      "collected_at": "2026-12-24T02:18:34.005Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.24 · 뉴스 화제성",
+        "headline": "'농협·수협·산림조합·새마을금고 지방이전 규탄'",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "'농협·수협·산림조합·새마을금고 지방이전 규탄'",
+        "'농협·수협·산림조합·새마을금고 지방이전 규탄' 구호 외치는 금융노...",
+        "'농협·수협·산림조합·새마을금고 지방이전 규탄' 구호 외치는 노조원..."
+      ],
+      "snippets": [
+        "전국금융산업노조 노조원들이 24일 서울 종로구 청와대 사랑채 분수대 앞에서 협동조합 본사 지방이전 강행 규탄 기자회견을 갖고 구호를 외치고 있다. 2026.12.24/뉴스1",
+        "전국금융산업노조 노조원들이 24일 서울 종로구 청와대 사랑채 분수대 앞에서 협동조합 본사 지방이전 강행 규탄 기자회견을 갖고 구호를 외치고 있다. 2026.12.24/뉴스1",
+        "전국금융산업노조 노조원들이 24일 서울 종로구 청와대 사랑채 분수대 앞에서 협동조합 본사 지방이전 강행 규탄 기자회견을 갖고 구호를 외치고 있다. 2026.12.24/뉴스1"
+      ],
+      "media_domains": [
+        "news1.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKkQXKPU1YDrxwVmegFJ\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261224-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261224",
+        "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=243240",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-24T11:14:00+09:00",
+      "collected_at": "2026-12-24T02:18:34.789Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.24 · 뉴스 화제성",
+        "headline": "대우건설, 수소연료전지 사업 확대…신에너지 시장 공략 강화",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "대우건설, 수소연료전지 사업 확대…신에너지 시장 공략 강화",
+        "대우건설, 수소연료전지 사업 확대…신에너지 성장동력 확보"
+      ],
+      "snippets": [
+        "대우건설이 수소연료전지 발전사업을 중심으로 신에너지 사업 확대에 나선다. 발전사업 개발부터 건설... 대우건설은 지난 21일 보령시·한국수소연료전지산업협회와 신재생에너지 사업 육성 및 지역경제 활성화를 위한... ",
+        "대우건설이 수소연료전지를 중심으로 에너지사업 영역을 넓히고 있다. 경기 안산에서 연료전지 발전소... 대우건설(대표이사 이강석)은 지난 21일 보령시, 한국수소연료전지산업협회와 신재생에너지사업 육성 및... "
+      ],
+      "media_domains": [
+        "ezyeconomy.com",
+        "fntimes.com"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKkQXKPU1YDrxwVmegFJ\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261224-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261224",
+        "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001233",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-24T10:44:00+09:00",
+      "collected_at": "2026-12-24T02:18:35.605Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.24 · 뉴스 화제성",
+        "headline": "금융보안원, AI 시대 맞춰 '금융보안 수준진단 프레임워크' 고도화",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "금융보안원, AI 시대 맞춰 '금융보안 수준진단 프레임워크' 고도화",
+        "금보원, AI 해킹 대응 '수준진단 프레임워크' 고도화"
+      ],
+      "snippets": [
+        "또한, 시범진단 과정에서 확인한 개선 사항과 금융 IT 환경 변화를 반영해 세 가지 방향으로 '금융보안... 진단 플랫폼 구축을 추진한다. 금융보안원 박상원 원장은 \"AI 시대에는 단순 체크리스트 보안점검 수준만으로는... ",
+        "금보원은 시범 과정에서 확인한 개선사항과 IT 환경 변화를 반영해 3가지 방향으로 프레임워크를 개선할... 진단·개선 활동을 뒷받침하고, 중장기적으로 자체 진단 플랫폼 구축도 추진할 계획입니다. (사진=연합뉴스)"
+      ],
+      "media_domains": [
+        "intn.co.kr",
+        "news.sbs.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKkQXKPU1YDrxwVmegFJ\"}"
+  }
+]
