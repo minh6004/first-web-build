@@ -1,0 +1,482 @@
+[
+  {
+    "event": {
+      "id": "naver-20261225-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261225",
+        "url": "https://n.news.naver.com/mnews/article/214/0001544442?sid=104",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-25T11:07:00+09:00",
+      "collected_at": "2026-12-25T02:15:43.295Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.25 · 뉴스 화제성",
+        "headline": "트럼프 \"칩통제법 세부사항 대통령에 달려\"‥행정부 재량 시사",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "트럼프 \"칩통제법 세부사항 대통령에 달려\"‥행정부 재량 시사",
+        "트럼프 \"칩통제법 서명하겠지만…세부사항 대통령에 달려\""
+      ],
+      "snippets": [
+        "트럼프 미국 대통령이 의회를 만장일치로 통과한 대중국 반도체 수출통제법안에 서명하겠다고 밝혔습니다.... 미국과 중국이 무역휴전을 6개월 연장하기로 합의한 가운데, 반도체 수출통제법에 강하게 반발하는 중국을... ",
+        "대중 반도체 수출통제법안에 서명하겠다면서도 이행 과정에서 대통령의 재량을 발휘하겠다는 뜻을 시사했습니다. 트럼프 대통령은 24일(현지시간) 취재진이 대중 반도체 수출통제법안 서명 시점을 묻자 \"모르겠다. 방금... "
+      ],
+      "media_domains": [
+        "imnews.imbc.com",
+        "news.sbs.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMdzY6uwDNgfuiKhcA95\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261225-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261225",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221505315240101715",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-25T11:02:00+09:00",
+      "collected_at": "2026-12-25T02:15:44.189Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 16,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.25 · 뉴스 화제성",
+        "headline": "[더벨][Company Watch] '코스닥 상장사' 영국 테라뷰, 생산 시설 국내로 ...",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "[더벨][Company Watch] '코스닥 상장사' 영국 테라뷰, 생산 시설 국내로 ..."
+      ],
+      "snippets": [
+        "테라뷰의 기술은 주로 반도체 후공정 단계에서 활용되고 있는데 향후 2차전지 사업 등으로도 넓혀나갈 예정이다. 테라뷰 관계자는 “이미 대부분 고객사들이 아시아에 있고 한국은 반도체 산업 생태계가 모두 갖춰져... "
+      ],
+      "media_domains": [
+        "thebell.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMdzY6uwDNgfuiKhcA95\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261225-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261225",
+        "url": "https://www.bzeronews.com/news/articleView.html?idxno=827240",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-25T11:10:00+09:00",
+      "collected_at": "2026-12-25T02:15:44.914Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.25 · 뉴스 화제성",
+        "headline": "[뉴스분석] 공공기관 74곳 품는 충청권…'균형발전 속 또 다른 불균형'",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "[뉴스분석] 공공기관 74곳 품는 충청권…'균형발전 속 또 다른 불균형'"
+      ],
+      "snippets": [
+        "세종의 행정·금융, 대전의 과학기술·창업, 충북의 반도체·바이오·교통 인프라, 충남의 에너지·첨단 제조산업을 하나의 경제권으로 묶는 충청광역연합 차원의 공동 발전전략도 요구된다. 공공기관 지방이전은 수도권에... "
+      ],
+      "media_domains": [
+        "bzeronews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMdzY6uwDNgfuiKhcA95\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261225-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261225",
+        "url": "https://www.m-economynews.com/news/article.html?no=74797",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-25T11:12:00+09:00",
+      "collected_at": "2026-12-25T02:15:45.672Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.25 · 뉴스 화제성",
+        "headline": "증권사 코스피 전망 줄줄이 빗나가...내년 4,300~9,000 제시",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "증권사 코스피 전망 줄줄이 빗나가...내년 4,300~9,000 제시"
+      ],
+      "snippets": [
+        "25일 금융투자업계에 따르면 지난해 말 국내 주요 증권사 11곳이 제시한 올해 코스피 예상 범위는 3,500~5... 금융투자업계 관계자는 올해 코스피가 과거 경험하지 못한 수준을 단기간에 달성했다는 점에서... "
+      ],
+      "media_domains": [
+        "m-economynews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMdzY6uwDNgfuiKhcA95\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261225-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261225",
+        "url": "https://m.entertain.naver.com/article/144/0001156747",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-25T11:09:00+09:00",
+      "collected_at": "2026-12-25T02:15:46.481Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.25 · 뉴스 화제성",
+        "headline": "아이브, ‘가요대전’ 꽉 채웠다",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "아이브, ‘가요대전’ 꽉 채웠다",
+        "아이브, '가요대전' 무대·MC·컬래버로 꽉 채웠다"
+      ],
+      "snippets": [
+        "이들은 먼저 ‘걸스 걸스 걸스’를 부르며 청량한 음색과 부드러운 춤선의 조화로 기분 좋은 에너지를 선사했다. 이어 ‘룩스 캔 킬’의 경쾌한 멜로디가 흘러나오며 분위기가 한층 고조됐다. 아이브는 당당한 표정... ",
+        "이들은 먼저 '걸스 걸스 걸스'를 부르며 청량한 음색과 부드러운 춤선의 조화로 기분 좋은 에너지를 선사했다. 이어 '룩스 캔 킬'의 경쾌한 멜로디가 흘러나오며 분위기가 한층 고조됐다. 아이브는 당당한 표정... "
+      ],
+      "media_domains": [
+        "sports.khan.co.kr",
+        "bntnews.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMdzY6uwDNgfuiKhcA95\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261225-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261225",
+        "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099287",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-25T11:02:00+09:00",
+      "collected_at": "2026-12-25T02:15:47.303Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 3
+      },
+      "scoring": {
+        "surprise_score": 0.38,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 48
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.25 · 뉴스 화제성",
+        "headline": "[인사] 우리금융그룹",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 3
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "[인사] 우리금융그룹",
+        "[인사] 우리금융그룹",
+        "[인사] 우리금융그룹"
+      ],
+      "snippets": [
+        "부장 ▲연금지원플랫폼부장 정태복 ▲신탁부장 평재호 ▲자산수탁부장 어홍준 ▲소비자보호부장 이종혁... 전보> ◇금융센터장 ▲가산IT 최열광 ▲공덕동효성 심성진 ▲광희동 이학영 ▲노량진 김은아 ▲대치역 지여옥... ",
+        "연금지원플랫폼부장 정태복 ▲ 신탁부장 평재호 ▲ 자산수탁부장 어홍준 ▲ 소비자보호부장 이종혁... 가산IT 최열광 ▲ 공덕동효성 심성진 ▲ 광희동 이학영 ▲ 노량진 김은아 ▲ 대치역 지여옥 ▲ 도산대로 이기상... ",
+        "연금지원플랫폼부장 정태복 ▲ 신탁부장 평재호 ▲ 자산수탁부장 어홍준 ▲ 소비자보호부장 이종혁... 가산IT 최열광 ▲ 공덕동효성 심성진 ▲ 광희동 이학영 ▲ 노량진 김은아 ▲ 대치역 지여옥 ▲ 도산대로 이기상... "
+      ],
+      "media_domains": [
+        "shinailbo.co.kr",
+        "thefairnews.co.kr",
+        "moneystorm.kr"
+      ],
+      "corroboration_count": 3
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMdzY6uwDNgfuiKhcA95\"}"
+  }
+]
