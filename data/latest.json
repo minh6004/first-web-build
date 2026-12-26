@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T02:15:47.471Z",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T02:05:52.549Z",
   "summary": [],
   "events": [
     {
@@ -12,7 +12,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-25T02:15:42.695Z",
+      "collected_at": "2026-12-26T02:05:48.350Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -77,7 +77,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-25T02:15:43.137Z",
+      "collected_at": "2026-12-26T02:05:48.810Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -142,7 +142,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-25T02:15:43.597Z",
+      "collected_at": "2026-12-26T02:05:49.273Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -207,7 +207,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-25T02:15:44.066Z",
+      "collected_at": "2026-12-26T02:05:49.735Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -272,7 +272,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-25T02:15:43.170Z",
+      "collected_at": "2026-12-26T02:05:48.630Z",
       "type": "macro_indicator",
       "category": "소비자물가",
       "subject": {
@@ -334,7 +334,7 @@
         "tier": 1
       },
       "event_datetime": "2026-12-24T12:00:00+09:00",
-      "collected_at": "2026-12-25T02:15:42.901Z",
+      "collected_at": "2026-12-26T02:05:48.360Z",
       "type": "macro_indicator",
       "category": "환율",
       "subject": {
