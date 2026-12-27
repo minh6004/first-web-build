@@ -1,0 +1,482 @@
+[
+  {
+    "event": {
+      "id": "naver-20261227-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261227",
+        "url": "https://n.news.naver.com/mnews/article/025/0003575360?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-27T10:07:00+09:00",
+      "collected_at": "2026-12-27T01:16:42.272Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 4
+      },
+      "scoring": {
+        "surprise_score": 0.5,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 55
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.27 · 뉴스 화제성",
+        "headline": "12단보다 8단 먼저…SK하이닉스, 7세대 HBM4E 조기 양산",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 4
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "12단보다 8단 먼저…SK하이닉스, 7세대 HBM4E 조기 양산",
+        "SK하이닉스, HBM4E 조기 양산…빅테크 수요 대응",
+        "12단보다 8단 먼저…SK하이닉스, HBM4E 양산 시작",
+        "SK하이닉스, 업계 최초 7세대 HBM4E 8단 양산 개시...양산 시점 앞당겨"
+      ],
+      "snippets": [
+        "HBM은 여러 개의 D램을 수직으로 쌓아 데이터 처리 속도를 높인 메모리 반도체다. 인공지능(AI) 학습과... 최종현학술원은 지난 23일 발간한 AI 반도체 미래전략 보고서에서 일부 AI 반도체 기업이 당초 계획했던 12단... ",
+        "베이스 다이는 HBM 최하단에서 여러 층으로 쌓은 D램 칩과 외부 시스템 간 데이터 전송 등을 제어하는 반도체다. MR-MUF는 반도체 칩을 쌓은 뒤 칩 사이의 회로를 보호하기 위해 빈 공간에 액체 형태의 보호재를... ",
+        "(AI) 반도체 고객사들의 수요가 8단 제품으로 집중되자 양산 시점을 앞당겼다. 27일 SK하이닉스는 HBM4E 8단 제품의 개발을 완료하고 양산을 시작한다고 밝혔다. 회사에 따르면 HBM4E 8단 제품의 양산은 반도체 업계에서... ",
+        "인공지능(AI) 반도체 업체들의 메모리 수요 변화에 맞춰 당초 계획보다 양산 시점을 앞당긴 것. 반도체 업계에는 SK하이닉스가 차세대 인공지능(AI) 메모리 시장을 선점해 HBM 시장에서 주도권을 견고히 하려는... "
+      ],
+      "media_domains": [
+        "joongang.co.kr",
+        "bloter.net",
+        "jnilbo.com",
+        "livebiz.today"
+      ],
+      "corroboration_count": 4
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRM7WDHSpEY1r2dD34Hj\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261227-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261227",
+        "url": "https://n.news.naver.com/mnews/article/015/0005370044?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-27T09:01:00+09:00",
+      "collected_at": "2026-12-27T01:16:43.135Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 8,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.27 · 뉴스 화제성",
+        "headline": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]"
+      ],
+      "snippets": [
+        "이 연구원은 배당락일을 성장주 강세의 출발점으로 보고 반도체 소재·부품·장비(소부장), 바이오, 2차전지, 엔터테인먼트·게임, 화장품, 전력기기, 통신부품, 로봇 등을 관심 업종으로 제시했다. 조준기 SK증권... "
+      ],
+      "media_domains": [
+        "hankyung.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRM7WDHSpEY1r2dD34Hj\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261227-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261227",
+        "url": "https://n.news.naver.com/mnews/article/030/0003500934?sid=105",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-27T10:14:00+09:00",
+      "collected_at": "2026-12-27T01:16:43.900Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.27 · 뉴스 화제성",
+        "headline": "정년 후 KIST 베테랑 연구자, 중소기업 인허가 문턱 낮추고 매출도 높여",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "정년 후 KIST 베테랑 연구자, 중소기업 인허가 문턱 낮추고 매출도 높여"
+      ],
+      "snippets": [
+        "김 연구전문위원의 온도감응형 하이드로젤 분석과 제품화 지원을 받은 KIST 출자기업 넥스젤바이오텍은 자체 스킨케어 브랜드 '세리안(SERIAN)' 제품 2종을 출시해 매출 창출에 나섰고, 올해 총 40억 원 규모의 개발자금을... "
+      ],
+      "media_domains": [
+        "etnews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRM7WDHSpEY1r2dD34Hj\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261227-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261227",
+        "url": "https://n.news.naver.com/mnews/article/374/0000551449?sid=104",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-27T10:14:00+09:00",
+      "collected_at": "2026-12-27T01:16:44.677Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 19,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.27 · 뉴스 화제성",
+        "headline": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기"
+      ],
+      "snippets": [
+        "모두 무력화될 것이라는 관측이 나왔기 때문입니다. 금융권은 양자내성암호(PQC) 도입에 박차를 가하고 있습니다. 사토시가 긴 공백을 깨고 보유 비트코인을 옮기면 시장이 큰 충격을 받을 수 있다는 지적도 나옵니다."
+      ],
+      "media_domains": [
+        "biz.sbs.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRM7WDHSpEY1r2dD34Hj\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261227-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261227",
+        "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603249",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-27T10:06:00+09:00",
+      "collected_at": "2026-12-27T01:16:45.489Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 19,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.27 · 뉴스 화제성",
+        "headline": "LG전자, B2B AI홈 사업 북미 이어 국내·유럽으로 공략 확대",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "LG전자, B2B AI홈 사업 북미 이어 국내·유럽으로 공략 확대",
+        "LG전자, 북미 2500가구 공급한 '씽큐 프로'…국내·유럽으로 확대"
+      ],
+      "snippets": [
+        "유럽에서는 현지 전력사업자와 협력해 수요반응(DR) 서비스와 가정용 에너지관리시스템(HEMS) 등 에너지 솔루션 사업을 확대한다. 외부 시스템과의 연동을 통해 전력 수급 상황에 따라 가전제품의 사용을 조정하는... ",
+        "유럽에서는 전력사업자와 협력해 수요반응(DR) 서비스와 가정용 에너지관리시스템(HEMS) 등 에너지 관련 서비스를 확대한다. 씽큐 프로의 응용 프로그램 인터페이스(API)를 활용해 외부 시스템을 연동하고 전력 수급... "
+      ],
+      "media_domains": [
+        "autodaily.co.kr",
+        "ddaily.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRM7WDHSpEY1r2dD34Hj\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261227-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261227",
+        "url": "https://n.news.naver.com/mnews/article/366/0001214128?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-27T10:01:00+09:00",
+      "collected_at": "2026-12-27T01:16:46.284Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.27 · 뉴스 화제성",
+        "headline": "콘센트릭스서비스코리아, 고객 경험 넘어 AI·이커머스로 사업 확장",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "콘센트릭스서비스코리아, 고객 경험 넘어 AI·이커머스로 사업 확장"
+      ],
+      "snippets": [
+        "콘센트릭스서비스코리아는 IT 시스템 운영 솔루션 ‘CDX’와 광고 자동화 솔루션 ‘NEXUS’, 글로벌 콘센트릭스가 개발한 고객 응대 AI 플랫폼 ‘iX Hello’와 상담 업무 지원 솔루션 ‘iX Hero’ 등을 활용해 기업의 업무... "
+      ],
+      "media_domains": [
+        "biz.chosun.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRM7WDHSpEY1r2dD34Hj\"}"
+  }
+]
