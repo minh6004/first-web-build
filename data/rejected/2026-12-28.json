@@ -1,0 +1,481 @@
+[
+  {
+    "event": {
+      "id": "naver-20261228-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261228",
+        "url": "https://n.news.naver.com/mnews/article/277/0005861450?sid=104",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-28T10:56:00+09:00",
+      "collected_at": "2026-12-28T01:58:27.425Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 3
+      },
+      "scoring": {
+        "surprise_score": 0.38,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 48
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.28 · 뉴스 화제성",
+        "headline": "반도체 수출통제법 서명 않겠다는 트럼프",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 3
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "반도체 수출통제법 서명 않겠다는 트럼프",
+        "트럼프, 대중 반도체 수출통제법 서명 거부…\"3차 세계대전으로 번질 수...",
+        "트럼프 \"대중 반도체 수출통제법 서명 안 해...3차 대전 촉발할 수도\""
+      ],
+      "snippets": [
+        "도널드 트럼프 미국 대통령이 대중국 첨단 인공지능(AI) 반도체 수출통제 강화 법안에 서명하지 않겠다고... \"반도체 수출통제법 서명 안 한다\" 트럼프 대통령은 27일(현지시간) 트루스소셜을 통해 \"2026년 수출통제... ",
+        "도널드 트럼프 미국 대통령이 대중국 반도체 수출통제 법안에 서명하겠다는 입장을 사흘 만에 뒤집었다.... '2026년 수출통제 현대화법'은 중국 등 적대국에 대한 첨단 인공지능(AI) 반도체 수출을 제한하고 일본과 유럽 등... ",
+        "도널드 트럼프 미국 대통령이 대중국 반도체 수출통제 강화법에 서명하지 않겠지만 발효는 허용하겠다고... [기자] 엔비디아 스캔들로 불거진 국가 안보 우려에 미 연방 의회는 대중 반도체 수출통제 강화법을 만장일치로... "
+      ],
+      "media_domains": [
+        "view.asiae.co.kr",
+        "hidomin.com",
+        "ytn.co.kr"
+      ],
+      "corroboration_count": 3
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiTJ9bYE6CaH3b7NDDXer\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261228-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261228",
+        "url": "https://slownews.kr/171850",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-28T10:38:00+09:00",
+      "collected_at": "2026-12-28T01:58:28.328Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.28 · 뉴스 화제성",
+        "headline": "[현장중계] AI 딸깍의 시대, 저널리즘 혁신의 20가지 질문.",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "[현장중계] AI 딸깍의 시대, 저널리즘 혁신의 20가지 질문."
+      ],
+      "snippets": [
+        "빡빡한 오전 강의에 이어 곧바로 점심 먹고 1차 발표, 오후 늦게 2차 발표로 이어졌다. 원래 1박2일은 잡아야... 동아사이언스 손인하 기자와 김예은 매니저, 김광일 개발자는 ‘전지적 초딩 시점’이라는 이름으로... "
+      ],
+      "media_domains": [
+        "slownews.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiTJ9bYE6CaH3b7NDDXer\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261228-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261228",
+        "url": "https://n.news.naver.com/mnews/article/584/0000040756?sid=105",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-28T10:57:00+09:00",
+      "collected_at": "2026-12-28T01:58:29.142Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.28 · 뉴스 화제성",
+        "headline": "IBS '생명동역학 수학 그룹' 출범…CI에 김진수 포스텍 교수",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "IBS '생명동역학 수학 그룹' 출범…CI에 김진수 포스텍 교수"
+      ],
+      "snippets": [
+        "수학을 이용해 복잡한 생명현상에 대한 이해를 높이고 바이오컴퓨팅(Biocomputing) 알고리즘 개발에 나설... 생명동역학 수학 그룹은 생명체의 정보처리 원리를 수학적으로 규명하고 이를 바탕으로 바이오컴퓨팅을 위한... "
+      ],
+      "media_domains": [
+        "dongascience.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiTJ9bYE6CaH3b7NDDXer\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261228-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261228",
+        "url": "https://n.news.naver.com/mnews/article/088/0001048110?sid=102",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-28T10:56:00+09:00",
+      "collected_at": "2026-12-28T01:58:29.929Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 19,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.28 · 뉴스 화제성",
+        "headline": "봉화군, '햇빛소득마을' 우수 지자체 최고등급 달성",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "봉화군, '햇빛소득마을' 우수 지자체 최고등급 달성"
+      ],
+      "snippets": [
+        "주민들의 초기 자금 부담을 덜기 위한 금융 안전망도 마련했다. 정부 융자 외에 마을이 자체적으로 조달해야 하는 사업비 15%를 봉화군 에너지사업기금을 활용해 저리로 융자해 주는 방안을 수립하며 실질적인 주민 참여... "
+      ],
+      "media_domains": [
+        "imaeil.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiTJ9bYE6CaH3b7NDDXer\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261228-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261228",
+        "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1326548",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-28T10:56:00+09:00",
+      "collected_at": "2026-12-28T01:58:30.772Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.28 · 뉴스 화제성",
+        "headline": "[인사] 고양시",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "[인사] 고양시",
+        "[인사] 경기 고양시"
+      ],
+      "snippets": [
+        "◇ 5급 승진 ▲ 법무담당관 김성홍 ▲ 민원여권과장 이정묘 ▲ 회계과장 임태성 ▲ 노인복지과장 김홍덕 ▲ 장애인복지과장 이재훈 ▲ 청년청소년과장 서선주 ▲ 에너지정책과장 강기범 ▲ 자원순환과장 주정우... ",
+        "◇ 4급 승진 ▲ 시민복지국장 황숙연 ▲ 기후에너지국장 왕연우 ▲ 교통국장 김선정 ▲ 경제산업국장... 서선주 ▲ 에너지정책과장 강기범 ▲ 자원순환과장 주정우 ▲ 도시계획정책관 민재식 ▲ 교통정책과장 한상선... "
+      ],
+      "media_domains": [
+        "jeonmae.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiTJ9bYE6CaH3b7NDDXer\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261228-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261228",
+        "url": "https://n.news.naver.com/mnews/article/138/0002253471?sid=105",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-28T10:45:00+09:00",
+      "collected_at": "2026-12-28T01:58:31.582Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.28 · 뉴스 화제성",
+        "headline": "[인사] 금융보안원",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "[인사] 금융보안원",
+        "[인사] 금융보안원"
+      ],
+      "snippets": [
+        "정재식 IT정보부 이신일 □ 신임 팀장 김동진 서상헌 김미선 안성현 김민성 정노아 박모현 조현호 박세영 □ 부서 이동(부서장) 기획부 황종모 보안위협대응센터 홍시환 정보보호인증실 장재환 금융플랫폼평가부... ",
+        "이투데이=연희진 기자 | ◇신임 부서장 △총무부 안희정 △정보보호실 정재식 △IT정보부 이신일 ◇신임... 장재환 △금융플랫폼평가부 유재필 △개인정보평가부 이수미 △AI보안지원센터 서호진 ◇부서장 유임... "
+      ],
+      "media_domains": [
+        "ddaily.co.kr",
+        "etoday.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiTJ9bYE6CaH3b7NDDXer\"}"
+  }
+]
