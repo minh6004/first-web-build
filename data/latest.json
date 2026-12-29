@@ -1,65 +1,275 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T01:59:07.796Z",
-  "summary": [],
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T04:09:14.895Z",
+  "summary": [
+    {
+      "id": "sector-0",
+      "name": "반도체",
+      "events": [
+        {
+          "name": "반도체(HS 8542) 수출 전년 동월 대비 +228%",
+          "direction": "up",
+          "strength": "강함"
+        },
+        {
+          "name": "삼성전자, 임원ㆍ주요주주특정증권등소유상황보고서",
+          "direction": "neutral",
+          "strength": "약함"
+        }
+      ]
+    }
+  ],
   "events": [
     {
-      "id": "ecos-fx-20261228",
+      "id": "kdata-202611-8542",
       "source": {
-        "type": "ecos",
-        "ref_id": "fx-usd-20261228",
-        "url": "https://ecos.bok.or.kr/",
+        "type": "kdata",
+        "ref_id": "8542-202611",
+        "url": "https://unipass.customs.go.kr/ets/index_.do",
         "tier": 1
       },
-      "event_datetime": "2026-12-28T12:00:00+09:00",
-      "collected_at": "2026-12-28T01:58:27.559Z",
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2026-12-29T04:09:09.607Z",
       "type": "macro_indicator",
-      "category": "환율",
+      "category": "수출입동향",
       "subject": {
-        "entity_type": "macro",
-        "code": "KR-USD-FX",
-        "name": "원/달러 환율",
+        "entity_type": "sector",
+        "code": "8542",
+        "name": "반도체(집적회로(반도체))",
         "is_bellwether": true,
         "sectors": [
-          "수출주",
-          "여행"
+          "반도체"
         ]
       },
       "metrics": {
-        "fx_value_krw": 1335.4,
-        "fx_change_pct": -0.2
+        "export_value_usd": 45768872006,
+        "import_value_usd": 12143301703,
+        "trade_balance_usd": 33625570303,
+        "export_value_yoy_pct": 228,
+        "import_value_yoy_pct": 137.9
       },
       "scoring": {
-        "surprise_score": 0.1,
+        "surprise_score": 1,
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 39
+        "priority_score": 93
       },
       "impact": {
-        "direction": "down",
-        "strength": "weak",
+        "direction": "up",
+        "strength": "strong",
         "affected_sectors": [
           {
-            "sector": "수출주",
-            "direction": "down"
-          },
-          {
-            "sector": "여행",
-            "direction": "up"
+            "sector": "반도체",
+            "direction": "up",
+            "note": "수출입동향"
           }
         ]
       },
       "content": {
-        "meta_line": "원/달러 환율 · 12.28 · 환율",
-        "headline": "원/달러 환율 1335.4원 (전일 대비 -0.2%)",
+        "meta_line": "반도체 · 2026.11 · 수출입동향",
+        "headline": "반도체(HS 8542) 수출 전년 동월 대비 +228%",
         "chips": [
-          "수출주↓",
-          "여행↑"
+          "반도체↑"
         ],
         "horizon": {
-          "short_term": "원/달러 환율이 전일 대비 0.2% 내려(원화 강세) 단기적으로 수입 물가 부담이 줄어들 수 있어요.",
-          "long_term": "원화 강세가 이어지면 수출 기업의 가격 경쟁력에는 부담이 될 수 있어요."
+          "short_term": "반도체 수출이 전년 동월 대비 늘어나 관련 업종 심리에 단기적으로 긍정적일 수 있어요.",
+          "long_term": "이 증가세가 다음 달에도 이어지는지가 중장기 업황 판단의 핵심이에요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "kdata-202611-8507",
+      "source": {
+        "type": "kdata",
+        "ref_id": "8507-202611",
+        "url": "https://unipass.customs.go.kr/ets/index_.do",
+        "tier": 1
+      },
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2026-12-29T04:09:10.251Z",
+      "type": "macro_indicator",
+      "category": "수출입동향",
+      "subject": {
+        "entity_type": "sector",
+        "code": "8507",
+        "name": "2차전지(축전지(2차전지))",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "export_value_usd": 823797579,
+        "import_value_usd": 731530906,
+        "trade_balance_usd": 92266673,
+        "export_value_yoy_pct": 22.5,
+        "import_value_yoy_pct": 51.3
+      },
+      "scoring": {
+        "surprise_score": 1,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 93
+      },
+      "impact": {
+        "direction": "up",
+        "strength": "strong",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "up",
+            "note": "수출입동향"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 · 2026.11 · 수출입동향",
+        "headline": "2차전지(HS 8507) 수출 전년 동월 대비 +22.5%",
+        "chips": [
+          "2차전지↑"
+        ],
+        "horizon": {
+          "short_term": "2차전지 수출이 전년 동월 대비 늘어나 관련 업종 심리에 단기적으로 긍정적일 수 있어요.",
+          "long_term": "이 증가세가 다음 달에도 이어지는지가 중장기 업황 판단의 핵심이에요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "kdata-202611-2709",
+      "source": {
+        "type": "kdata",
+        "ref_id": "2709-202611",
+        "url": "https://unipass.customs.go.kr/ets/index_.do",
+        "tier": 1
+      },
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2026-12-29T04:09:10.884Z",
+      "type": "macro_indicator",
+      "category": "수출입동향",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2709",
+        "name": "에너지(원유)",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "export_value_usd": 0,
+        "import_value_usd": 9632188402,
+        "trade_balance_usd": -9632188402,
+        "export_value_yoy_pct": null,
+        "import_value_yoy_pct": 72.3
+      },
+      "scoring": {
+        "surprise_score": 1,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 93
+      },
+      "impact": {
+        "direction": "up",
+        "strength": "strong",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "up",
+            "note": "수출입동향"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 · 2026.11 · 수출입동향",
+        "headline": "에너지(HS 2709) 수입 전년 동월 대비 +72.3%",
+        "chips": [
+          "에너지↑"
+        ],
+        "horizon": {
+          "short_term": "에너지 수입이 전년 동월 대비 늘어나 관련 업종 심리에 단기적으로 긍정적일 수 있어요.",
+          "long_term": "이 증가세가 다음 달에도 이어지는지가 중장기 업황 판단의 핵심이에요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "kdata-202611-3004",
+      "source": {
+        "type": "kdata",
+        "ref_id": "3004-202611",
+        "url": "https://unipass.customs.go.kr/ets/index_.do",
+        "tier": 1
+      },
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2026-12-29T04:09:11.527Z",
+      "type": "macro_indicator",
+      "category": "수출입동향",
+      "subject": {
+        "entity_type": "sector",
+        "code": "3004",
+        "name": "바이오(의약품)",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "export_value_usd": 91999529,
+        "import_value_usd": 560858409,
+        "trade_balance_usd": -468858880,
+        "export_value_yoy_pct": 13.3,
+        "import_value_yoy_pct": 29.2
+      },
+      "scoring": {
+        "surprise_score": 0.58,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 68
+      },
+      "impact": {
+        "direction": "up",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "up",
+            "note": "수출입동향"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 · 2026.11 · 수출입동향",
+        "headline": "바이오(HS 3004) 수출 전년 동월 대비 +13.3%",
+        "chips": [
+          "바이오↑"
+        ],
+        "horizon": {
+          "short_term": "바이오 수출이 전년 동월 대비 늘어나 관련 업종 심리에 단기적으로 긍정적일 수 있어요.",
+          "long_term": "이 증가세가 다음 달에도 이어지는지가 중장기 업황 판단의 핵심이에요."
         }
       },
       "reliability": {
@@ -79,7 +289,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-28T01:58:27.906Z",
+      "collected_at": "2026-12-29T04:09:10.132Z",
       "type": "macro_indicator",
       "category": "소비자물가",
       "subject": {
@@ -133,54 +343,62 @@
       "status": "active"
     },
     {
-      "id": "dart-20261228-800117",
+      "id": "ecos-fx-20261229",
       "source": {
-        "type": "dart",
-        "ref_id": "20261228800117",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800117",
+        "type": "ecos",
+        "ref_id": "fx-usd-20261229",
+        "url": "https://ecos.bok.or.kr/",
         "tier": 1
       },
-      "event_datetime": "2026-12-28T12:00:00+09:00",
-      "collected_at": "2026-12-28T01:58:29.712Z",
-      "type": "contract",
-      "category": "수시공시",
+      "event_datetime": "2026-12-29T12:00:00+09:00",
+      "collected_at": "2026-12-29T04:09:09.755Z",
+      "type": "macro_indicator",
+      "category": "환율",
       "subject": {
-        "entity_type": "stock",
-        "code": "025620",
-        "name": "차AI헬스케어",
-        "is_bellwether": false,
+        "entity_type": "macro",
+        "code": "KR-USD-FX",
+        "name": "원/달러 환율",
+        "is_bellwether": true,
         "sectors": [
-          "미분류"
+          "수출주",
+          "여행"
         ]
       },
-      "metrics": {},
+      "metrics": {
+        "fx_value_krw": 1336.7,
+        "fx_change_pct": 0.1
+      },
       "scoring": {
-        "surprise_score": 0,
+        "surprise_score": 0.05,
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 5
+        "priority_score": 36
       },
       "impact": {
-        "direction": "neutral",
+        "direction": "up",
         "strength": "weak",
         "affected_sectors": [
           {
-            "sector": "미분류",
-            "direction": "neutral",
-            "note": "수시공시"
+            "sector": "수출주",
+            "direction": "up"
+          },
+          {
+            "sector": "여행",
+            "direction": "down"
           }
         ]
       },
       "content": {
-        "meta_line": "차AI헬스케어 · 12.28 · 수시공시",
-        "headline": "차AI헬스케어, [기재정정]단일판매ㆍ공급계약체결              ",
+        "meta_line": "원/달러 환율 · 12.29 · 환율",
+        "headline": "원/달러 환율 1336.7원 (전일 대비 +0.1%)",
         "chips": [
-          "미분류→"
+          "수출주↑",
+          "여행↓"
         ],
         "horizon": {
-          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
-          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
+          "short_term": "원/달러 환율이 전일 대비 0.1% 올라(원화 약세) 단기적으로 수출 기업의 가격 경쟁력에 우호적일 수 있어요.",
+          "long_term": "이 흐름이 추세적인지, 단기 변동인지에 따라 수입 물가·기업 실적에 미치는 영향이 달라져요."
         }
       },
       "reliability": {
@@ -192,24 +410,24 @@
       "status": "active"
     },
     {
-      "id": "dart-20261228-800128",
+      "id": "dart-20261229-000121",
       "source": {
         "type": "dart",
-        "ref_id": "20261228800128",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800128",
+        "ref_id": "20261229000121",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000121",
         "tier": 1
       },
-      "event_datetime": "2026-12-28T12:00:00+09:00",
-      "collected_at": "2026-12-28T01:58:29.712Z",
-      "type": "contract",
-      "category": "수시공시",
+      "event_datetime": "2026-12-29T12:00:00+09:00",
+      "collected_at": "2026-12-29T04:09:12.773Z",
+      "type": "disclosure",
+      "category": "지분공시",
       "subject": {
         "entity_type": "stock",
-        "code": "480370",
-        "name": "씨케이솔루션",
-        "is_bellwether": false,
+        "code": "005930",
+        "name": "삼성전자",
+        "is_bellwether": true,
         "sectors": [
-          "미분류"
+          "반도체"
         ]
       },
       "metrics": {},
@@ -218,28 +436,28 @@
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 5
+        "priority_score": 25
       },
       "impact": {
         "direction": "neutral",
         "strength": "weak",
         "affected_sectors": [
           {
-            "sector": "미분류",
+            "sector": "반도체",
             "direction": "neutral",
-            "note": "수시공시"
+            "note": "지분공시"
           }
         ]
       },
       "content": {
-        "meta_line": "씨케이솔루션 · 12.28 · 수시공시",
-        "headline": "씨케이솔루션, [기재정정]단일판매ㆍ공급계약체결              ",
+        "meta_line": "삼성전자 · 12.29 · 지분공시",
+        "headline": "삼성전자, 임원ㆍ주요주주특정증권등소유상황보고서",
         "chips": [
-          "미분류→"
+          "반도체→"
         ],
         "horizon": {
-          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
-          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
+          "short_term": "자본 변동·지분 관련 공시는 단기적으로 주가에 직접적인 영향을 줄 수 있어요.",
+          "long_term": "지분 구조나 자본 조달 목적이 중장기적으로 어떤 의미를 갖는지 살펴볼 필요가 있어요."
         }
       },
       "reliability": {
@@ -251,21 +469,21 @@
       "status": "active"
     },
     {
-      "id": "dart-20261228-800116",
+      "id": "dart-20261229-000208",
       "source": {
         "type": "dart",
-        "ref_id": "20261228800116",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800116",
+        "ref_id": "20261229000208",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000208",
         "tier": 1
       },
-      "event_datetime": "2026-12-28T12:00:00+09:00",
-      "collected_at": "2026-12-28T01:58:29.712Z",
-      "type": "contract",
-      "category": "수시공시",
+      "event_datetime": "2026-12-29T12:00:00+09:00",
+      "collected_at": "2026-12-29T04:09:12.773Z",
+      "type": "ma",
+      "category": "인수합병",
       "subject": {
         "entity_type": "stock",
-        "code": "003160",
-        "name": "디아이",
+        "code": "053300",
+        "name": "한국정보인증",
         "is_bellwether": false,
         "sectors": [
           "미분류"
@@ -277,7 +495,7 @@
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 5
+        "priority_score": 10
       },
       "impact": {
         "direction": "neutral",
@@ -286,196 +504,19 @@
           {
             "sector": "미분류",
             "direction": "neutral",
-            "note": "수시공시"
+            "note": "인수합병"
           }
         ]
       },
       "content": {
-        "meta_line": "디아이 · 12.28 · 수시공시",
-        "headline": "디아이, 단일판매ㆍ공급계약체결(자율공시)              ",
+        "meta_line": "한국정보인증 · 12.29 · 인수합병",
+        "headline": "한국정보인증, [첨부정정]주요사항보고서(회사합병결정)",
         "chips": [
           "미분류→"
         ],
         "horizon": {
-          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
-          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
-        }
-      },
-      "reliability": {
-        "tier": 1,
-        "needs_review": false,
-        "corroboration_count": 0
-      },
-      "updates": [],
-      "status": "active"
-    },
-    {
-      "id": "dart-20261228-800041",
-      "source": {
-        "type": "dart",
-        "ref_id": "20261228800041",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800041",
-        "tier": 1
-      },
-      "event_datetime": "2026-12-28T12:00:00+09:00",
-      "collected_at": "2026-12-28T01:58:29.712Z",
-      "type": "contract",
-      "category": "수시공시",
-      "subject": {
-        "entity_type": "stock",
-        "code": "036530",
-        "name": "SNT홀딩스",
-        "is_bellwether": false,
-        "sectors": [
-          "미분류"
-        ]
-      },
-      "metrics": {},
-      "scoring": {
-        "surprise_score": 0,
-        "price_trigger": false,
-        "price_change_pct": null,
-        "watchlist_boost": false,
-        "priority_score": 5
-      },
-      "impact": {
-        "direction": "neutral",
-        "strength": "weak",
-        "affected_sectors": [
-          {
-            "sector": "미분류",
-            "direction": "neutral",
-            "note": "수시공시"
-          }
-        ]
-      },
-      "content": {
-        "meta_line": "SNT홀딩스 · 12.28 · 수시공시",
-        "headline": "SNT홀딩스, 단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
-        "chips": [
-          "미분류→"
-        ],
-        "horizon": {
-          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
-          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
-        }
-      },
-      "reliability": {
-        "tier": 1,
-        "needs_review": false,
-        "corroboration_count": 0
-      },
-      "updates": [],
-      "status": "active"
-    },
-    {
-      "id": "dart-20261228-800037",
-      "source": {
-        "type": "dart",
-        "ref_id": "20261228800037",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800037",
-        "tier": 1
-      },
-      "event_datetime": "2026-12-28T12:00:00+09:00",
-      "collected_at": "2026-12-28T01:58:29.712Z",
-      "type": "contract",
-      "category": "수시공시",
-      "subject": {
-        "entity_type": "stock",
-        "code": "100840",
-        "name": "SNT에너지",
-        "is_bellwether": false,
-        "sectors": [
-          "미분류"
-        ]
-      },
-      "metrics": {},
-      "scoring": {
-        "surprise_score": 0,
-        "price_trigger": false,
-        "price_change_pct": null,
-        "watchlist_boost": false,
-        "priority_score": 5
-      },
-      "impact": {
-        "direction": "neutral",
-        "strength": "weak",
-        "affected_sectors": [
-          {
-            "sector": "미분류",
-            "direction": "neutral",
-            "note": "수시공시"
-          }
-        ]
-      },
-      "content": {
-        "meta_line": "SNT에너지 · 12.28 · 수시공시",
-        "headline": "SNT에너지, 단일판매ㆍ공급계약체결              ",
-        "chips": [
-          "미분류→"
-        ],
-        "horizon": {
-          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
-          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
-        }
-      },
-      "reliability": {
-        "tier": 1,
-        "needs_review": false,
-        "corroboration_count": 0
-      },
-      "updates": [],
-      "status": "active"
-    },
-    {
-      "id": "dart-20261228-800027",
-      "source": {
-        "type": "dart",
-        "ref_id": "20261228800027",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800027",
-        "tier": 1
-      },
-      "event_datetime": "2026-12-28T12:00:00+09:00",
-      "collected_at": "2026-12-28T01:58:29.712Z",
-      "type": "contract",
-      "category": "수시공시",
-      "subject": {
-        "entity_type": "stock",
-        "code": "064350",
-        "name": "현대로템",
-        "is_bellwether": false,
-        "sectors": [
-          "미분류"
-        ]
-      },
-      "metrics": {},
-      "scoring": {
-        "surprise_score": 0,
-        "price_trigger": false,
-        "price_change_pct": null,
-        "watchlist_boost": false,
-        "priority_score": 5
-      },
-      "impact": {
-        "direction": "neutral",
-        "strength": "weak",
-        "affected_sectors": [
-          {
-            "sector": "미분류",
-            "direction": "neutral",
-            "note": "수시공시"
-          }
-        ]
-      },
-      "content": {
-        "meta_line": "현대로템 · 12.28 · 수시공시",
-        "headline": "현대로템, 단일판매ㆍ공급계약체결              ",
-        "chips": [
-          "미분류→"
-        ],
-        "horizon": {
-          "short_term": "신규 계약·특허·임상 관련 공시는 단기 기대감으로 이어지는 경우가 많아요.",
-          "long_term": "계약 규모가 실적에 실질적으로 기여하는 시점과 폭이 중장기 주가를 좌우해요."
+          "short_term": "인수합병·분할 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
+          "long_term": "거래가 실제로 완료되는지, 사업 구조가 어떻게 재편되는지가 중장기 관점에서 중요해요."
         }
       },
       "reliability": {

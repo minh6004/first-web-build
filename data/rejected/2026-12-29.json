@@ -1,0 +1,482 @@
+[
+  {
+    "event": {
+      "id": "naver-20261229-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261229",
+        "url": "https://www.m-i.kr/news/articleView.html?idxno=2036200",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-29T13:08:00+09:00",
+      "collected_at": "2026-12-29T04:09:10.411Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.29 · 뉴스 화제성",
+        "headline": "[2026 국회결산 下] 825조 예산 합의한 국회, 민생법은 표류",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "[2026 국회결산 下] 825조 예산 합의한 국회, 민생법은 표류"
+      ],
+      "snippets": [
+        "매일일보 = 김수빈 기자   |   2026년 국회는 반도체특별법과 자사주 소각 의무화 등 주요 경제입법을... 국회는 지난 1월 29일 반도체 산업단지의 전력·용수 등 기반시설 구축을 지원하고 인허가 절차를 간소화하는... "
+      ],
+      "media_domains": [
+        "m-i.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVMt1JF5zkFSzMVSsY3m\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261229-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261229",
+        "url": "https://www.kjdaily.com/article.php?aid=1798515305696607276",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-29T12:46:00+09:00",
+      "collected_at": "2026-12-29T04:09:11.376Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.29 · 뉴스 화제성",
+        "headline": "삼성전자·SK하이닉스 2.7조원 거래…제논 5천억 돌파",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "삼성전자·SK하이닉스 2.7조원 거래…제논 5천억 돌파"
+      ],
+      "snippets": [
+        "코스피가 반등한 가운데 LG에너지솔루션과 코스닥시장의 에코프로비엠, 에코프로 등 일부 2차전지 관련 대형주도 오전장 강세를 나타냈다. 8위 삼성전기의 거래대금은 약 2천83억원으로 전날 오전보다 5.66... "
+      ],
+      "media_domains": [
+        "kjdaily.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVMt1JF5zkFSzMVSsY3m\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261229-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261229",
+        "url": "https://n.news.naver.com/mnews/article/421/0009370031?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-29T12:56:00+09:00",
+      "collected_at": "2026-12-29T04:09:12.238Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 3
+      },
+      "scoring": {
+        "surprise_score": 0.38,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 48
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.29 · 뉴스 화제성",
+        "headline": "중기부, 9년 만에 '기업성장정책실' 신설…중소기업 성장 전주기 지원체...",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 3
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "중기부, 9년 만에 '기업성장정책실' 신설…중소기업 성장 전주기 지원체...",
+        "중기부, 출범 9년 만에 '기업성장정책실' 신설…유망기업 육성",
+        "중기부, 9년 만에 실 단위 조직 신설…기업 성장 전 주기 지원"
+      ],
+      "snippets": [
+        "신성장기업지원과는 관계부처와 협력해 신안보, 제약바이오, 기후테크, 소비재 등 분야별 혁신기업을 발굴하고 육성한다. 기업별 성장 단계와 특성에 맞춰 다년도·대규모·묶음 방식으로 지원하고, 분야별 전용... ",
+        "신성장기업지원과는 관계 부처, 산업계와 협력해 신안보, 제약바이오, 기후테크, K-소비재 등 4대 신성장 분야의 혁신기업을 발굴하고 여러 해에 걸쳐 대규모 패키지 방식으로 지원한다. 기존에는 수출, R&D, 벤처투자... ",
+        "신성장기업정책관은 신안보·제약바이오·기후테크·소비재 등 4대 신성장 분야 혁신기업을 집중적으로 발굴·육성한다. 관계부처·산업계와 협력해 다년도·대규모·묶음 방식으로 지원하고, 정책지원이 종료된 이후에도... "
+      ],
+      "media_domains": [
+        "news1.kr",
+        "yna.co.kr",
+        "sentv.co.kr"
+      ],
+      "corroboration_count": 3
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVMt1JF5zkFSzMVSsY3m\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261229-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261229",
+        "url": "http://www.bizwnews.com/news/articleView.html?idxno=156874",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-29T13:08:00+09:00",
+      "collected_at": "2026-12-29T04:09:13.138Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.29 · 뉴스 화제성",
+        "headline": "경과원, 중소기업 현장 지원 성과 가시화…수출·자금조달 결실",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "경과원, 중소기업 현장 지원 성과 가시화…수출·자금조달 결실"
+      ],
+      "snippets": [
+        "경과원 측은 창업·경영, 금융, 무역·관세, 법률, 특허, 인사·노무 등 10개 분야 민간 전문가 30명을 활용해 기업별 여건에 맞는 해결책을 제시하고 관련 지원사업을 연계해 왔다. 기업의 상담 접근성도 높였다고... "
+      ],
+      "media_domains": [
+        "bizwnews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVMt1JF5zkFSzMVSsY3m\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261229-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261229",
+        "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100403",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-29T13:08:00+09:00",
+      "collected_at": "2026-12-29T04:09:13.960Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.29 · 뉴스 화제성",
+        "headline": "도레이첨단소재, 대학 연구진과 미래 소재 기술 협력 강화",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "도레이첨단소재, 대학 연구진과 미래 소재 기술 협력 강화"
+      ],
+      "snippets": [
+        "교류회에는 사내 연구원들과 한국에너지공과대, 이화여대, 아주대, 경희대, 연세대, 숙명여대, 충남대 등 7개 대학 고분자 분야 교수 9명이 참석했다. 참석자들은 △친환경 소재 △차세대 에너지 △반도체 패키징 △차세대... "
+      ],
+      "media_domains": [
+        "shinailbo.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVMt1JF5zkFSzMVSsY3m\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261229-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261229",
+        "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127534",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-29T13:04:00+09:00",
+      "collected_at": "2026-12-29T04:09:14.778Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 3
+      },
+      "scoring": {
+        "surprise_score": 0.38,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 48
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.29 · 뉴스 화제성",
+        "headline": "삼성SDS, CES 2027서 로봇 오케스트레이션 플랫폼 첫 공개",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 3
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "삼성SDS, CES 2027서 로봇 오케스트레이션 플랫폼 첫 공개",
+        "삼성SDS, 내년 CES서 ‘로봇 오케스트레이션 플랫폼’ 첫 공개",
+        "삼성전자·삼성SDS, CES 2027서 'C랩 전시관' 운영·로봇 오케스트레이션..."
+      ],
+      "snippets": [
+        "(사진=삼성SDS) 삼성SDS가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 'CES 2027'에서 서로 다른 종류의 로봇을 하나의 플랫폼으로 통합 관리하는 로봇 오케스트레이션 플랫폼을 처음 공개한다.... ",
+        "삼성SDS가 세계 최대 정보기술(IT)·가전 전시회 ‘CES 2027’에서 이기종 로봇을 하나의 플랫폼에서 효율적으로 관리할 수 있는 ‘로봇 오케스트레이션 플랫폼’의 브랜드 이름을 처음 공개한다고 29일 밝혔다. 앞서... ",
+        "오케스트레이션 플랫폼'의 브랜드 이름을 첫 공개한다. 29일 삼성전자에 따르면 내년 1월 6일부터 9일까지 미국 라스베이거스에서 열리는 IT·가전 전시회 'CES 2027'에 C랩 전시관을 마련하고, C랩을 통해 육성한... "
+      ],
+      "media_domains": [
+        "delighti.co.kr",
+        "metroseoul.co.kr",
+        "wsobi.com"
+      ],
+      "corroboration_count": 3
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVMt1JF5zkFSzMVSsY3m\"}"
+  }
+]
