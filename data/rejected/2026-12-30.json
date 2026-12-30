@@ -1,0 +1,489 @@
+[
+  {
+    "event": {
+      "id": "naver-20261230-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261230",
+        "url": "https://n.news.naver.com/mnews/article/001/0016527612?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-30T11:30:00+09:00",
+      "collected_at": "2026-12-30T02:31:14.422Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.30 · 뉴스 화제성",
+        "headline": "서울 강서·하남교산 등에 청년특화주택 982가구 공급",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "서울 강서·하남교산 등에 청년특화주택 982가구 공급"
+      ],
+      "snippets": [
+        "하남교산에는 광역교통망 확충에 따른 청년 근로자의 주거 수요를, 여주에는 용인 반도체클러스터 등 산업단지 종사자의 주거 수요를 반영했다. 지역제안형 특화주택은 경기 남양주 왕숙2와 양정역세권 등 9곳에... "
+      ],
+      "media_domains": [
+        "yna.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiX8DkH3v56dU3SfBHePH\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261230-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261230",
+        "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307972",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-30T10:38:00+09:00",
+      "collected_at": "2026-12-30T02:31:15.284Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 6
+      },
+      "scoring": {
+        "surprise_score": 0.75,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 70
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "strong",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.30 · 뉴스 화제성",
+        "headline": "SM국일, 철광 수익 기반 희귀금속 탐사…몰리브덴·텅스텐 확보 추진",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 6
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "SM국일, 철광 수익 기반 희귀금속 탐사…몰리브덴·텅스텐 확보 추진",
+        "SM국일, 철광사업 수익 기반 희귀금속 탐사…ESS 장비사업 진출 추진",
+        "SM국일, 몰리브덴∙텅스텐 등 희귀금속 탐사로 신규 성장동력 확보",
+        "SM국일, 몰리브덴·텅스텐 등 희귀금속 탐사로 신규 성장동력 확보",
+        "SM국일, 몰리브덴·텅스텐 등 희귀금속 탐사로 신규 성장동력 확보"
+      ],
+      "snippets": [
+        "사업 다각화를 위해 인수를 추진하는 대진기계는 2차전지·반도체 생산장비 전문기업이다. SM국일은 2026년 11월 인수를 위한 투자계약을 370억원 규모로 맺었으며, 현재 후속절차를 밟고 있다. 대진기계는... ",
+        "인더뉴스 김용운 기자ㅣSM그룹 제조부문 계열사 SM국일이 기존 철광사업의 수익성을 바탕으로 희귀금속 탐사와 2차전지·반도체 생산장비 분야로 사업 영역을 확대합니다. SM국일은 철광석 채굴과 수출을 통한 안정적인... ",
+        "SM국일은 철광사업에 이어 2차전지 및 반도체 생산장비 전문기업 대진기계 인수를 통한 사업 다각화도 추진 중이다. 2026년 11월 대진기계 인수를 위한 370억원 규모의 투자계약을 체결했으며 현재 인수를 위한... ",
+        "SM국일은 철광 사업에 이어 2차전지와 반도체 생산장비 전문기업 대진기계를 인수해 사업을 다각화하는 방안도 추진하고 있다. 지난 11월 대진기계 인수를 위한 370억 원 규모의 투자계약을 맺었고, 현재 인수를 위한... ",
+        "SM국일은 지난 11월 2차전지 및 반도체 생산장비 전문기업 대진기계 인수를 위해 370억원 규모의 투자계약을 체결하고 현재 후속 절차를 밟고 있다. 대진기계는 LG에너지솔루션에 에너지저장장치(ESS)용 배터리 생산장비를... "
+      ],
+      "media_domains": [
+        "newsquest.co.kr",
+        "inthenews.co.kr",
+        "ziksir.com",
+        "globalepic.co.kr",
+        "newsmap.co.kr",
+        "newsdream.kr"
+      ],
+      "corroboration_count": 6
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiX8DkH3v56dU3SfBHePH\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261230-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261230",
+        "url": "http://www.whosaeng.com/176592",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-30T11:30:00+09:00",
+      "collected_at": "2026-12-30T02:31:16.046Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.30 · 뉴스 화제성",
+        "headline": "“GLP-1 시대, 글로벌 제약·바이오산업서 체성분분석 새 가치 발굴”",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "“GLP-1 시대, 글로벌 제약·바이오산업서 체성분분석 새 가치 발굴”"
+      ],
+      "snippets": [
+        "제약·바이오 산업과의 협력을 글로벌 시장으로 넓힌다는 점에서 의미가 있다. JP모건 헬스케어 콘퍼런스는 전 세계 제약·바이오 기업과 헬스케어 기업, 투자기관 등이 모여 산업의 주요 동향을 공유하고 새로운... "
+      ],
+      "media_domains": [
+        "whosaeng.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiX8DkH3v56dU3SfBHePH\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261230-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261230",
+        "url": "https://n.news.naver.com/mnews/article/031/0001088163?sid=102",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-30T11:30:00+09:00",
+      "collected_at": "2026-12-30T02:31:16.779Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.30 · 뉴스 화제성",
+        "headline": "[기고] 자녀가 함께 와야 공공기관이 정착한다",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "[기고] 자녀가 함께 와야 공공기관이 정착한다"
+      ],
+      "snippets": [
+        "농사는 여기서 짓는데 유통과 금융의 큰 결정은 늘 서울에서 해왔다. 농촌진흥청에 이어 농협중앙회까지 오면 농사와 정책, 금융이 한곳에서 이루어질 것이다. 새만금에서는 현대차그룹 주도로 10조 원이 들어가는 AI... "
+      ],
+      "media_domains": [
+        "inews24.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiX8DkH3v56dU3SfBHePH\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261230-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261230",
+        "url": "https://n.news.naver.com/mnews/article/030/0003502246?sid=102",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-30T11:30:00+09:00",
+      "collected_at": "2026-12-30T02:31:17.548Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.30 · 뉴스 화제성",
+        "headline": "[인사] 기후에너지환경부",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "[인사] 기후에너지환경부",
+        "[인사] 기후에너지환경부"
+      ],
+      "snippets": [
+        "◆기후에너지환경부 ◇고위공무원단 △순환경제정책실 순환경제정책관 김고응 △순환경제정책실... 폐자원에너지과장 양우근 △폐자원정책관실 생활폐기물과장 황남경 △자연보전정책관실 생물다양성과장 김경석... ",
+        "◆기후에너지환경부 ▷고위공무원단 △순환경제정책실 순환경제정책관 김고응 △순환경제정책실... 폐자원에너지과장 양우근 △폐자원정책관실 생활폐기물과장 황남경 △자연보전정책관실 생물다양성과장 김경석... "
+      ],
+      "media_domains": [
+        "etnews.com",
+        "news1.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiX8DkH3v56dU3SfBHePH\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261230-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261230",
+        "url": "https://thetracker.co.kr/View.aspx?No=4379614",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-30T11:22:00+09:00",
+      "collected_at": "2026-12-30T02:31:18.333Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.30 · 뉴스 화제성",
+        "headline": "iM증권, 디지털플랫폼부문 신설…금융상품·영업 조직 통합",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "iM증권, 디지털플랫폼부문 신설…금융상품·영업 조직 통합",
+        "iM증권, 디지털플랫폼부문 신설…AI 조직 강화"
+      ],
+      "snippets": [
+        "디지털플랫폼부문에는 정보기술 조직을 모았다. 기존 IT본부는 ICT본부로 이름을 바꿔 부문 산하에 배치했고, IT정보팀은 데이터솔루션부로 승격했다. 새로 만든 디지털기획실에는 전사 인공지능(AI)·디지털 전환과... ",
+        "새로 출범한 디지털플랫폼부문에는 기존 IT본부의 명칭을 바꾼 정보통신기술(ICT)본부와 신설 조직인 디지털기획실을 배치했다. 기존 IT정보팀은 데이터솔루션부로 격상했다. 디지털기획실 산하에는 전사 AI·디지털... "
+      ],
+      "media_domains": [
+        "thetracker.co.kr",
+        "hansbiz.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiX8DkH3v56dU3SfBHePH\"}"
+  }
+]
