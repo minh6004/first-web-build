@@ -1,0 +1,476 @@
+[
+  {
+    "event": {
+      "id": "naver-20261231-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20261231",
+        "url": "https://n.news.naver.com/mnews/article/018/0006433278?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-31T11:17:00+09:00",
+      "collected_at": "2026-12-31T02:18:31.041Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 12.31 · 뉴스 화제성",
+        "headline": "올해 물가 2.7%, 3년 만에 최고…내년엔 먹거리값·소비 회복이 변수(종...",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "올해 물가 2.7%, 3년 만에 최고…내년엔 먹거리값·소비 회복이 변수(종..."
+      ],
+      "snippets": [
+        "반도체 수출이 늘고 경기가 호조를 보이는 가운데 소득 증가와 소비 회복이 나타나면 수요 측에서도 물가가 오를 요인이 생길 수 있어서다. 재경부는 수요 측 물가 상승 압력이 아직 본격화하지 않은 것으로... "
+      ],
+      "media_domains": [
+        "edaily.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZ14PmxHysd1h3fCcYAe\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261231-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20261231",
+        "url": "https://thetracker.co.kr/View.aspx?No=4381291",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-31T11:13:00+09:00",
+      "collected_at": "2026-12-31T02:18:31.879Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 12.31 · 뉴스 화제성",
+        "headline": "[포스코그룹 회장 인선] 33명 후보군 확정…장인화 체제 연속성 주목",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "[포스코그룹 회장 인선] 33명 후보군 확정…장인화 체제 연속성 주목",
+        "[총수家] 장인화 포스코그룹 회장 ②ㅣ 차기 회장 후보군 33명 확정…리..."
+      ],
+      "snippets": [
+        "반영해 2차 후보군을 구성할 계획이다. 이번 인선은 장 회장의 연임 여부뿐 아니라 포스코그룹의 차기... 철강과 이차전지소재, 에너지·자원을 중심으로 한 사업 포트폴리오를 구축해 온 만큼 각 사업의 경쟁력과 투자... ",
+        "이후 외부 전문가로 구성된 회장후보추천자문단의 평가 결과를 반영해 2차 롱리스트로 압축한다. 내년 1월... ● 2026-11-11 포스코그룹, 광양서 제38회 테크포럼…800여명 참석 포스코그룹 테크포럼 이차전지 기술전시... "
+      ],
+      "media_domains": [
+        "thetracker.co.kr",
+        "cbci.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZ14PmxHysd1h3fCcYAe\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261231-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20261231",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797614",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-31T11:16:00+09:00",
+      "collected_at": "2026-12-31T02:18:32.754Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 12.31 · 뉴스 화제성",
+        "headline": "국립한국교통대, 바이오 QC·QA 실무교육 운영",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "국립한국교통대, 바이오 QC·QA 실무교육 운영"
+      ],
+      "snippets": [
+        "국립한국교통대학교, '바이오 QCQA 분석 실무역량 강화 교육' 운영 국립한국교통대학교가 충주캠퍼스에서 지난 28~30일까지 3일간 '바이오 QC/QA 분석 실무역량 강화 교육'을 실시했다. 이 교육은 충북 PRIDE 공유대학생과... "
+      ],
+      "media_domains": [
+        "gukjenews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZ14PmxHysd1h3fCcYAe\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261231-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20261231",
+        "url": "https://www.taxtimes.co.kr/news/article.html?no=278506",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-31T11:16:00+09:00",
+      "collected_at": "2026-12-31T02:18:33.528Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 12.31 · 뉴스 화제성",
+        "headline": "중국으로 밀수출된 도난차량, 끈질긴 설득으로 피해자에게 환수",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "중국으로 밀수출된 도난차량, 끈질긴 설득으로 피해자에게 환수"
+      ],
+      "snippets": [
+        "허성재 주무관은 가짜 텅스텐 금을 이용한 신종 자금세탁 수법을 밝혀내는 등 총 1천850억원 규모의 금융·마약·첨단산업 분야 초국가 범죄를 적발해 국가 경제 안보를 수호하고 범죄를 예방한 공로를 인정받았다. 관세청... "
+      ],
+      "media_domains": [
+        "taxtimes.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZ14PmxHysd1h3fCcYAe\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261231-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20261231",
+        "url": "https://n.news.naver.com/mnews/article/018/0006433278?sid=101",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-31T11:17:00+09:00",
+      "collected_at": "2026-12-31T02:18:34.273Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 12.31 · 뉴스 화제성",
+        "headline": "올해 물가 2.7%, 3년 만에 최고…내년엔 먹거리값·소비 회복이 변수(종...",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "올해 물가 2.7%, 3년 만에 최고…내년엔 먹거리값·소비 회복이 변수(종..."
+      ],
+      "snippets": [
+        "식료품과 에너지를 뺀 근원물가 상승률도 지난해 1.9%에서 올해 2.7%로 높아졌다. 체감물가를 보여주는... 이유로 에너지 가격이 상대적으로 덜 오른 점을 꼽았다. 다만 12월엔 먹거리를 중심으로 물가 오름폭이 다시... "
+      ],
+      "media_domains": [
+        "edaily.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZ14PmxHysd1h3fCcYAe\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20261231-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20261231",
+        "url": "https://n.news.naver.com/mnews/article/422/0000941479?sid=104",
+        "tier": 2
+      },
+      "event_datetime": "2026-12-31T11:16:00+09:00",
+      "collected_at": "2026-12-31T02:18:35.052Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 12.31 · 뉴스 화제성",
+        "headline": "\"日 IT대기업 해킹 당시 접촉한 X 계정, 북한 연계 흔적\"",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "\"日 IT대기업 해킹 당시 접촉한 X 계정, 북한 연계 흔적\"",
+        "\"日 IT 대기업 해킹 당시 접촉한 X 계정, 北노동당과 연결 흔적\""
+      ],
+      "snippets": [
+        "개발자 플랫폼인 '깃허브' 등에서 여러 계정을 함께 운영하는 인물이 확인됐습니다. 이 계정 가운데 하나는 콜롬비아 보안 연구가가 지난해 '북한 IT 노동자'로 지목한 계정이고, 다른 하나는 미 연방수사국(FBI)이 북한... ",
+        "개발자 플랫폼인 '깃허브' 등에서 여러 계정을 함께 운영하는 인물이 확인됐다. 이 계정 가운데 하나는 콜롬비아 보안 연구가가 지난해 '북한 IT 노동자'로 지목한 계정이고, 다른 하나는 미 연방수사국(FBI)이 북한... "
+      ],
+      "media_domains": [
+        "yonhapnewstv.co.kr",
+        "yna.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZ14PmxHysd1h3fCcYAe\"}"
+  }
+]

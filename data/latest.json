@@ -1,7 +1,24 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T02:31:18.487Z",
-  "summary": [],
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T02:18:35.145Z",
+  "summary": [
+    {
+      "id": "sector-0",
+      "name": "반도체",
+      "events": [
+        {
+          "name": "반도체(HS 8542) 수출 전년 동월 대비 +228%",
+          "direction": "up",
+          "strength": "강함"
+        },
+        {
+          "name": "삼성전자, 임원ㆍ주요주주특정증권등소유상황보고서",
+          "direction": "neutral",
+          "strength": "약함"
+        }
+      ]
+    }
+  ],
   "events": [
     {
       "id": "kdata-202611-8542",
@@ -12,7 +29,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-30T02:31:14.149Z",
+      "collected_at": "2026-12-31T02:18:30.098Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -77,7 +94,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-30T02:31:14.691Z",
+      "collected_at": "2026-12-31T02:18:30.643Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -142,7 +159,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-30T02:31:15.232Z",
+      "collected_at": "2026-12-31T02:18:31.189Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -207,7 +224,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-30T02:31:15.775Z",
+      "collected_at": "2026-12-31T02:18:31.737Z",
       "type": "macro_indicator",
       "category": "수출입동향",
       "subject": {
@@ -264,15 +281,73 @@
       "status": "active"
     },
     {
-      "id": "ecos-fx-20261230",
+      "id": "fed-20261230a",
+      "source": {
+        "type": "fed",
+        "ref_id": "20261230a",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-30T19:00:00.000Z",
+      "collected_at": "2026-12-31T02:18:29.148Z",
+      "type": "rate_decision",
+      "category": "통화정책(의사록)",
+      "subject": {
+        "entity_type": "macro",
+        "code": "US-FED",
+        "name": "미국 연방준비제도(Fed)",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {},
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "미국 연방준비제도(Fed) · 12.30 · 통화정책(의사록)",
+        "headline": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "지난 회의의 상세 논의 내용이 공개돼 향후 정책 방향에 대한 추가 힌트를 줄 수 있어요.",
+          "long_term": "의사록에서 드러난 위원들 간 견해 차이가 다음 결정에 영향을 줄 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "ecos-fx-20261231",
       "source": {
         "type": "ecos",
-        "ref_id": "fx-usd-20261230",
+        "ref_id": "fx-usd-20261231",
         "url": "https://ecos.bok.or.kr/",
         "tier": 1
       },
-      "event_datetime": "2026-12-30T12:00:00+09:00",
-      "collected_at": "2026-12-30T02:31:13.923Z",
+      "event_datetime": "2026-12-31T12:00:00+09:00",
+      "collected_at": "2026-12-31T02:18:30.371Z",
       "type": "macro_indicator",
       "category": "환율",
       "subject": {
@@ -286,40 +361,40 @@
         ]
       },
       "metrics": {
-        "fx_value_krw": 1332.8,
-        "fx_change_pct": -0.3
+        "fx_value_krw": 1334.8,
+        "fx_change_pct": 0.2
       },
       "scoring": {
-        "surprise_score": 0.15,
+        "surprise_score": 0.1,
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 42
+        "priority_score": 39
       },
       "impact": {
-        "direction": "down",
-        "strength": "medium",
+        "direction": "up",
+        "strength": "weak",
         "affected_sectors": [
           {
             "sector": "수출주",
-            "direction": "down"
+            "direction": "up"
           },
           {
             "sector": "여행",
-            "direction": "up"
+            "direction": "down"
           }
         ]
       },
       "content": {
-        "meta_line": "원/달러 환율 · 12.30 · 환율",
-        "headline": "원/달러 환율 1332.8원 (전일 대비 -0.3%)",
+        "meta_line": "원/달러 환율 · 12.31 · 환율",
+        "headline": "원/달러 환율 1334.8원 (전일 대비 +0.2%)",
         "chips": [
-          "수출주↓",
-          "여행↑"
+          "수출주↑",
+          "여행↓"
         ],
         "horizon": {
-          "short_term": "원/달러 환율이 전일 대비 0.3% 내려(원화 강세) 단기적으로 수입 물가 부담이 줄어들 수 있어요.",
-          "long_term": "원화 강세가 이어지면 수출 기업의 가격 경쟁력에는 부담이 될 수 있어요."
+          "short_term": "원/달러 환율이 전일 대비 0.2% 올라(원화 약세) 단기적으로 수출 기업의 가격 경쟁력에 우호적일 수 있어요.",
+          "long_term": "이 흐름이 추세적인지, 단기 변동인지에 따라 수입 물가·기업 실적에 미치는 영향이 달라져요."
         }
       },
       "reliability": {
@@ -339,7 +414,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2026-12-30T02:31:14.248Z",
+      "collected_at": "2026-12-31T02:18:30.698Z",
       "type": "macro_indicator",
       "category": "소비자물가",
       "subject": {
@@ -393,24 +468,24 @@
       "status": "active"
     },
     {
-      "id": "sec-0001840780-0001628280-26-081436",
+      "id": "dart-20261231-000024",
       "source": {
-        "type": "sec",
-        "ref_id": "0001840780",
-        "url": "https://www.sec.gov/Archives/edgar/data/1840780/000162828026081436/0001628280-26-081436-index.htm",
+        "type": "dart",
+        "ref_id": "20261231000024",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000024",
         "tier": 1
       },
-      "event_datetime": "2026-12-29T16:00:00-04:00",
-      "collected_at": "2026-12-30T02:31:15.291Z",
-      "type": "ma",
-      "category": "지배구조 변경",
+      "event_datetime": "2026-12-31T12:00:00+09:00",
+      "collected_at": "2026-12-31T02:18:33.459Z",
+      "type": "disclosure",
+      "category": "지분공시",
       "subject": {
         "entity_type": "stock",
-        "code": "0001840780",
-        "name": "Local Bounti Corporation/DE",
-        "is_bellwether": false,
+        "code": "005930",
+        "name": "삼성전자",
+        "is_bellwether": true,
         "sectors": [
-          "미분류"
+          "반도체"
         ]
       },
       "metrics": {},
@@ -419,87 +494,28 @@
         "price_trigger": false,
         "price_change_pct": null,
         "watchlist_boost": false,
-        "priority_score": 10
+        "priority_score": 25
       },
       "impact": {
         "direction": "neutral",
         "strength": "weak",
         "affected_sectors": [
           {
-            "sector": "미분류",
+            "sector": "반도체",
             "direction": "neutral",
-            "note": "지배구조 변경"
+            "note": "지분공시"
           }
         ]
       },
       "content": {
-        "meta_line": "Local Bounti Corporation/DE · 12.29 · 지배구조 변경",
-        "headline": "Local Bounti Corporation/DE, 8-K 공시",
+        "meta_line": "삼성전자 · 12.31 · 지분공시",
+        "headline": "삼성전자, 임원ㆍ주요주주특정증권등소유상황보고서",
         "chips": [
-          "미분류→"
+          "반도체→"
         ],
         "horizon": {
-          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
-          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
-        }
-      },
-      "reliability": {
-        "tier": 1,
-        "needs_review": false,
-        "corroboration_count": 0
-      },
-      "updates": [],
-      "status": "active"
-    },
-    {
-      "id": "sec-0002136853-0002136853-26-000017",
-      "source": {
-        "type": "sec",
-        "ref_id": "0002136853",
-        "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000017/0002136853-26-000017-index.htm",
-        "tier": 1
-      },
-      "event_datetime": "2026-12-29T16:00:00-04:00",
-      "collected_at": "2026-12-30T02:31:15.291Z",
-      "type": "ma",
-      "category": "인수합병",
-      "subject": {
-        "entity_type": "stock",
-        "code": "0002136853",
-        "name": "MN8 Energy Holdings LLC",
-        "is_bellwether": false,
-        "sectors": [
-          "미분류"
-        ]
-      },
-      "metrics": {},
-      "scoring": {
-        "surprise_score": 0,
-        "price_trigger": false,
-        "price_change_pct": null,
-        "watchlist_boost": false,
-        "priority_score": 10
-      },
-      "impact": {
-        "direction": "neutral",
-        "strength": "weak",
-        "affected_sectors": [
-          {
-            "sector": "미분류",
-            "direction": "neutral",
-            "note": "인수합병"
-          }
-        ]
-      },
-      "content": {
-        "meta_line": "MN8 Energy Holdings LLC · 12.29 · 인수합병",
-        "headline": "MN8 Energy Holdings LLC, 8-K 공시",
-        "chips": [
-          "미분류→"
-        ],
-        "horizon": {
-          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
-          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
+          "short_term": "자본 변동·지분 관련 공시는 단기적으로 주가에 직접적인 영향을 줄 수 있어요.",
+          "long_term": "지분 구조나 자본 조달 목적이 중장기적으로 어떤 의미를 갖는지 살펴볼 필요가 있어요."
         }
       },
       "reliability": {
