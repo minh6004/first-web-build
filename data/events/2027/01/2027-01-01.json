@@ -1,0 +1,490 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T02:32:39.367Z",
+  "summary": [],
+  "events": [
+    {
+      "id": "ecos-fx-20261231",
+      "source": {
+        "type": "ecos",
+        "ref_id": "fx-usd-20261231",
+        "url": "https://ecos.bok.or.kr/",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-31T12:00:00+09:00",
+      "collected_at": "2027-01-01T02:31:58.500Z",
+      "type": "macro_indicator",
+      "category": "환율",
+      "subject": {
+        "entity_type": "macro",
+        "code": "KR-USD-FX",
+        "name": "원/달러 환율",
+        "is_bellwether": true,
+        "sectors": [
+          "수출주",
+          "여행"
+        ]
+      },
+      "metrics": {
+        "fx_value_krw": 1334.8,
+        "fx_change_pct": 0.2
+      },
+      "scoring": {
+        "surprise_score": 0.1,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 39
+      },
+      "impact": {
+        "direction": "up",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "수출주",
+            "direction": "up"
+          },
+          {
+            "sector": "여행",
+            "direction": "down"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "원/달러 환율 · 12.31 · 환율",
+        "headline": "원/달러 환율 1334.8원 (전일 대비 +0.2%)",
+        "chips": [
+          "수출주↑",
+          "여행↓"
+        ],
+        "horizon": {
+          "short_term": "원/달러 환율이 전일 대비 0.2% 올라(원화 약세) 단기적으로 수출 기업의 가격 경쟁력에 우호적일 수 있어요.",
+          "long_term": "이 흐름이 추세적인지, 단기 변동인지에 따라 수입 물가·기업 실적에 미치는 영향이 달라져요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "ecos-cpi-202611",
+      "source": {
+        "type": "ecos",
+        "ref_id": "cpi-202611",
+        "url": "https://ecos.bok.or.kr/",
+        "tier": 1
+      },
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2027-01-01T02:31:58.762Z",
+      "type": "macro_indicator",
+      "category": "소비자물가",
+      "subject": {
+        "entity_type": "macro",
+        "code": "KR-CPI",
+        "name": "소비자물가지수(CPI)",
+        "is_bellwether": true,
+        "sectors": [
+          "성장주"
+        ]
+      },
+      "metrics": {
+        "cpi_yoy_pct": 2.7,
+        "cpi_yoy_pct_prev_month": 2.8,
+        "cpi_yoy_accel_pct_point": -0.1
+      },
+      "scoring": {
+        "surprise_score": 0.1,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 39
+      },
+      "impact": {
+        "direction": "down",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "성장주",
+            "direction": "up"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "소비자물가지수(CPI) · 11월 · 소비자물가",
+        "headline": "소비자물가 전년동월대비 2.7% (전월 2.8%에서 둔화)",
+        "chips": [
+          "성장주↑"
+        ],
+        "horizon": {
+          "short_term": "소비자물가 상승률(전년동월대비 2.7%)이 전월보다 낮아져 단기적으로 금리 인하 기대가 커질 수 있어요.",
+          "long_term": "물가 둔화가 추세로 이어지는지가 다음 통화정책 결정에 중요한 근거가 돼요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "sec-0000050863-0000050863-26-000199",
+      "source": {
+        "type": "sec",
+        "ref_id": "0000050863",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/0000050863-26-000199-index.htm",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-31T16:00:00-04:00",
+      "collected_at": "2027-01-01T02:32:08.367Z",
+      "type": "ma",
+      "category": "지배구조 변경",
+      "subject": {
+        "entity_type": "stock",
+        "code": "0000050863",
+        "name": "INTEL CORP",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {},
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 35
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral",
+            "note": "지배구조 변경"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "INTEL CORP · 12.31 · 지배구조 변경",
+        "headline": "INTEL CORP, 8-K 공시",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
+          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "sec-0001574235-0001493152-26-059136",
+      "source": {
+        "type": "sec",
+        "ref_id": "0001574235",
+        "url": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/0001493152-26-059136-index.htm",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-31T16:00:00-04:00",
+      "collected_at": "2027-01-01T02:32:08.366Z",
+      "type": "ma",
+      "category": "인수합병",
+      "subject": {
+        "entity_type": "stock",
+        "code": "0001574235",
+        "name": "Eos SENOLYTIX, Inc.",
+        "is_bellwether": false,
+        "sectors": [
+          "미분류"
+        ]
+      },
+      "metrics": {},
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 10
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "미분류",
+            "direction": "neutral",
+            "note": "인수합병"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "Eos SENOLYTIX, Inc. · 12.31 · 인수합병",
+        "headline": "Eos SENOLYTIX, Inc., 8-K 공시",
+        "chips": [
+          "미분류→"
+        ],
+        "horizon": {
+          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
+          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "sec-0001938046-0001493152-26-059133",
+      "source": {
+        "type": "sec",
+        "ref_id": "0001938046",
+        "url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226059133/0001493152-26-059133-index.htm",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-31T16:00:00-04:00",
+      "collected_at": "2027-01-01T02:32:08.366Z",
+      "type": "ma",
+      "category": "지배구조 변경",
+      "subject": {
+        "entity_type": "stock",
+        "code": "0001938046",
+        "name": "MANGOCEUTICALS, INC.",
+        "is_bellwether": false,
+        "sectors": [
+          "미분류"
+        ]
+      },
+      "metrics": {},
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 10
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "미분류",
+            "direction": "neutral",
+            "note": "지배구조 변경"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "MANGOCEUTICALS, INC. · 12.31 · 지배구조 변경",
+        "headline": "MANGOCEUTICALS, INC., 8-K 공시",
+        "chips": [
+          "미분류→"
+        ],
+        "horizon": {
+          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
+          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "sec-0001673481-0001493152-26-059134",
+      "source": {
+        "type": "sec",
+        "ref_id": "0001673481",
+        "url": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226059134/0001493152-26-059134-index.htm",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-31T16:00:00-04:00",
+      "collected_at": "2027-01-01T02:32:08.366Z",
+      "type": "ma",
+      "category": "지배구조 변경",
+      "subject": {
+        "entity_type": "stock",
+        "code": "0001673481",
+        "name": "Sports Entertainment Gaming Global Corp",
+        "is_bellwether": false,
+        "sectors": [
+          "미분류"
+        ]
+      },
+      "metrics": {},
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 10
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "미분류",
+            "direction": "neutral",
+            "note": "지배구조 변경"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "Sports Entertainment Gaming Global Corp · 12.31 · 지배구조 변경",
+        "headline": "Sports Entertainment Gaming Global Corp, 8-K 공시",
+        "chips": [
+          "미분류→"
+        ],
+        "horizon": {
+          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
+          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "sec-0001279620-0001213900-26-134660",
+      "source": {
+        "type": "sec",
+        "ref_id": "0001279620",
+        "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-31T16:00:00-04:00",
+      "collected_at": "2027-01-01T02:32:08.366Z",
+      "type": "ma",
+      "category": "인수합병",
+      "subject": {
+        "entity_type": "stock",
+        "code": "0001279620",
+        "name": "Zoned Properties, Inc.",
+        "is_bellwether": false,
+        "sectors": [
+          "미분류"
+        ]
+      },
+      "metrics": {},
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 10
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "미분류",
+            "direction": "neutral",
+            "note": "인수합병"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "Zoned Properties, Inc. · 12.31 · 인수합병",
+        "headline": "Zoned Properties, Inc., 8-K 공시",
+        "chips": [
+          "미분류→"
+        ],
+        "horizon": {
+          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
+          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "sec-0001379006-0001104659-26-142023",
+      "source": {
+        "type": "sec",
+        "ref_id": "0001379006",
+        "url": "https://www.sec.gov/Archives/edgar/data/1379006/000110465926142023/0001104659-26-142023-index.htm",
+        "tier": 1
+      },
+      "event_datetime": "2026-12-31T16:00:00-04:00",
+      "collected_at": "2027-01-01T02:32:08.366Z",
+      "type": "ma",
+      "category": "인수합병",
+      "subject": {
+        "entity_type": "stock",
+        "code": "0001379006",
+        "name": "NANOVIRICIDES, INC.",
+        "is_bellwether": false,
+        "sectors": [
+          "미분류"
+        ]
+      },
+      "metrics": {},
+      "scoring": {
+        "surprise_score": 0,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 10
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "미분류",
+            "direction": "neutral",
+            "note": "인수합병"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "NANOVIRICIDES, INC. · 12.31 · 인수합병",
+        "headline": "NANOVIRICIDES, INC., 8-K 공시",
+        "chips": [
+          "미분류→"
+        ],
+        "horizon": {
+          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
+          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    }
+  ]
+}

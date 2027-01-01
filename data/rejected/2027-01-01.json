@@ -1,0 +1,488 @@
+[
+  {
+    "event": {
+      "id": "naver-20270101-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20270101",
+        "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94721",
+        "tier": 2
+      },
+      "event_datetime": "2027-01-01T11:30:00+09:00",
+      "collected_at": "2027-01-01T02:31:58.696Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 01.01 · 뉴스 화제성",
+        "headline": "작년 한국 수출 1조1931억달러 '역대 최대' … 세계 4위 도약 전망",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "작년 한국 수출 1조1931억달러 '역대 최대' … 세계 4위 도약 전망",
+        "지난해 수출 1조1931억 달러 ‘역대 최대’…세계 4위 수출국 전망[종합..."
+      ],
+      "snippets": [
+        "인공지능(AI) 산업 확산에 따른 반도체 수요 급증이 수출 성장을 주도한 가운데 컴퓨터와 화장품... 수출 성장의 중심에는 반도체가 있었다. 지난해 반도체 수출은 AI 관련 수요 확대와 메모리 반도체 고정가격... ",
+        "반도체 수출 5342억 달러…전체 수출의 45% 차지 무역수지 4048억 달러 흑자…12월 수출도 사상 최대 지난해 우리나라 수출액이 1조2000억 달러에 육박하며 역대 최대 기록을 경신했다. AI 수요 확대에 힘입어 반도체... "
+      ],
+      "media_domains": [
+        "worktoday.co.kr",
+        "etoday.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiauwYGQYLkns18FtxLWR\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20270101-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20270101",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3795902",
+        "tier": 2
+      },
+      "event_datetime": "2027-01-01T10:06:00+09:00",
+      "collected_at": "2027-01-01T02:31:59.499Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 01.01 · 뉴스 화제성",
+        "headline": "[신년사] 신용한 충북지사, '든든한 민생, 일하는 충북' 역량 집중",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "[신년사] 신용한 충북지사, '든든한 민생, 일하는 충북' 역량 집중",
+        "[신년사] 신용한 충북지사 \"민생 성과로 충북 대전환 증명\""
+      ],
+      "snippets": [
+        "반도체·바이오·이차전지 등 주력산업에는 AI를 결합하고, 로봇과 미래 모빌리티 분야로 산업 영역을 확대할... 정부의 공공기관 2차 이전에서는 한국공항공사, 국민체육진흥공단 등 16개 기관을 유치했으며... ",
+        "경제 분야에서는 2000억 원 규모의 창업·지역성장펀드를 조성하고 반도체·바이오·이차전지 등 주력산업에 AI를 접목한다. 민선 9기 투자유치 목표는 150조 원이다. 균형발전을 위해 공공기관 2차 이전과 11개 시·군... "
+      ],
+      "media_domains": [
+        "gukjenews.com",
+        "newspim.com"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiauwYGQYLkns18FtxLWR\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20270101-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20270101",
+        "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94721",
+        "tier": 2
+      },
+      "event_datetime": "2027-01-01T11:30:00+09:00",
+      "collected_at": "2027-01-01T02:32:00.252Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 01.01 · 뉴스 화제성",
+        "headline": "작년 한국 수출 1조1931억달러 '역대 최대' … 세계 4위 도약 전망",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "작년 한국 수출 1조1931억달러 '역대 최대' … 세계 4위 도약 전망",
+        "지난해 수출 1조1931억 달러 ‘역대 최대’…세계 4위 수출국 전망[종합..."
+      ],
+      "snippets": [
+        "바이오헬스 수출도 181억달러로 9% 늘었다. 반도체를 제외한 품목의 수출 증가율 역시 23%에 달해 성장세가... 12월에는 20대 주력 품목 중 디스플레이와 무선통신기기, 가전, 바이오헬스를 제외한 16개 품목의 수출이... ",
+        "선박(8%), 전기기기(20%), 철강(5%), 바이오헬스(9%) 등도 수출 증가세를 보였다. 반도체를 제외한 품목의 수출 증가율은 23%로 집계됐다. 반면 자동차(711억 달러·1% 감소), 자동차부품(205억 달러·3% 감소), 가전(67억... "
+      ],
+      "media_domains": [
+        "worktoday.co.kr",
+        "etoday.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiauwYGQYLkns18FtxLWR\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20270101-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20270101",
+        "url": "https://wemakenews.co.kr/news/view.php?no=27233",
+        "tier": 2
+      },
+      "event_datetime": "2027-01-01T11:28:00+09:00",
+      "collected_at": "2027-01-01T02:32:01.004Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 3
+      },
+      "scoring": {
+        "surprise_score": 0.38,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 48
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 01.01 · 뉴스 화제성",
+        "headline": "머스크, 세계 최고 부자…젠슨 황 16위·이재용 95위",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 3
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "머스크, 세계 최고 부자…젠슨 황 16위·이재용 95위",
+        "머스크 9천430억달러 독주…젠슨 황 16위 추락·이재용 95위",
+        "'세계 최고 부자' 머스크, 재산 1,260조 원…젠슨 황 16위로 밀려·이재..."
+      ],
+      "snippets": [
+        "이어 조정호 메리츠금융지주 회장과 홍라희 리움미술관 명예관장이 각각 105억 달러로 343위와 346위를 기록했다. 이부진 호텔신라 사장은 86억 달러로 441위, 서정진 셀트리온그룹 회장은 80억7000만 달러로 471위... ",
+        "500위권 내 한국인은 이 회장을 포함해 총 6명으로, 조정호 메리츠금융지주 회장(105억달러·343위), 홍라희 리움미술관 명예관장(105억달러·346위), 이부진 호텔신라 사장(86억달러·441위), 서정진 셀트리온그룹 회장... ",
+        "조정호 메리츠금융지주 회장이 105억 달러로 343위, 홍라희 리움미술관 명예관장이 105억 달러로 346위를 기록했습니다. 이부진 호텔신라 사장은 86억 달러로 441위, 서정진 셀트리온그룹 회장은 80억 7,000만 달러로... "
+      ],
+      "media_domains": [
+        "wemakenews.co.kr",
+        "globalepic.co.kr",
+        "ikbc.co.kr"
+      ],
+      "corroboration_count": 3
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiauwYGQYLkns18FtxLWR\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20270101-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20270101",
+        "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94721",
+        "tier": 2
+      },
+      "event_datetime": "2027-01-01T11:30:00+09:00",
+      "collected_at": "2027-01-01T02:32:01.771Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 2
+      },
+      "scoring": {
+        "surprise_score": 0.25,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 40
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 01.01 · 뉴스 화제성",
+        "headline": "작년 한국 수출 1조1931억달러 '역대 최대' … 세계 4위 도약 전망",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 2
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "작년 한국 수출 1조1931억달러 '역대 최대' … 세계 4위 도약 전망",
+        "지난해 수출 1조1931억 달러 ‘역대 최대’…세계 4위 수출국 전망[종합..."
+      ],
+      "snippets": [
+        "수입액은 에너지와 주요 산업재 수요 증가로 전년보다 24.7% 늘어난 7883억달러로 집계됐다. 유가 상승 등의 영향으로 원유와 가스 등 에너지 수입이 29.7% 증가했고, 비에너지 수입도 반도체 장비와 자동차를... ",
+        "에너지 수입은 국제유가 상승에 따라 29.7% 늘었으며 비에너지 수입은 반도체 장비와 자동차 등을 중심으로 23.6% 증가했다. 무역수지는 4048억 달러 흑자로 전년보다 3274억 달러 확대됐다. 종전 최대 흑자 기록인... "
+      ],
+      "media_domains": [
+        "worktoday.co.kr",
+        "etoday.co.kr"
+      ],
+      "corroboration_count": 2
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiauwYGQYLkns18FtxLWR\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20270101-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20270101",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900467",
+        "tier": 2
+      },
+      "event_datetime": "2027-01-01T11:30:00+09:00",
+      "collected_at": "2027-01-01T02:32:02.526Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 01.01 · 뉴스 화제성",
+        "headline": "'불륜 의혹' 젠슨황, 세계 부호 톱10 탈락…이재용 韓 유일 100위권",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "'불륜 의혹' 젠슨황, 세계 부호 톱10 탈락…이재용 韓 유일 100위권"
+      ],
+      "snippets": [
+        "세계 10대 부호 가운데 미국 정보기술(IT) 기업 출신이 8명을 차지했다. 나머지 두 자리는 미국 유통기업... 아시아 최고 부자는 숏폼 플랫폼 틱톡의 모회사 바이트댄스 창업자 장이밍으로 순자산 1080억달러를... "
+      ],
+      "media_domains": [
+        "hansbiz.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiauwYGQYLkns18FtxLWR\"}"
+  }
+]
