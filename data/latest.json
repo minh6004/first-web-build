@@ -1,8 +1,268 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T02:32:39.367Z",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T02:29:36.583Z",
   "summary": [],
   "events": [
+    {
+      "id": "kdata-202611-8542",
+      "source": {
+        "type": "kdata",
+        "ref_id": "8542-202611",
+        "url": "https://unipass.customs.go.kr/ets/index_.do",
+        "tier": 1
+      },
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2027-01-02T02:29:32.207Z",
+      "type": "macro_indicator",
+      "category": "수출입동향",
+      "subject": {
+        "entity_type": "sector",
+        "code": "8542",
+        "name": "반도체(집적회로(반도체))",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "export_value_usd": 45768872006,
+        "import_value_usd": 12143301703,
+        "trade_balance_usd": 33625570303,
+        "export_value_yoy_pct": 228,
+        "import_value_yoy_pct": 137.9
+      },
+      "scoring": {
+        "surprise_score": 1,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 93
+      },
+      "impact": {
+        "direction": "up",
+        "strength": "strong",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "up",
+            "note": "수출입동향"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 · 2026.11 · 수출입동향",
+        "headline": "반도체(HS 8542) 수출 전년 동월 대비 +228%",
+        "chips": [
+          "반도체↑"
+        ],
+        "horizon": {
+          "short_term": "반도체 수출이 전년 동월 대비 늘어나 관련 업종 심리에 단기적으로 긍정적일 수 있어요.",
+          "long_term": "이 증가세가 다음 달에도 이어지는지가 중장기 업황 판단의 핵심이에요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "kdata-202611-8507",
+      "source": {
+        "type": "kdata",
+        "ref_id": "8507-202611",
+        "url": "https://unipass.customs.go.kr/ets/index_.do",
+        "tier": 1
+      },
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2027-01-02T02:29:33.082Z",
+      "type": "macro_indicator",
+      "category": "수출입동향",
+      "subject": {
+        "entity_type": "sector",
+        "code": "8507",
+        "name": "2차전지(축전지(2차전지))",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "export_value_usd": 823797579,
+        "import_value_usd": 731530906,
+        "trade_balance_usd": 92266673,
+        "export_value_yoy_pct": 22.5,
+        "import_value_yoy_pct": 51.3
+      },
+      "scoring": {
+        "surprise_score": 1,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 93
+      },
+      "impact": {
+        "direction": "up",
+        "strength": "strong",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "up",
+            "note": "수출입동향"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 · 2026.11 · 수출입동향",
+        "headline": "2차전지(HS 8507) 수출 전년 동월 대비 +22.5%",
+        "chips": [
+          "2차전지↑"
+        ],
+        "horizon": {
+          "short_term": "2차전지 수출이 전년 동월 대비 늘어나 관련 업종 심리에 단기적으로 긍정적일 수 있어요.",
+          "long_term": "이 증가세가 다음 달에도 이어지는지가 중장기 업황 판단의 핵심이에요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "kdata-202611-2709",
+      "source": {
+        "type": "kdata",
+        "ref_id": "2709-202611",
+        "url": "https://unipass.customs.go.kr/ets/index_.do",
+        "tier": 1
+      },
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2027-01-02T02:29:33.941Z",
+      "type": "macro_indicator",
+      "category": "수출입동향",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2709",
+        "name": "에너지(원유)",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "export_value_usd": 0,
+        "import_value_usd": 9632188402,
+        "trade_balance_usd": -9632188402,
+        "export_value_yoy_pct": null,
+        "import_value_yoy_pct": 72.3
+      },
+      "scoring": {
+        "surprise_score": 1,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 93
+      },
+      "impact": {
+        "direction": "up",
+        "strength": "strong",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "up",
+            "note": "수출입동향"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 · 2026.11 · 수출입동향",
+        "headline": "에너지(HS 2709) 수입 전년 동월 대비 +72.3%",
+        "chips": [
+          "에너지↑"
+        ],
+        "horizon": {
+          "short_term": "에너지 수입이 전년 동월 대비 늘어나 관련 업종 심리에 단기적으로 긍정적일 수 있어요.",
+          "long_term": "이 증가세가 다음 달에도 이어지는지가 중장기 업황 판단의 핵심이에요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
+    {
+      "id": "kdata-202611-3004",
+      "source": {
+        "type": "kdata",
+        "ref_id": "3004-202611",
+        "url": "https://unipass.customs.go.kr/ets/index_.do",
+        "tier": 1
+      },
+      "event_datetime": "2026-11-01T12:00:00+09:00",
+      "collected_at": "2027-01-02T02:29:34.809Z",
+      "type": "macro_indicator",
+      "category": "수출입동향",
+      "subject": {
+        "entity_type": "sector",
+        "code": "3004",
+        "name": "바이오(의약품)",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "export_value_usd": 91999529,
+        "import_value_usd": 560858409,
+        "trade_balance_usd": -468858880,
+        "export_value_yoy_pct": 13.3,
+        "import_value_yoy_pct": 29.2
+      },
+      "scoring": {
+        "surprise_score": 0.58,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 68
+      },
+      "impact": {
+        "direction": "up",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "up",
+            "note": "수출입동향"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 · 2026.11 · 수출입동향",
+        "headline": "바이오(HS 3004) 수출 전년 동월 대비 +13.3%",
+        "chips": [
+          "바이오↑"
+        ],
+        "horizon": {
+          "short_term": "바이오 수출이 전년 동월 대비 늘어나 관련 업종 심리에 단기적으로 긍정적일 수 있어요.",
+          "long_term": "이 증가세가 다음 달에도 이어지는지가 중장기 업황 판단의 핵심이에요."
+        }
+      },
+      "reliability": {
+        "tier": 1,
+        "needs_review": false,
+        "corroboration_count": 0
+      },
+      "updates": [],
+      "status": "active"
+    },
     {
       "id": "ecos-fx-20261231",
       "source": {
@@ -12,7 +272,7 @@
         "tier": 1
       },
       "event_datetime": "2026-12-31T12:00:00+09:00",
-      "collected_at": "2027-01-01T02:31:58.500Z",
+      "collected_at": "2027-01-02T02:29:31.832Z",
       "type": "macro_indicator",
       "category": "환율",
       "subject": {
@@ -79,7 +339,7 @@
         "tier": 1
       },
       "event_datetime": "2026-11-01T12:00:00+09:00",
-      "collected_at": "2027-01-01T02:31:58.762Z",
+      "collected_at": "2027-01-02T02:29:32.194Z",
       "type": "macro_indicator",
       "category": "소비자물가",
       "subject": {
@@ -122,360 +382,6 @@
         "horizon": {
           "short_term": "소비자물가 상승률(전년동월대비 2.7%)이 전월보다 낮아져 단기적으로 금리 인하 기대가 커질 수 있어요.",
           "long_term": "물가 둔화가 추세로 이어지는지가 다음 통화정책 결정에 중요한 근거가 돼요."
-        }
-      },
-      "reliability": {
-        "tier": 1,
-        "needs_review": false,
-        "corroboration_count": 0
-      },
-      "updates": [],
-      "status": "active"
-    },
-    {
-      "id": "sec-0000050863-0000050863-26-000199",
-      "source": {
-        "type": "sec",
-        "ref_id": "0000050863",
-        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/0000050863-26-000199-index.htm",
-        "tier": 1
-      },
-      "event_datetime": "2026-12-31T16:00:00-04:00",
-      "collected_at": "2027-01-01T02:32:08.367Z",
-      "type": "ma",
-      "category": "지배구조 변경",
-      "subject": {
-        "entity_type": "stock",
-        "code": "0000050863",
-        "name": "INTEL CORP",
-        "is_bellwether": true,
-        "sectors": [
-          "반도체"
-        ]
-      },
-      "metrics": {},
-      "scoring": {
-        "surprise_score": 0,
-        "price_trigger": false,
-        "price_change_pct": null,
-        "watchlist_boost": false,
-        "priority_score": 35
-      },
-      "impact": {
-        "direction": "neutral",
-        "strength": "weak",
-        "affected_sectors": [
-          {
-            "sector": "반도체",
-            "direction": "neutral",
-            "note": "지배구조 변경"
-          }
-        ]
-      },
-      "content": {
-        "meta_line": "INTEL CORP · 12.31 · 지배구조 변경",
-        "headline": "INTEL CORP, 8-K 공시",
-        "chips": [
-          "반도체→"
-        ],
-        "horizon": {
-          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
-          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
-        }
-      },
-      "reliability": {
-        "tier": 1,
-        "needs_review": false,
-        "corroboration_count": 0
-      },
-      "updates": [],
-      "status": "active"
-    },
-    {
-      "id": "sec-0001574235-0001493152-26-059136",
-      "source": {
-        "type": "sec",
-        "ref_id": "0001574235",
-        "url": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/0001493152-26-059136-index.htm",
-        "tier": 1
-      },
-      "event_datetime": "2026-12-31T16:00:00-04:00",
-      "collected_at": "2027-01-01T02:32:08.366Z",
-      "type": "ma",
-      "category": "인수합병",
-      "subject": {
-        "entity_type": "stock",
-        "code": "0001574235",
-        "name": "Eos SENOLYTIX, Inc.",
-        "is_bellwether": false,
-        "sectors": [
-          "미분류"
-        ]
-      },
-      "metrics": {},
-      "scoring": {
-        "surprise_score": 0,
-        "price_trigger": false,
-        "price_change_pct": null,
-        "watchlist_boost": false,
-        "priority_score": 10
-      },
-      "impact": {
-        "direction": "neutral",
-        "strength": "weak",
-        "affected_sectors": [
-          {
-            "sector": "미분류",
-            "direction": "neutral",
-            "note": "인수합병"
-          }
-        ]
-      },
-      "content": {
-        "meta_line": "Eos SENOLYTIX, Inc. · 12.31 · 인수합병",
-        "headline": "Eos SENOLYTIX, Inc., 8-K 공시",
-        "chips": [
-          "미분류→"
-        ],
-        "horizon": {
-          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
-          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
-        }
-      },
-      "reliability": {
-        "tier": 1,
-        "needs_review": false,
-        "corroboration_count": 0
-      },
-      "updates": [],
-      "status": "active"
-    },
-    {
-      "id": "sec-0001938046-0001493152-26-059133",
-      "source": {
-        "type": "sec",
-        "ref_id": "0001938046",
-        "url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226059133/0001493152-26-059133-index.htm",
-        "tier": 1
-      },
-      "event_datetime": "2026-12-31T16:00:00-04:00",
-      "collected_at": "2027-01-01T02:32:08.366Z",
-      "type": "ma",
-      "category": "지배구조 변경",
-      "subject": {
-        "entity_type": "stock",
-        "code": "0001938046",
-        "name": "MANGOCEUTICALS, INC.",
-        "is_bellwether": false,
-        "sectors": [
-          "미분류"
-        ]
-      },
-      "metrics": {},
-      "scoring": {
-        "surprise_score": 0,
-        "price_trigger": false,
-        "price_change_pct": null,
-        "watchlist_boost": false,
-        "priority_score": 10
-      },
-      "impact": {
-        "direction": "neutral",
-        "strength": "weak",
-        "affected_sectors": [
-          {
-            "sector": "미분류",
-            "direction": "neutral",
-            "note": "지배구조 변경"
-          }
-        ]
-      },
-      "content": {
-        "meta_line": "MANGOCEUTICALS, INC. · 12.31 · 지배구조 변경",
-        "headline": "MANGOCEUTICALS, INC., 8-K 공시",
-        "chips": [
-          "미분류→"
-        ],
-        "horizon": {
-          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
-          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
-        }
-      },
-      "reliability": {
-        "tier": 1,
-        "needs_review": false,
-        "corroboration_count": 0
-      },
-      "updates": [],
-      "status": "active"
-    },
-    {
-      "id": "sec-0001673481-0001493152-26-059134",
-      "source": {
-        "type": "sec",
-        "ref_id": "0001673481",
-        "url": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226059134/0001493152-26-059134-index.htm",
-        "tier": 1
-      },
-      "event_datetime": "2026-12-31T16:00:00-04:00",
-      "collected_at": "2027-01-01T02:32:08.366Z",
-      "type": "ma",
-      "category": "지배구조 변경",
-      "subject": {
-        "entity_type": "stock",
-        "code": "0001673481",
-        "name": "Sports Entertainment Gaming Global Corp",
-        "is_bellwether": false,
-        "sectors": [
-          "미분류"
-        ]
-      },
-      "metrics": {},
-      "scoring": {
-        "surprise_score": 0,
-        "price_trigger": false,
-        "price_change_pct": null,
-        "watchlist_boost": false,
-        "priority_score": 10
-      },
-      "impact": {
-        "direction": "neutral",
-        "strength": "weak",
-        "affected_sectors": [
-          {
-            "sector": "미분류",
-            "direction": "neutral",
-            "note": "지배구조 변경"
-          }
-        ]
-      },
-      "content": {
-        "meta_line": "Sports Entertainment Gaming Global Corp · 12.31 · 지배구조 변경",
-        "headline": "Sports Entertainment Gaming Global Corp, 8-K 공시",
-        "chips": [
-          "미분류→"
-        ],
-        "horizon": {
-          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
-          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
-        }
-      },
-      "reliability": {
-        "tier": 1,
-        "needs_review": false,
-        "corroboration_count": 0
-      },
-      "updates": [],
-      "status": "active"
-    },
-    {
-      "id": "sec-0001279620-0001213900-26-134660",
-      "source": {
-        "type": "sec",
-        "ref_id": "0001279620",
-        "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
-        "tier": 1
-      },
-      "event_datetime": "2026-12-31T16:00:00-04:00",
-      "collected_at": "2027-01-01T02:32:08.366Z",
-      "type": "ma",
-      "category": "인수합병",
-      "subject": {
-        "entity_type": "stock",
-        "code": "0001279620",
-        "name": "Zoned Properties, Inc.",
-        "is_bellwether": false,
-        "sectors": [
-          "미분류"
-        ]
-      },
-      "metrics": {},
-      "scoring": {
-        "surprise_score": 0,
-        "price_trigger": false,
-        "price_change_pct": null,
-        "watchlist_boost": false,
-        "priority_score": 10
-      },
-      "impact": {
-        "direction": "neutral",
-        "strength": "weak",
-        "affected_sectors": [
-          {
-            "sector": "미분류",
-            "direction": "neutral",
-            "note": "인수합병"
-          }
-        ]
-      },
-      "content": {
-        "meta_line": "Zoned Properties, Inc. · 12.31 · 인수합병",
-        "headline": "Zoned Properties, Inc., 8-K 공시",
-        "chips": [
-          "미분류→"
-        ],
-        "horizon": {
-          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
-          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
-        }
-      },
-      "reliability": {
-        "tier": 1,
-        "needs_review": false,
-        "corroboration_count": 0
-      },
-      "updates": [],
-      "status": "active"
-    },
-    {
-      "id": "sec-0001379006-0001104659-26-142023",
-      "source": {
-        "type": "sec",
-        "ref_id": "0001379006",
-        "url": "https://www.sec.gov/Archives/edgar/data/1379006/000110465926142023/0001104659-26-142023-index.htm",
-        "tier": 1
-      },
-      "event_datetime": "2026-12-31T16:00:00-04:00",
-      "collected_at": "2027-01-01T02:32:08.366Z",
-      "type": "ma",
-      "category": "인수합병",
-      "subject": {
-        "entity_type": "stock",
-        "code": "0001379006",
-        "name": "NANOVIRICIDES, INC.",
-        "is_bellwether": false,
-        "sectors": [
-          "미분류"
-        ]
-      },
-      "metrics": {},
-      "scoring": {
-        "surprise_score": 0,
-        "price_trigger": false,
-        "price_change_pct": null,
-        "watchlist_boost": false,
-        "priority_score": 10
-      },
-      "impact": {
-        "direction": "neutral",
-        "strength": "weak",
-        "affected_sectors": [
-          {
-            "sector": "미분류",
-            "direction": "neutral",
-            "note": "인수합병"
-          }
-        ]
-      },
-      "content": {
-        "meta_line": "NANOVIRICIDES, INC. · 12.31 · 인수합병",
-        "headline": "NANOVIRICIDES, INC., 8-K 공시",
-        "chips": [
-          "미분류→"
-        ],
-        "horizon": {
-          "short_term": "지배구조·인수합병 관련 공시는 단기적으로 주가 변동성을 키우는 경우가 많아요.",
-          "long_term": "거래·변화가 실제로 어떻게 마무리되는지가 중장기 관점에서 중요해요."
         }
       },
       "reliability": {

@@ -1,0 +1,476 @@
+[
+  {
+    "event": {
+      "id": "naver-20270102-반도체",
+      "source": {
+        "type": "naver",
+        "ref_id": "반도체-20270102",
+        "url": "https://n.news.naver.com/mnews/article/030/0003502953?sid=105",
+        "tier": 2
+      },
+      "event_datetime": "2027-01-02T11:23:00+09:00",
+      "collected_at": "2027-01-02T02:29:32.353Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "반도체",
+        "name": "반도체",
+        "is_bellwether": true,
+        "sectors": [
+          "반도체"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "반도체",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "반도체 관련 뉴스 · 01.02 · 뉴스 화제성",
+        "headline": "SK하이닉스, 전략·재무·영업 조직 서린빌딩으로…SK이노베이션은 수송...",
+        "chips": [
+          "반도체→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "반도체",
+      "headlines": [
+        "SK하이닉스, 전략·재무·영업 조직 서린빌딩으로…SK이노베이션은 수송..."
+      ],
+      "snippets": [
+        "그룹 내 반도체 사업의 달라진 위상을 상징적으로 보여주는 사례라는 평가가 나온다. 2일 재계에 따르면... 이번 사무공간 재배치는 SK그룹 내 반도체 사업의 달라진 위상을 보여주는 상징적인 사례다. 1999년 준공된... "
+      ],
+      "media_domains": [
+        "etnews.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicoWyu8n2oUdngEoUzFz\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20270102-2차전지",
+      "source": {
+        "type": "naver",
+        "ref_id": "2차전지-20270102",
+        "url": "http://coinreaders.com/282583",
+        "tier": 2
+      },
+      "event_datetime": "2027-01-02T10:02:00+09:00",
+      "collected_at": "2027-01-02T02:29:33.264Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "2차전지",
+        "name": "2차전지",
+        "is_bellwether": true,
+        "sectors": [
+          "2차전지"
+        ]
+      },
+      "metrics": {
+        "article_count": 15,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "2차전지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "2차전지 관련 뉴스 · 01.02 · 뉴스 화제성",
+        "headline": "[서학개미 레이더] 테슬라 주가 갈림길…인도량 48만 대에 신기록 걸렸...",
+        "chips": [
+          "2차전지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "2차전지",
+      "headlines": [
+        "[서학개미 레이더] 테슬라 주가 갈림길…인도량 48만 대에 신기록 걸렸..."
+      ],
+      "snippets": [
+        "테슬라 인도량과 S.6088 후속 일정은 4일 오전 10시 지연 개장하는 국내 증시와 오후 11시 30분(한국시간) 열리는 미국 본장의 반도체·2차전지 투자심리를 좌우한다.*면책 조항: 이 기사는 투자 참고용으로... "
+      ],
+      "media_domains": [
+        "coinreaders.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicoWyu8n2oUdngEoUzFz\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20270102-바이오",
+      "source": {
+        "type": "naver",
+        "ref_id": "바이오-20270102",
+        "url": "https://www.siminsori.com/news/articleView.html?idxno=403045",
+        "tier": 2
+      },
+      "event_datetime": "2027-01-02T11:10:00+09:00",
+      "collected_at": "2027-01-02T02:29:34.034Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "바이오",
+        "name": "바이오",
+        "is_bellwether": true,
+        "sectors": [
+          "바이오"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 3
+      },
+      "scoring": {
+        "surprise_score": 0.38,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 48
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "medium",
+        "affected_sectors": [
+          {
+            "sector": "바이오",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "바이오 관련 뉴스 · 01.02 · 뉴스 화제성",
+        "headline": "박찬대 인천시장 \"내 삶에서 만나는 인천시대 열겠다\"",
+        "chips": [
+          "바이오→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 3
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "바이오",
+      "headlines": [
+        "박찬대 인천시장 \"내 삶에서 만나는 인천시대 열겠다\"",
+        "[신년사] 박찬대 시장 \"내 삶에서 만나는 인천시대 열겠다\"",
+        "<신년인사>박찬대 인천시장, 변화와 혁신으로… “내 삶에서 만나는 인..."
+      ],
+      "snippets": [
+        "인공지능(AI)과 바이오, 콘텐츠, 에너지 등 미래산업을 육성해 청년 일자리를 확대하고, 강화 평화경제특구 및 경제자유구역 지정과 청라 커넥티드 모빌리티 산업 육성도 추진한다. 아울러 2028년 대한민국에서 열리는 G20... ",
+        "박 시장은 \"인공지능·바이오·콘텐츠·에너지 산업을 키워 청년 일자리를 늘리겠다\"며 \"문학 복합돔은 콘텐츠 산업 거점으로 키워 청년들이 인천에서 만든 K-컬처가 세계로 나아가게 할 것\"이라고 했다. 이어 \"특히 강화는... ",
+        "◇미래산업 육성…청년이 일하고 세계인이 찾는 인천 박 시장은 인공지능(AI)과 바이오, 콘텐츠, 에너지 산업을 미래 성장동력으로 삼아 양질의 청년 일자리를 확대하겠다는 구상도 밝혔다. 문학 복합돔을 K-컬처 산업의... "
+      ],
+      "media_domains": [
+        "siminsori.com",
+        "incheonilbo.com",
+        "beyondpost.co.kr"
+      ],
+      "corroboration_count": 3
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicoWyu8n2oUdngEoUzFz\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20270102-금융",
+      "source": {
+        "type": "naver",
+        "ref_id": "금융-20270102",
+        "url": "http://www.sisacast.kr/news/articleView.html?idxno=103871",
+        "tier": 2
+      },
+      "event_datetime": "2027-01-02T11:28:00+09:00",
+      "collected_at": "2027-01-02T02:29:34.855Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "금융",
+        "name": "금융",
+        "is_bellwether": true,
+        "sectors": [
+          "금융"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "금융",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "금융 관련 뉴스 · 01.02 · 뉴스 화제성",
+        "headline": "[生기업TALK] Sh수협은행, 자산 70조원 시대 종합금융그룹으로의 전환.....",
+        "chips": [
+          "금융→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "금융",
+      "headlines": [
+        "[生기업TALK] Sh수협은행, 자산 70조원 시대 종합금융그룹으로의 전환....."
+      ],
+      "snippets": [
+        "사진=Sh수협은행 수협중앙회에서 독립한 지 10년, 이제 Sh수협은행은 종합금융그룹으로의 전환을 앞두고... 서비스·종합금융그룹으로의 전환을 약속했다. 기념식에는 노동진 수협중앙회장, 신학기 수협은행장을 비롯한... "
+      ],
+      "media_domains": [
+        "sisacast.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicoWyu8n2oUdngEoUzFz\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20270102-에너지",
+      "source": {
+        "type": "naver",
+        "ref_id": "에너지-20270102",
+        "url": "https://n.news.naver.com/mnews/article/586/0000145503?sid=104",
+        "tier": 2
+      },
+      "event_datetime": "2027-01-02T11:27:00+09:00",
+      "collected_at": "2027-01-02T02:29:35.679Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "에너지",
+        "name": "에너지",
+        "is_bellwether": true,
+        "sectors": [
+          "에너지"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "에너지",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "에너지 관련 뉴스 · 01.02 · 뉴스 화제성",
+        "headline": "이란에 9.8톤 '괴물 폭탄' 떨군 트럼프…진짜 노림수는?",
+        "chips": [
+          "에너지→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "에너지",
+      "headlines": [
+        "이란에 9.8톤 '괴물 폭탄' 떨군 트럼프…진짜 노림수는?"
+      ],
+      "snippets": [
+        "이에 트럼프 대통령은 자신의 소셜미디어 트루스소셜을 통해 이란이 보복 차원에서 역내 에너지 시설을 공격할 경우 이란의 에너지 시설과 기반시설을 파괴하겠다고 경고했다. 이스라엘 역시 장기전 가능성을... "
+      ],
+      "media_domains": [
+        "sisajournal.com"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicoWyu8n2oUdngEoUzFz\"}"
+  },
+  {
+    "event": {
+      "id": "naver-20270102-IT/플랫폼",
+      "source": {
+        "type": "naver",
+        "ref_id": "IT/플랫폼-20270102",
+        "url": "http://www.econonews.co.kr/news/articleView.html?idxno=449651",
+        "tier": 2
+      },
+      "event_datetime": "2027-01-02T11:16:00+09:00",
+      "collected_at": "2027-01-02T02:29:36.467Z",
+      "type": "industry_news",
+      "category": "뉴스 화제성",
+      "subject": {
+        "entity_type": "sector",
+        "code": "IT/플랫폼",
+        "name": "IT/플랫폼",
+        "is_bellwether": true,
+        "sectors": [
+          "IT/플랫폼"
+        ]
+      },
+      "metrics": {
+        "article_count": 20,
+        "distinct_media_count": 1
+      },
+      "scoring": {
+        "surprise_score": 0.13,
+        "price_trigger": false,
+        "price_change_pct": null,
+        "watchlist_boost": false,
+        "priority_score": 33
+      },
+      "impact": {
+        "direction": "neutral",
+        "strength": "weak",
+        "affected_sectors": [
+          {
+            "sector": "IT/플랫폼",
+            "direction": "neutral"
+          }
+        ]
+      },
+      "content": {
+        "meta_line": "IT/플랫폼 관련 뉴스 · 01.02 · 뉴스 화제성",
+        "headline": "미국 버지니아주, 사이버 비상사태 선포…AI 활용 해킹에 공공기관 보안...",
+        "chips": [
+          "IT/플랫폼→"
+        ],
+        "horizon": {
+          "short_term": "이 뉴스가 단기 주가에 미칠 영향은 아직 명확하지 않아요 -- 후속 보도와 시장 반응을 함께 확인할 필요가 있어요.",
+          "long_term": "여러 매체가 같은 내용을 이어서 다루는지가 중장기적으로 신뢰도를 판단하는 기준이 될 수 있어요."
+        }
+      },
+      "reliability": {
+        "tier": 2,
+        "needs_review": true,
+        "corroboration_count": 1
+      },
+      "updates": [],
+      "status": "active"
+    },
+    "evidence": {
+      "source": "naver",
+      "sector": "IT/플랫폼",
+      "headlines": [
+        "미국 버지니아주, 사이버 비상사태 선포…AI 활용 해킹에 공공기관 보안..."
+      ],
+      "snippets": [
+        "버지니아주는 주 방위군 소속 사이버 보안 전문 인력 동원과 정보기술(IT) 시스템 복구, 추가 피해 방지 등을... 개발 플랫폼인 닷넷(.NET) 관련 공격의 표적이 됐다. 지난해 12월 24~25일에는 사회복지부의 온라인... "
+      ],
+      "media_domains": [
+        "econonews.co.kr"
+      ],
+      "corroboration_count": 1
+    },
+    "reason": "검수 게이트 호출 실패: AI 검수 게이트 API 요청 실패 (status 401): {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicoWyu8n2oUdngEoUzFz\"}"
+  }
+]
